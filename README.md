@@ -9,6 +9,10 @@
 [![Версия](https://img.shields.io/badge/версия-1.9.7-green)](https://github.com/andromanpro/1c-ai-connector/releases/latest)
 [![Тесты](https://img.shields.io/badge/YAxUnit-1175_main_tests-brightgreen)](#quality)
 
+<a href="https://infostart.ru/1c/articles/2585691/">
+  <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="180">
+</a>
+
 [Скачать готовый выпуск](https://github.com/andromanpro/1c-ai-connector/releases/latest) ·
 [Руководство пользователя](https://github.com/andromanpro/1c-ai-connector-guide) ·
 [Статья на Инфостарте](https://infostart.ru/1c/articles/2585691/) ·
