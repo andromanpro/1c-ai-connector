@@ -18,9 +18,15 @@
 
 **ИИкона** — расширение для 1С:Предприятия. В чате можно сравнить договоры, найти пункт регламента или запросить данные из базы. Разработчик может вызвать ту же модель из кода 1С или подключить внешний клиент по MCP.
 
-> **Пример для чата.** «Сравни две редакции договора. Выведи таблицу со старым и новым сроком оплаты, укажи номера пунктов. Если срок не указан, оставь прочерк».
->
-> Прикрепите оба документа к вопросу. На странице **«Перед отправкой»** нажмите **«Обновить просмотр»** и проверьте, какой текст получит модель. В чате с Gemini из DOCX передаётся текст, включая ячейки таблиц. [Как работают вложения](https://github.com/andromanpro/1c-ai-connector-guide/tree/main/вложения)
+## ИИкона в работе
+
+| [Сравнить договоры](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#сравнить-две-редакции-договора) | [Проверить отсрочку](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#проверить-условия-отсрочки) | [Разобрать ошибку](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#найти-причину-отказа-в-отгрузке) |
+| :---: | :---: | :---: |
+| [![Чат с таблицей условий оплаты](https://raw.githubusercontent.com/andromanpro/1c-ai-connector-guide/main/%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8/images/chat.png)](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#сравнить-две-редакции-договора) | [![Поиск по регламенту](https://raw.githubusercontent.com/andromanpro/1c-ai-connector-guide/main/%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8/images/policy-search.png)](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#проверить-условия-отсрочки) | [![Дашборд ошибок](https://raw.githubusercontent.com/andromanpro/1c-ai-connector-guide/main/%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8/images/errors.png)](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#найти-причину-отказа-в-отгрузке) |
+
+[Четыре примера со снимками 1С](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md) · [Две редакции договора в Word](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#сравнить-две-редакции-договора) · [Письмо об акте сверки](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#запросить-акт-сверки)
+
+Снимки сделаны в учебной базе на проверочной 1.9.9. Данные вымышлены, ответы и векторы для поиска подготовил локальный имитатор. Для скачивания доступна версия 1.9.8.
 
 <a id="install"></a>
 
