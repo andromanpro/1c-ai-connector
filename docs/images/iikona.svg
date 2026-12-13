@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="heading detail">
+  <title id="heading">ИИкона</title>
+  <desc id="detail">Искусственный интеллект в 1С. Чат связывает модель с документами, базой данных и кодом.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".26"><stop stop-color="#0b1828"/><stop offset="1" stop-color="#132f40"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#1e6e72" stop-opacity=".6"/><stop offset="1" stop-color="#183344" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x2=".85" y2="1"><stop stop-color="#ffec91"/><stop offset=".46" stop-color="#ffda54"/><stop offset="1" stop-color="#ffba38"/></linearGradient>
+    <linearGradient id="node" x2=".2" y2="1"><stop stop-color="#244d5c"/><stop offset="1" stop-color="#12323f"/></linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="19" cy="19" r="1.45" fill="#70c8d6" fill-opacity=".29"/></pattern>
+    <clipPath id="frame"><rect width="1280" height="320" rx="22"/></clipPath>
+    <g id="tile">
+      <rect x="-47" y="-40" width="94" height="94" rx="23" fill="#0c2534"/>
+      <rect x="-47" y="-47" width="94" height="94" rx="23" fill="url(#node)" stroke="#518896" stroke-width="2"/>
+    </g>
+    <g id="tape"><rect width="12" height="12" rx="3" x="-6" y="-6" fill="#6ce2d2" transform="rotate(45)"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <ellipse cx="929" cy="156" rx="407" ry="309" fill="url(#glow)"/>
+    <path d="M512 0H1280V320H512Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#4db9ad" stroke-width="2" opacity=".34">
+      <path d="M656 -10V28Q656 48 676 48H810Q830 48 830 68V90"/>
+      <path d="M1159 144H1240L1314 70M603 260H654L710 204V180"/>
+      <path d="M967 286H1087Q1107 286 1107 306V331M1199 238H1300"/>
+      <circle cx="710" cy="176" r="5"/><circle cx="830" cy="95" r="5"/>
+      <circle cx="961" cy="286" r="5"/>
+    </g>
+    <g stroke="#6ed4c6" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M748 108H799Q808 108 815 115L853 153Q860 160 869 160H1082Q1091 160 1098 153L1146 105"/>
+      <path d="M750 347V292Q750 276 766 276H791Q802 276 810 268L888 190"/>
+      <path d="M998 192H1040Q1054 192 1065 203L1093 231Q1101 239 1113 239H1144"/>
+      <path d="M964 80V43Q964 29 978 29H1027Q1039 29 1046 22L1080 -12"/>
+    </g>
+    <use xlink:href="#tape" x="805" y="109"/><use xlink:href="#tape" x="1083" y="160"/>
+    <use xlink:href="#tape" x="1067" y="205"/><use xlink:href="#tape" x="964" y="44"/>
+    <g fill="none" stroke="#a3f4e3" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(718 108)">
+        <use xlink:href="#tile"/>
+        <ellipse rx="23" ry="9" cy="-16"/>
+        <path d="M-23 -16V16A23 9 0 0 0 23 16V-16M-23 0A23 9 0 0 0 23 0"/>
+      </g>
+      <g transform="translate(1158 84)">
+        <use xlink:href="#tile"/>
+        <path d="M-18 -26H6L20 -12V26H-18ZM6 -26V-12H20M-7 0H9M-7 11H5"/>
+      </g>
+      <g transform="translate(1158 239)">
+        <use xlink:href="#tile"/>
+        <path d="M-15 -13L-28 0L-15 13M15 -13L28 0L15 13M6 -22L-6 22"/>
+      </g>
+    </g>
+    <g transform="translate(948 154)">
+      <rect x="-97" y="-87" width="194" height="174" rx="52" stroke="#87dbd4" fill="none" stroke-opacity=".38" stroke-width="2"/>
+      <path d="M-47 -61H47Q80 -61 80 -28V23Q80 56 47 56H1L-43 85V56H-47Q-80 56 -80 23V-28Q-80 -61 -47 -61Z" fill="#0b2533" transform="translate(0 11)"/>
+      <path d="M-47 -61H47Q80 -61 80 -28V23Q80 56 47 56H1L-43 85V56H-47Q-80 56 -80 23V-28Q-80 -61 -47 -61Z" fill="url(#gold)" stroke="#ffed95" stroke-width="2"/>
+      <path d="M-44 -16H44M-44 10H8" stroke="#142b39" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="39" cy="10" r="6" fill="#142b39"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="60" y="158" font-size="111" font-weight="700" letter-spacing="-5" fill="#f3f8fb"><tspan fill="#ffda55">ИИ</tspan>кона</text>
+      <text x="66" y="225" font-size="35" font-weight="500" fill="#d0e5ef">Языковые модели в 1С</text>
+    </g>
+  </g>
+</svg>
