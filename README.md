@@ -6,8 +6,8 @@
 
 [![Лицензия MIT](https://img.shields.io/badge/Лицензия-MIT-yellow.svg)](LICENSE)
 [![1С:Предприятие](https://img.shields.io/badge/1С-8.3-blue)](https://1c.ru)
-[![Версия](https://img.shields.io/badge/версия-1.9.7-green)](https://github.com/andromanpro/1c-ai-connector/releases/latest)
-[![Тесты](https://img.shields.io/badge/YAxUnit-1175_main_tests-brightgreen)](#quality)
+[![Версия](https://img.shields.io/badge/версия-1.9.8-green)](https://github.com/andromanpro/1c-ai-connector/releases/latest)
+[![Тесты](https://img.shields.io/badge/YAxUnit-1196_main_tests-brightgreen)](#quality)
 
 <a href="https://infostart.ru/1c/articles/2585691/">
   <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="180">
@@ -47,7 +47,7 @@
 
 ## Установка
 
-Текущий выпуск проверен на **1С:Предприятии 8.3.27.1989** и **БСП 3.1.11.466**.
+Текущий выпуск проверен на **1С:Предприятии 8.3.27.2342** и **БСП 3.1.11.466**.
 Для облачных моделей нужен доступ к API провайдера. Qdrant, Kroki и сервис
 распознавания имён подключаются для соответствующих возможностей.
 
@@ -92,10 +92,10 @@ API-ключи хранятся в защищённом хранилище БС�
 
 ## Проверки
 
-Выпуск **1.9.7** прошёл **1178 основных тестов через EDT**, **105 ролевых выполнений** и проверку компиляции. Sonar Quality Gate — **OK**, открытых замечаний **0**.
+Выпуск **1.9.8** прошёл **1 196 основных тестов через EDT** и **105 проверок под ограниченными ролями**. Расширение установлено и скомпилировано на чистой БСП. Sonar Quality Gate — **OK**, открытых замечаний **0**.
 
 [Квитанция выпуска](VERIFICATION.json) ·
-[JUnit и проверочная оснастка](https://github.com/andromanpro/1c-ai-connector-tests/tree/v1.9.7/verification/1.9.7) ·
+[JUnit и проверочная оснастка](https://github.com/andromanpro/1c-ai-connector-tests/tree/v1.9.8/verification/1.9.8) ·
 [Открытые issues](https://github.com/andromanpro/1c-ai-connector/issues)
 
 ## Участие в проекте

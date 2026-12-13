@@ -1,13 +1,15 @@
 {
-  "version": "1.9.7",
-  "run_id": "20261127T192728Z-c899154adbe2",
-  "source_hash": "677101ad9d4923d95f452f9b91c0b027ce9ef47fcbd5b629abb4c28b62452b2f",
+  "version": "1.9.8",
+  "run_id": "20261213T100310Z-50f3dee5f712",
+  "source_hash": "750372a496f5823bf1cfb44d1c6ccdd7f87585b20690a1e0309108df89907277",
   "artifacts": {
-    "ИИКона": "04ea1450f15b8df769256227a1412cdfd9ff8255666c6c9f9ffaf49eb94512df",
-    "Тесты": "bd7f81a64b6fb8eecd8a0f9a3588105982245ba6b766d6090209162ca1326943"
+    "ИИКона": "a172eb6a25ff4e0b11fcb5496f9bd6a12cea96247fe716305fcc811c6338cb4d",
+    "Тесты": "485d1399871b9965cdb42d46f7a5a89d7b0408cd96a1705622b044001b83c808"
   },
   "tests": {
-    "total": 1178,
+    "total": 1196,
+    "server": 1148,
+    "client": 48,
     "failed": 0,
     "skipped": 0,
     "runner": "EDT/YAxUnit"
@@ -26,13 +28,10 @@
       "passed": 35
     }
   ],
-  "local_personal_data_preview": {
-    "passed": 11
-  },
   "sonar": {
     "gate": "OK",
     "open_issues": 0,
-    "analysis_id": "AaIefgnLdPZq2gVTJvK5"
+    "analysis_id": "AaJu4xtNdPZq2gVTQ0h-"
   },
   "product_bsl_verified": 94,
   "native_compiler": {
@@ -42,5 +41,22 @@
   "data_preservation": {
     "tables": 29,
     "verified": true
+  },
+  "mcp": {
+    "sdk": "@modelcontextprotocol/client 2.2.0",
+    "transport": "Streamable HTTP",
+    "versionNegotiation": "auto",
+    "discovery_error": -32601,
+    "request_id_preserved": true,
+    "tools": 6,
+    "pong": true,
+    "http_probes": 22
+  },
+  "gemini_docx": {
+    "platform": "Windows",
+    "extraction_checks": 4,
+    "http_request": "local stub",
+    "request_checks": 5,
+    "external_google_api_tested": false
   }
 }
