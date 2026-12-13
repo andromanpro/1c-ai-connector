@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://infostart.ru/1c/articles/2585691/">
+    <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="180">
+  </a>
+</p>
+
+<p align="center">
   <strong><a href="https://github.com/andromanpro/1c-ai-connector/releases/download/v1.9.8/IIkona-1.9.8.cfe">Скачать 1.9.8</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/andromanpro/1c-ai-connector-guide/tree/main/начало-работы">Установка</a> &nbsp; · &nbsp;
   <a href="https://github.com/andromanpro/1c-ai-connector-guide">Руководство</a>
@@ -63,8 +69,6 @@
 [Файлы выпуска](https://github.com/andromanpro/1c-ai-connector/releases/latest) · [Результаты](VERIFICATION.json) · [Тесты и JUnit](https://github.com/andromanpro/1c-ai-connector-tests/tree/v1.9.8/verification/1.9.8) · [История выпусков](docs/releases/README.md) · [Разработчикам](docs/development/README.md)
 
 ## Обсуждение и поддержка
-
-<a href="https://infostart.ru/1c/articles/2585691/"><img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="140"></a>
 
 [Статья на Инфостарте](https://infostart.ru/1c/articles/2585691/) · [Сообщить об ошибке](https://github.com/andromanpro/1c-ai-connector/issues) · [Обсудить развитие](https://github.com/andromanpro/1c-ai-connector/discussions)
 
