@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/andromanpro/1c-ai-connector/releases/download/v1.9.8/IIkona-1.9.8.cfe">Скачать 1.9.8</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/andromanpro/1c-ai-connector/releases/download/v1.9.9/IIkona-1.9.9.cfe">Скачать 1.9.9</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/andromanpro/1c-ai-connector-guide/tree/main/начало-работы">Установка</a> &nbsp; · &nbsp;
   <a href="https://github.com/andromanpro/1c-ai-connector-guide">Руководство</a>
 </p>
@@ -26,7 +26,7 @@
 
 [Четыре примера со снимками 1С](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md) · [Две редакции договора в Word](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#сравнить-две-редакции-договора) · [Письмо об акте сверки](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/сценарии/README.md#запросить-акт-сверки)
 
-Снимки сделаны в учебной базе на проверочной 1.9.9. Данные вымышлены, ответы и векторы для поиска подготовил локальный имитатор. Для скачивания доступна версия 1.9.8.
+Снимки сделаны в учебной базе с ИИконой 1.9.9. Данные вымышлены, ответы и векторы для поиска подготовил локальный имитатор.
 
 <a id="install"></a>
 
@@ -34,8 +34,8 @@
 
 Нужны **1С:Предприятие 8.3.27** или новее, **БСП 3.1.10** или новее и доступ к модели с компьютера, на котором выполняется запрос. Для первого диалога достаточно одного подключения.
 
-1. Сохраните резервную копию базы. В [выпуске](https://github.com/andromanpro/1c-ai-connector/releases/latest) выберите файл **`IIkona-1.9.8.cfe`**. Файл с `tests` в имени предназначен для отдельной тестовой базы.
-2. Проверьте источник и [контрольную сумму](https://github.com/andromanpro/1c-ai-connector/releases/download/v1.9.8/SHA256SUMS.txt). Добавьте файл через «Расширения конфигурации». В проверенном варианте установки отключите «Безопасный режим» **только у ИИконы**. Перезапустите сеанс.
+1. Сохраните резервную копию базы. В [выпуске](https://github.com/andromanpro/1c-ai-connector/releases/latest) выберите файл **`IIkona-1.9.9.cfe`**. Файл с `tests` в имени предназначен для отдельной тестовой базы.
+2. Проверьте источник и [контрольную сумму](https://github.com/andromanpro/1c-ai-connector/releases/download/v1.9.9/SHA256SUMS.txt). Добавьте файл через «Расширения конфигурации». В проверенном варианте установки отключите «Безопасный режим» **только у ИИконы**. Перезапустите сеанс.
 3. Назначьте [роли](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/начало-работы/README.md#2-выдать-права). Администратор настраивает подключения, пользователи работают с готовыми экспертами.
 
 <a id="quick-start"></a>
@@ -66,13 +66,15 @@
 
 **Перед подключением к данным** проверьте права пользователя и получателя запроса. Текстовая проверка не читает содержимое изображений и PDF. Внешний агент через MCP получает данные в пределах прав пользователя 1С без подстановок чата. [Безопасность](SECURITY.md) · [Возможности и ограничения](docs/features.md)
 
+Для [аудитора кода](https://github.com/andromanpro/1c-ai-connector-guide/blob/main/анализ-ошибок/аудитор-кода.md#шаг-3-настроить-1с) с версии 1.9.9 требуется явное разрешение на чтение исходников. По умолчанию оно выключено.
+
 <a id="quality"></a>
 
 ## Проверки
 
-Выпуск **1.9.8** прошёл **1 196 основных тестов** через EDT и **105 проверок** под тремя ограниченными ролями. Установка и компиляция проверены на 1С:Предприятии 8.3.27.2342 с БСП 3.1.11.466. Sonar Quality Gate — OK, открытых замечаний нет.
+Выпуск **1.9.9** прошёл **1 201 основной тест** через EDT и **108 проверок** под тремя ограниченными ролями. Установка и компиляция проверены на 1С:Предприятии 8.3.27.2342 с БСП 3.1.11.466. Sonar Quality Gate — OK, открытых замечаний нет.
 
-[Файлы выпуска](https://github.com/andromanpro/1c-ai-connector/releases/latest) · [Результаты](VERIFICATION.json) · [Тесты и JUnit](https://github.com/andromanpro/1c-ai-connector-tests/tree/v1.9.8/verification/1.9.8) · [История выпусков](docs/releases/README.md) · [Разработчикам](docs/development/README.md)
+[Файлы выпуска](https://github.com/andromanpro/1c-ai-connector/releases/latest) · [Результаты](VERIFICATION.json) · [Тесты и JUnit](https://github.com/andromanpro/1c-ai-connector-tests/tree/v1.9.9/verification/1.9.9) · [История выпусков](docs/releases/README.md) · [Разработчикам](docs/development/README.md)
 
 ## Обсуждение и поддержка
 

@@ -4,6 +4,7 @@
 
 [Обзор изменений](overview.md) · [Переход с ранних версий](migration.md)
 
+- [1.9.9](RELEASE_NOTES_1.9.9.md)
 - [1.9.8](RELEASE_NOTES_1.9.8.md)
 - [1.9.7](RELEASE_NOTES_1.9.7.md)
 - [1.9.6](RELEASE_NOTES_1.9.6.md)

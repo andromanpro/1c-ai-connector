@@ -1,14 +1,14 @@
 {
-  "version": "1.9.8",
-  "run_id": "20261213T100310Z-50f3dee5f712",
-  "source_hash": "750372a496f5823bf1cfb44d1c6ccdd7f87585b20690a1e0309108df89907277",
+  "version": "1.9.9",
+  "run_id": "20261213T122859Z-2cb0a4531cfc",
+  "source_hash": "ea2cd69c7a0a8ba817e511a738db315abfd2a94daf4200368782e3d19ac2414a",
   "artifacts": {
-    "ИИКона": "a172eb6a25ff4e0b11fcb5496f9bd6a12cea96247fe716305fcc811c6338cb4d",
-    "Тесты": "485d1399871b9965cdb42d46f7a5a89d7b0408cd96a1705622b044001b83c808"
+    "ИИКона": "32a7c169485834f6b4aeec745081ff5e518288a211138f9b6ae24e0907650528",
+    "Тесты": "f2bd233c08fc25742d23de566be3f7a4dfb65d1a1ac2b04c9f2066ebaaf31a2e"
   },
   "tests": {
-    "total": 1196,
-    "server": 1148,
+    "total": 1201,
+    "server": 1153,
     "client": 48,
     "failed": 0,
     "skipped": 0,
@@ -17,21 +17,21 @@
   "roles": [
     {
       "profile": "a",
-      "passed": 35
+      "passed": 36
     },
     {
       "profile": "b",
-      "passed": 35
+      "passed": 36
     },
     {
       "profile": "viewer",
-      "passed": 35
+      "passed": 36
     }
   ],
   "sonar": {
     "gate": "OK",
     "open_issues": 0,
-    "analysis_id": "AaJu4xtNdPZq2gVTQ0h-"
+    "analysis_id": "AaJvY17zdPZq2gVTRNUe"
   },
   "product_bsl_verified": 94,
   "native_compiler": {
@@ -42,21 +42,35 @@
     "tables": 29,
     "verified": true
   },
-  "mcp": {
-    "sdk": "@modelcontextprotocol/client 2.2.0",
-    "transport": "Streamable HTTP",
-    "versionNegotiation": "auto",
-    "discovery_error": -32601,
-    "request_id_preserved": true,
-    "tools": 6,
-    "pong": true,
-    "http_probes": 22
+  "audit_code": {
+    "default": false,
+    "local_requests": {
+      "default": 0,
+      "legacy": 0,
+      "string": 0,
+      "number": 0,
+      "enabled": 1,
+      "revoked": 0
+    },
+    "original_settings_restored": true
+  },
+  "chat": {
+    "existing_before_after_open": [
+      3,
+      3
+    ],
+    "new_dialog_before_after_reopen": [
+      4,
+      4
+    ],
+    "draft_restored": true,
+    "title_preserved": true
   },
   "gemini_docx": {
     "platform": "Windows",
-    "extraction_checks": 4,
     "http_request": "local stub",
-    "request_checks": 5,
+    "documents": 2,
+    "text_only": true,
     "external_google_api_tested": false
   }
 }
