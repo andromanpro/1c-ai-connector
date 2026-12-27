@@ -43,4 +43,12 @@
     </synonym>
     <templateType>TextDocument</templateType>
   </templates>
+  <templates uuid="ad116feb-fa57-4052-b277-f4074d46dcd5">
+    <name>БиблиотекаЭкспертов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Библиотека экспертов</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
 </mdclass:DataProcessor>

@@ -180,10 +180,226 @@
 	    h4 { font-size: 16px; }
 	    h5 { font-size: 14px; }
 	    h6 { font-size: 13px; }
-	</style>
+	        body { margin: 0 auto; padding: 0 22px 24px; max-width: 1030px; color: #1d3143; line-height: 1.55; }
+        .message { margin: 16px 0; border-radius: 10px; padding: 15px 20px; box-shadow: none; overflow-wrap: anywhere; }
+        .message.assistant { border: 1px solid #d6e5e3; background: #fff; }
+        .message.user { background: #f0f6fb; border: 1px solid #deeaf5; }
+        .message.assistant .role { color: #106650; }
+        .message .content { font-size: inherit; overflow-x: auto; }
+        .content pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+        .content table { min-width: 52%; border-collapse: collapse; }
+        .content td, .content th { border: 1px solid #d7e1e4; padding: .38em .7em; }
+        .content th { background: #e8f4f2; color: #17364b; text-align: left; }
+        .meta { font-size: 13px; line-height: 1.45; color: #516678; }
+        .answer-tools, .reading { display:flex; flex-wrap:wrap; align-items:center; gap:7px; padding:12px 0 4px; font-size:14px; }
+        .answer-tools a,.answer-tools button,.reading button { text-decoration:none; font:inherit; border:1px solid #becfd4; border-radius:6px; padding:5px 11px; background:#fff; color:#19465b; cursor:pointer; }
+        .answer-tools button:first-child { color:#12604d; background:#e9f6f1; border-color:#a6d0c1; }
+        .answer-tools a:hover,.answer-tools button:hover,.reading button:hover { color:#fff; background:#12604d; }
+        .reading { position:sticky; top:0; justify-content:flex-end; padding:8px 0; background:#fff; z-index:2; border-bottom:1px solid #e1eaec; }
+        .answer-tools span { color:#236353; }
+    </style>
 </head>
-<body>
+<body data-office="[OFFICE_FORM]">
 [MESSAGES]
+<script>
+(function () {
+    "use strict";
+    const formKey=document.body.dataset.office||"";
+    const nativeForm=/^[a-f0-9-]{36}$/i.test(formKey)?formKey:"";
+    const all = (root, selector) => Array.from(root.querySelectorAll(selector));
+    const xml = value => String(value).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g, "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const office = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+    const rel = "http://schemas.openxmlformats.org/package/2006/relationships";
+    const types = "http://schemas.openxmlformats.org/package/2006/content-types";
+    const mime = "application/vnd.openxmlformats-officedocument.";
+    const decl = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+    function relationships(items) {
+        return '<Relationships xmlns="' + rel + '">' + items.map((item, index) =>
+            '<Relationship Id="rId' + (index + 1) + '" Type="' + office + '/' + item[0] +
+            '" Target="' + item[1] + '"/>').join("") + '</Relationships>';
+    }
+    function packageFiles(files, main, overrides) {
+        files["_rels/.rels"] = relationships([["officeDocument", main]]);
+        files["[Content_Types].xml"] = '<Types xmlns="' + types + '">' +
+            '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+            '<Default Extension="xml" ContentType="application/xml"/>' +
+            overrides.map(item => '<Override PartName="/' + item[0] + '" ContentType="' + mime + item[1] + '+xml"/>').join("") +
+            '</Types>';
+        return files;
+    }
+    // ZIP без сжатия. Имена частей постоянны, текст модели записывается только в экранированные узлы.
+    function zip(files, type) {
+        const encode = s => new TextEncoder().encode(s);
+        const u16 = n => [n & 255, (n >>> 8) & 255];
+        const u32 = n => u16(n).concat(u16(n >>> 16));
+        const bytes = a => new Uint8Array(a);
+        const parts = [], directory = [];
+        let offset = 0, dirSize = 0;
+        for (const [path, content] of Object.entries(files)) {
+            const name = encode(path), body = encode(decl + content);
+            let crc = -1;
+            for (const byte of body) {
+                crc ^= byte;
+                for (let k = 0; k < 8; k++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0);
+            }
+            const shared = [...u16(20), ...u16(0), ...u16(0), ...u16(0), ...u16(33),
+                ...u32(~crc), ...u32(body.length), ...u32(body.length), ...u16(name.length), ...u16(0)];
+            const head = bytes([...u32(0x04034b50), ...shared]);
+            parts.push(head, name, body);
+            const entry = bytes([...u32(0x02014b50), ...u16(20), ...shared, ...Array(10).fill(0), ...u32(offset)]);
+            directory.push(entry, name);
+            dirSize += entry.length + name.length;
+            offset += head.length + name.length + body.length;
+            if (offset > 16000000) throw Error("Слишком большой документ");
+        }
+        const count = Object.keys(files).length;
+        const end = bytes([...u32(0x06054b50), ...u32(0), ...u16(count), ...u16(count),
+            ...u32(dirSize), ...u32(offset), ...u16(0)]);
+        if(nativeForm)return [...parts,...directory,end];
+        return new Blob([...parts, ...directory, end], {type:mime + type});
+    }
+    function rowsOf(table) {
+        return Array.from(table.rows, row => Array.from(row.cells, cell => cell.innerText.trim()));
+    }
+    function workbook(tables) {
+        const out = {}, refs = [], overrides = [["xl/workbook.xml", "spreadsheetml.sheet.main"]];
+        const ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
+        let names = "";
+        tables.forEach((t, i) => {
+            const path = "worksheets/sheet" + (i + 1) + ".xml", data = rowsOf(t);
+            const grid = data.map((row, k) => '<row r="' + (k + 1) + '">' + row.map(value => {
+                if (value.length > 32767) throw Error("Слишком длинная ячейка");
+                // Только канонические числа, остальные значения (в т.ч. формулы и коды с нулями) остаются текстом.
+                if (/^-?(0|[1-9]\d{0,11})([.,]\d{1,2})?$/.test(value))
+                    return '<c t="n"><v>' + value.replace(",", ".") + '</v></c>';
+                return '<c t="inlineStr"><is><t xml:space="preserve">' + xml(value) + '</t></is></c>';
+            }).join("") + '</row>').join("");
+            out["xl/" + path] = '<worksheet xmlns="' + ns + '"><sheetFormatPr defaultColWidth="22" defaultRowHeight="16"/><sheetData>' + grid + '</sheetData></worksheet>';
+            refs.push(["worksheet", path]);
+            overrides.push(["xl/" + path, "spreadsheetml.worksheet"]);
+            names += '<sheet name="Таблица ' + (i + 1) + '" sheetId="' + (i + 1) + '" r:id="rId' + (i + 1) + '"/>';
+        });
+        out["xl/workbook.xml"] = '<workbook xmlns="' + ns + '" xmlns:r="' + office + '"><sheets>' + names + '</sheets></workbook>';
+        out["xl/_rels/workbook.xml.rels"] = relationships(refs);
+        return zip(packageFiles(out, "xl/workbook.xml", overrides), "spreadsheetml.sheet");
+    }
+    function word(root) {
+        const run = (s,bold,sz) => '<w:r><w:rPr>' + (bold ? "<w:b/>" : "") + '<w:sz w:val="' + sz + '"/></w:rPr><w:t xml:space="preserve">' + xml(s) + '</w:t></w:r>';
+        const para = (s,b=false,sz=23) => '<w:p><w:pPr><w:spacing w:after="110"/></w:pPr>' +
+            s.split(/\r?\n/).map(x=>run(x,b,sz)).join("<w:r><w:br/></w:r>") + '</w:p>';
+        const text = n => n.innerText || n.textContent || "";
+        const render = n => {
+            if (n.nodeType === 3) return n.nodeValue.trim() ? para(n.nodeValue) : "";
+            if (n.nodeType !== 1) return "";
+            const t=n.tagName;
+            if (t==="TABLE") {
+                const borders=["top","left","bottom","right","insideH","insideV"].map(k =>
+                    "<w:" + k + ' w:val="single" w:sz="4" w:color="B8C5CB"/>').join("");
+                const rows=rowsOf(n), count=Math.max(1,...rows.map(row=>row.length));
+                return '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/><w:tblBorders>'+borders+
+                    '</w:tblBorders></w:tblPr><w:tblGrid>'+('<w:gridCol w:w="'+Math.floor(9500/count)+'"/>').repeat(count)+'</w:tblGrid>'+
+                    rows.map((row,i)=>'<w:tr>'+row.map(v=>'<w:tc><w:tcPr>'+(i===0?'<w:shd w:fill="DDEEEA"/>':"")+
+                    '</w:tcPr>'+para(v,i===0,21)+'</w:tc>').join("")+'</w:tr>').join("")+'</w:tbl><w:p/>';
+            }
+            if(t==="OL"||t==="UL")return Array.from(n.children,(e,k)=>para((t==="OL"?(k+1)+". ":"• ")+text(e))).join("");
+            if(/^H[1-6]$/.test(t))return para(text(n),true,t==="H1"?34:28);
+            if(t==="DIV"&&n.querySelector("table,p,h1,h2,h3,ol,ul,pre"))return Array.from(n.childNodes,render).join("");
+            if(t==="BR")return "<w:p/>";
+            if(["IMG","SCRIPT","STYLE"].includes(t))return "";
+            return para(text(n));
+        };
+        const content=Array.from(root.childNodes,render).join("");
+        const main="word/document.xml";
+        const files={[main]:'<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+content+
+            '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr></w:body></w:document>'};
+        return zip(packageFiles(files,main,[[main,"wordprocessingml.document.main"]]),"wordprocessingml.document");
+    }
+    function download(blob,name) {
+        const url=URL.createObjectURL(blob), link=document.createElement("a");
+        link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();
+        setTimeout(()=>URL.revokeObjectURL(url),60000);
+    }
+    function copy(root,plain,notice) {
+        const range=document.createRange(),selection=window.getSelection();
+        range.selectNodeContents(root);selection.removeAllRanges();selection.addRange(range);
+        const onCopy=e=>{
+            if(!e.clipboardData)return;
+            e.preventDefault();e.clipboardData.setData("text/plain",root.innerText);
+            if(!plain)e.clipboardData.setData("text/html",root.innerHTML);
+        };
+        document.addEventListener("copy",onCopy);
+        let done=false;
+        try{done=document.execCommand("copy")}catch(e){done=false}
+        finally{document.removeEventListener("copy",onCopy)}
+        if(done)selection.removeAllRanges();
+        notice.textContent=done?"Скопировано":"Текст выделен. Нажмите Ctrl+C";
+    }
+    const nav=document.createElement("div");
+    nav.className="reading";document.body.insertBefore(nav,document.body.firstChild);
+    function button(parent,title,handler) {
+        const b=document.createElement("button");b.type="button";b.textContent=title;b.onclick=handler;
+        parent.appendChild(b);return b;
+    }
+    let size=16;
+    try{size=Number(localStorage.getItem("iikona.reading.font"))||16}catch(e){}
+    function setSize(value) {
+        size=Math.min(26,Math.max(14,value));document.body.style.fontSize=size+"px";
+        try{localStorage.setItem("iikona.reading.font",String(size))}catch(e){}
+    }
+    setSize(size);
+    button(nav,"А−",()=>setSize(size-2)).title="Уменьшить шрифт";
+    button(nav,"А+",()=>setSize(size+2)).title="Увеличить шрифт";
+    button(nav,"К последнему ответу",()=>window.scrollTo(0,document.body.scrollHeight));
+    all(document,".message.assistant").forEach((message,index)=>{
+        const root=message.querySelector(".content");if(!root)return;
+        const bar=document.createElement("div"),notice=document.createElement("span");
+        bar.className="answer-tools";notice.setAttribute("role","status");
+        button(bar,"Копировать",()=>copy(root,false,notice)).title="Сохранить форматирование при вставке в Word";
+        button(bar,"Только текст",()=>copy(root,true,notice));
+        function file(label,extension,factory){
+            if (nativeForm) {
+                const link=document.createElement("a");
+                link.textContent=label;link.setAttribute("role","button");bar.appendChild(link);
+                link.href="#iikona-office";
+                function prepare(){
+                    if(link.dataset.ready)return;
+                    try{
+                        const parts=factory();
+                        const encoded=[];
+                        let length=0;
+                        for(const part of parts){
+                            length+=part.length;
+                            if(length>1048576)throw Error("size");
+                            for(let i=0;i<part.length;i+=8192)
+                                encoded.push(String.fromCharCode(...part.subarray(i,i+8192)));
+                        }
+                        link.href="#iikona-office:"+nativeForm+":"+extension+":"+btoa(encoded.join(""));
+                        link.dataset.ready="1";
+                        notice.textContent="";
+                    }catch(e){notice.textContent="Не удалось подготовить файл до 1 МБ. Используйте копирование."}
+                }
+                link.addEventListener("mousedown",prepare);
+                link.addEventListener("focus",prepare);
+                link.onclick=e=>{
+                    prepare();
+                    if(!link.dataset.ready)e.preventDefault();
+                    setTimeout(()=>{link.href="#iikona-office";delete link.dataset.ready},900);
+                };
+                return;
+            }
+            button(bar,label,()=>{
+                try {download(factory(),"Ответ-"+(index+1)+"."+extension);notice.textContent="Если загрузка недоступна, используйте копирование."}
+                catch(e){notice.textContent="Не удалось выгрузить файл. Скопируйте ответ."}
+            });
+        }
+        file("Word","docx",()=>word(root));
+        const tables=all(root,"table");
+        if(tables.length)file("Excel","xlsx",()=>workbook(tables));
+        bar.appendChild(notice);message.insertBefore(bar,message.querySelector(".meta"));
+    });
+})();
+</script>
 <script>
     function forceScrollToBottom() {
         var maxHeight = Math.max(

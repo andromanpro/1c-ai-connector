@@ -48,6 +48,38 @@ class Store:
         self.values.setdefault(name, []).append(raw)
 
 
+def instruction_matches(body, expected):
+    """Match both Responses layouts without accepting a user message or a duplicate."""
+    items = body["input"]
+    if body.get("instructions") == expected:
+        return expected not in json.dumps(items, ensure_ascii=False)
+    if body.get("instructions") or not items:
+        return False
+    first = items[0]
+    return (first.get("type") == "message" and first.get("role") == "developer"
+            and first.get("content") == [{"type": "input_text", "text": expected}]
+            and expected not in json.dumps(items[1:], ensure_ascii=False))
+
+
+class InstructionLayoutTests(unittest.TestCase):
+    def test_instruction_in_header_or_first_developer_message(self):
+        message = {"role": "developer", "type": "message",
+                   "content": [{"type": "input_text", "text": "MARKER"}]}
+        self.assertTrue(instruction_matches({"instructions": "MARKER", "input": []}, "MARKER"))
+        self.assertTrue(instruction_matches({"input": [message]}, "MARKER"))
+
+    def test_missing_reordered_wrong_or_duplicated_instruction_is_rejected(self):
+        message = {"role": "developer", "type": "message",
+                   "content": [{"type": "input_text", "text": "MARKER"}]}
+        user = dict(message, role="user")
+        other = dict(message, content=[{"type": "input_text", "text": "WRONG"}])
+        for items in ([], [user], [other], [other, message], [message, message], [message, user]):
+            with self.subTest(items=items):
+                self.assertFalse(instruction_matches({"input": items}, "MARKER"))
+        self.assertFalse(instruction_matches({"instructions": "MARKER", "input": [message]}, "MARKER"))
+        self.assertFalse(instruction_matches({"instructions": "WRONG", "input": [message]}, "MARKER"))
+
+
 @unittest.skipUnless(os.environ.get("IIKONA_GLM_TEST_CLIENT"), "Set IIKONA_GLM_TEST_CLIENT for native wire verification")
 class GLMWireTests(unittest.TestCase):
     def capture(self, messages):
@@ -95,7 +127,7 @@ class GLMWireTests(unittest.TestCase):
         body = self.capture([{"role": "system", "content": "SYSTEM_CONTRACT_77"},
                              {"role": "developer", "content": "DEVELOPER_CONTRACT_78"},
                              {"role": "user", "content": "USER_DATA_79"}])
-        self.assertEqual(body["instructions"], "SYSTEM_CONTRACT_77")
+        self.assertTrue(instruction_matches(body, "SYSTEM_CONTRACT_77"))
         by_role = lambda role: json.dumps([m for m in body["input"] if m.get("role") == role])
         self.assertIn("DEVELOPER_CONTRACT_78", by_role("developer"))
         self.assertIn("USER_DATA_79", by_role("user"))
@@ -107,11 +139,12 @@ class GLMWireTests(unittest.TestCase):
                              {"role": "user", "content": "OLD_USER_82"},
                              {"role": "assistant", "content": "OLD_ASSISTANT_83"},
                              {"role": "user", "content": "NEW_USER_84"}])
-        self.assertEqual(body["instructions"], "SYSTEM_HISTORY_81")
+        self.assertTrue(instruction_matches(body, "SYSTEM_HISTORY_81"))
         visible = json.dumps(body["input"])
         for text in ["OLD_USER_82", "OLD_ASSISTANT_83", "NEW_USER_84"]:
             self.assertIn(text, visible)
-        self.assertNotIn("SYSTEM_HISTORY_81", visible)
+        self.assertLess(visible.index("OLD_USER_82"), visible.index("OLD_ASSISTANT_83"))
+        self.assertLess(visible.index("OLD_ASSISTANT_83"), visible.index("NEW_USER_84"))
         self.assertNotIn("<skills_instructions>", visible)
 
 

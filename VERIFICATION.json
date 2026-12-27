@@ -1,76 +1,78 @@
 {
-  "version": "1.9.9",
-  "run_id": "20261213T122859Z-2cb0a4531cfc",
-  "source_hash": "ea2cd69c7a0a8ba817e511a738db315abfd2a94daf4200368782e3d19ac2414a",
+  "version": "1.11.0",
+  "run_id": "20261227T044233Z-cd0f3962ecd2",
+  "source_hash": "7d28459285dd10f5e9e9d64bafac637af5be30f7011a5203c157ce146349b093",
   "artifacts": {
-    "ИИКона": "32a7c169485834f6b4aeec745081ff5e518288a211138f9b6ae24e0907650528",
-    "Тесты": "f2bd233c08fc25742d23de566be3f7a4dfb65d1a1ac2b04c9f2066ebaaf31a2e"
+    "ИИКона": "510dc134206e7d5596e513780903c810eea84d61847931d5da16978084808770",
+    "Тесты": "d1c265e6332301aa4af09719c8cec7ee59546e05a92e68ea75d984d04370f802"
   },
   "tests": {
-    "total": 1201,
-    "server": 1153,
-    "client": 48,
+    "total": 1260,
+    "server": 1208,
+    "client": 52,
     "failed": 0,
     "skipped": 0,
     "runner": "EDT/YAxUnit"
   },
-  "roles": [
-    {
-      "profile": "a",
-      "passed": 36
-    },
-    {
-      "profile": "b",
-      "passed": 36
-    },
-    {
-      "profile": "viewer",
-      "passed": 36
-    }
-  ],
+  "roles": {
+    "accounts": 3,
+    "scenarios": 38,
+    "executions": 114,
+    "completed": true,
+    "cleanup_complete": true,
+    "groups": [
+      "два пользователя с одинаковыми правами",
+      "пользователь с дополнительным просмотром общего журнала"
+    ]
+  },
   "sonar": {
     "gate": "OK",
-    "open_issues": 0,
-    "analysis_id": "AaJvY17zdPZq2gVTRNUe"
+    "open": 0,
+    "analysis_id": "AaK11WBNdPZq2gVTUQGr",
+    "sources": 95
   },
-  "product_bsl_verified": 94,
+  "product_bsl_verified": 95,
   "native_compiler": {
-    "product": true,
-    "independent_vendor_bsp": "3.1.11.466"
+    "clean": true,
+    "base": "БСП 3.1.11.466",
+    "compiler": {
+      "exit_code": 0,
+      "diagnostic_count": 0,
+      "flags": [
+        "-ThinClient",
+        "-WebClient",
+        "-Server",
+        "-ExternalConnection",
+        "-ExternalConnectionServer",
+        "-ThickClientManagedApplication",
+        "-ThickClientServerManagedApplication",
+        "-ConfigLogIntegrity",
+        "-IncorrectReferences",
+        "-HandlersExistence"
+      ]
+    },
+    "upgrade": "БСП Демо 1.10.0 RC5 → 1.11.0",
+    "platform": "8.3.27.2342"
   },
   "data_preservation": {
     "tables": 29,
     "verified": true
   },
-  "audit_code": {
-    "default": false,
-    "local_requests": {
-      "default": 0,
-      "legacy": 0,
-      "string": 0,
-      "number": 0,
-      "enabled": 1,
-      "revoked": 0
-    },
-    "original_settings_restored": true
+  "council_tests": [
+    "Совет_СоставСтраницыИСохранностьЧерновика",
+    "Совет_ОднаИнструкцияРазныеМодели",
+    "Совет_ПовторУчастникаОтклонен",
+    "Совет_ОтветыПриходятВОбратномПорядке",
+    "Совет_ПриОтказеРасчетСохраненБезПередачи",
+    "Совет_ВедущийПолучаетТолькоПервуюПаруОдинРаз",
+    "Совет_ПродолжениеЛичногоДиалогаОстаетсяЛичным",
+    "Совет_УдалениеМненияНеУдаляетВторуюБеседу"
+  ],
+  "junit_sha256": "5ede67ca957c771ff0d5168bafeb73772549d0902b7f70bdf776429f6d9d1107",
+  "public_sources": {
+    "product": 338,
+    "tests": 73,
+    "canonical_manifest_sha256": "2956ca37760168a6b54267e3b41bad5604da15c3094e94e6f65a175542a1f6b9"
   },
-  "chat": {
-    "existing_before_after_open": [
-      3,
-      3
-    ],
-    "new_dialog_before_after_reopen": [
-      4,
-      4
-    ],
-    "draft_restored": true,
-    "title_preserved": true
-  },
-  "gemini_docx": {
-    "platform": "Windows",
-    "http_request": "local stub",
-    "documents": 2,
-    "text_only": true,
-    "external_google_api_tested": false
-  }
+  "scope": "Local fixtures. Full development snapshot includes local EDT tooling. The public source manifest covers product and test src trees only."
 }

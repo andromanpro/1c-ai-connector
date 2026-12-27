@@ -1,623 +1,667 @@
 {
   "schema_version": 1,
   "source_versions": {
-    "product": "1.9.4",
-    "shared_tests": "1.9.4"
+    "product": "1.11.0",
+    "shared_tests": "1.11.0"
   },
   "comparison": "Canonical bytes exact; examiner text permits only UTF-8 BOM and line endings",
   "product": {
     "canonical_files": {
+      "Catalogs/ГруппыПользователей/ГруппыПользователей.mdo": {
+        "sha256": "04705c27b8d7a229f8408b03887b0d26436dadd7af81e470f71619a8315e21aa",
+        "normalized_sha256": "87345a9651f9c79d770bd21003a9791c2632e97fcd5383b3e3794a9fd7eed6e9"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ПроверкаПоиска/Form.form": {
+        "sha256": "9578dbd15b75eacb6a45b7936ded5c1a21dff9d57019e153f1f36bb9376b8149",
+        "normalized_sha256": "b5bfa5d722d65dbf875d14dbe4461d8d241501122d50fa2efcbe9b23e6d1dcc2"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ПроверкаПоиска/Module.bsl": {
+        "sha256": "253f0079a47cd38320741c5bce033935b2c933c85987e0eab3a51c938b160b51",
+        "normalized_sha256": "253f0079a47cd38320741c5bce033935b2c933c85987e0eab3a51c938b160b51"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаСписка/Form.form": {
+        "sha256": "3fc2b4758022d356095529404a25078f04f31a41775d9c099c8491f66b09b540",
+        "normalized_sha256": "2eb841e3aa7fe8e82836d7ad63764b7ded7bb7b2a1f915bc41dc756f29d68f76"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "9dda17b5c147c082ff46142799810631fb63098609b80395e89b6d12b7386eef",
+        "normalized_sha256": "9dda17b5c147c082ff46142799810631fb63098609b80395e89b6d12b7386eef"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "a7684d3d6015c7ce5b9b0b620b288c98653a07ecf0ac374a9040a5a9f12c265a",
+        "normalized_sha256": "658517d8931afb045d9c1f02616d19c0bfd4980211b31cc203e73f9c2caca61c"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "e378119e83b1d77a855aa74547934ad2e55cdd7cdc82c21d74f7d44877310f6e",
+        "normalized_sha256": "e378119e83b1d77a855aa74547934ad2e55cdd7cdc82c21d74f7d44877310f6e"
+      },
+      "Catalogs/КИИ_БазаЗнаний/Help/ru.html": {
+        "sha256": "8152bf11290d0d30dca14c6d98d43ab004cbd11c53d35c4d4b0f131d4e5612b0",
+        "normalized_sha256": "8152bf11290d0d30dca14c6d98d43ab004cbd11c53d35c4d4b0f131d4e5612b0"
+      },
+      "Catalogs/КИИ_БазаЗнаний/ObjectModule.bsl": {
+        "sha256": "957f6c1e73af3babf2e6d0a0942459038cbd4884ae4f076fff0299c7f6b40e67",
+        "normalized_sha256": "7940ce0f4a92d50004fd747891acbcaca9e304cc73778ecbc877d28dbab82999"
+      },
+      "Catalogs/КИИ_БазаЗнаний/КИИ_БазаЗнаний.mdo": {
+        "sha256": "e666c75566a514dfe024b8890d00677f3251244635bc3cd70ecf997981317569",
+        "normalized_sha256": "112e280801921b82c03a614d7b0b7035d1203d6b250986c6cf467002dfb290fe"
+      },
+      "Catalogs/КИИ_КатегорииЗнаний/Help/ru.html": {
+        "sha256": "50c4b08c30cdb78987e8da68627d2527416e2e089b51aa23ecf853baf16b1f15",
+        "normalized_sha256": "50c4b08c30cdb78987e8da68627d2527416e2e089b51aa23ecf853baf16b1f15"
+      },
+      "Catalogs/КИИ_КатегорииЗнаний/КИИ_КатегорииЗнаний.mdo": {
+        "sha256": "88a2c278bc94ac29cd9d26dc7119cb0fc019809aa7d527eb6bd71966962a81c9",
+        "normalized_sha256": "1ad9e24dbe0ed5f224e63d7310cd1d4f3754f0286e5d55b54096f0ac01957e06"
+      },
+      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Attributes/Список/ExtInfo/ListSettings.dcss": {
+        "sha256": "543637ca543d7c131f81c73ad3e2d7c72c8d9c340913a5ec87fd687d59fb3af2",
+        "normalized_sha256": "543637ca543d7c131f81c73ad3e2d7c72c8d9c340913a5ec87fd687d59fb3af2"
+      },
+      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Form.form": {
+        "sha256": "755cc83a05be0d615db04b7b11680675978199c49ed30591238e27a1c689ce69",
+        "normalized_sha256": "c124d7b4dea60363e8b4098de46c34ff904e1a7eec7ad83b7c564ee88139430c"
+      },
+      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "80aa267f68e9c3b7d30002855ca53b7548e9e9b9075a94c35d527888d3f14ce5",
+        "normalized_sha256": "80aa267f68e9c3b7d30002855ca53b7548e9e9b9075a94c35d527888d3f14ce5"
+      },
+      "Catalogs/КИИ_МоделиИИ/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "23e1d4677697f48cc154020bf3cb5c6411716da4f48f221110b59b40a544ddd5",
+        "normalized_sha256": "380653b2ec9a6e5b61c39f8dffe08a1a2b71fa65107111e4a31988debe0a2126"
+      },
+      "Catalogs/КИИ_МоделиИИ/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "be31358cb5d792724e1c7094db6804f32ac338d472c5c977c450c881510877b3",
+        "normalized_sha256": "be31358cb5d792724e1c7094db6804f32ac338d472c5c977c450c881510877b3"
+      },
+      "Catalogs/КИИ_МоделиИИ/Help/ru.html": {
+        "sha256": "498129e79b8f21d58a95ede2df58410d2cfc071bcf9228fca3614a9459210dcf",
+        "normalized_sha256": "905f0a83ad1e95c12adff12323719d4fabe7ae0a2bb50d89262bee7c4b3c526b"
+      },
+      "Catalogs/КИИ_МоделиИИ/ManagerModule.bsl": {
+        "sha256": "ab090189b37b53e497864ab85625edc4a093e917272deb7702b8e5cf4f966aeb",
+        "normalized_sha256": "ab090189b37b53e497864ab85625edc4a093e917272deb7702b8e5cf4f966aeb"
+      },
+      "Catalogs/КИИ_МоделиИИ/ObjectModule.bsl": {
+        "sha256": "af740341ca514a0f73ed7e4f5cdcf82a0984b55a1a182ab9e2a96d49c51e6007",
+        "normalized_sha256": "af740341ca514a0f73ed7e4f5cdcf82a0984b55a1a182ab9e2a96d49c51e6007"
+      },
+      "Catalogs/КИИ_МоделиИИ/Templates/ПредустановленныеМодели/Template.txt": {
+        "sha256": "34d1467eab37d401f42e6bbf1b8d76fce6b640108ae11660194652ab6edf2d6a",
+        "normalized_sha256": "0e9940f85911505cebdff5e0be6ca8ff09381b16fed53308dd752ab363d3ed39"
+      },
+      "Catalogs/КИИ_МоделиИИ/КИИ_МоделиИИ.mdo": {
+        "sha256": "8778c9f0214cc12ff3fadecf1c5037b25a122dc60e237792bd1ae3ded694615c",
+        "normalized_sha256": "0dd6849561e0ac86f82a724ec4179f256bb492eb6d97d5b181480c22ed596713"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ЛичныйВход/Form.form": {
+        "sha256": "f38f4bb3f5a703e3c57c1c818476c80e09d8b12d4815b06e56011a3733a36da4",
+        "normalized_sha256": "e60789285d1ed60546793bde5996ad4bf63fbbdbc4e89af70799f69faa8c687b"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ЛичныйВход/Module.bsl": {
+        "sha256": "d77260bd2014cf7288fababd3f19ec9cf73c7dad66e1baf12d0c4c36790d167d",
+        "normalized_sha256": "d77260bd2014cf7288fababd3f19ec9cf73c7dad66e1baf12d0c4c36790d167d"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаСписка/Form.form": {
+        "sha256": "f3127ac76f1b019e1303ce746acbda19fc2742cc7492f5696b5e6d9f626e09a8",
+        "normalized_sha256": "3b5255c5b320e5a308bd144ff1bb090ac4b1416b348f0ccb3fe6e78c7976aa3f"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "3261bb834d9611b987fe53b8d3293a64931131121cddaffe6b99e9d3a1e653c3",
+        "normalized_sha256": "3261bb834d9611b987fe53b8d3293a64931131121cddaffe6b99e9d3a1e653c3"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "ce4b13fa22f7ffdad3bed007649ae84b233945c6468130d3f19dc7e584c3825d",
+        "normalized_sha256": "6670822896fcfb58a02f81964adeea80e10e37a0442471c996d1c6a5f82becfb"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "09fd25b0b0575ed571609928ac842ad2cfec5066d1572b0522676e2926a1e366",
+        "normalized_sha256": "09fd25b0b0575ed571609928ac842ad2cfec5066d1572b0522676e2926a1e366"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/Help/ru.html": {
+        "sha256": "91514800c15582b524495d18d3b78514dbea5603a4770c3feef1b3438c7f4455",
+        "normalized_sha256": "91514800c15582b524495d18d3b78514dbea5603a4770c3feef1b3438c7f4455"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/ObjectModule.bsl": {
+        "sha256": "db1ef3be07c8d451130d5646ec16ecb2cee359253972aacd9fc724f70eaaee0b",
+        "normalized_sha256": "db1ef3be07c8d451130d5646ec16ecb2cee359253972aacd9fc724f70eaaee0b"
+      },
+      "Catalogs/КИИ_ПодключенияКБазам/КИИ_ПодключенияКБазам.mdo": {
+        "sha256": "60c36975acfb1f4482e35c7dd7d863220a90dd0bb384a05a22d1f15af4e67a16",
+        "normalized_sha256": "2ec1dba2c5718985846fb87f70a1ba4277383231a9a4559f58be57558669d526"
+      },
+      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаСписка/Form.form": {
+        "sha256": "7b1744f6bf2cfec819c28126569ec28b8881bee16444a56c19b2097dacc2afe8",
+        "normalized_sha256": "a5ba82686b3b0199a53c267b30700cd4dd1f1f37df7c39a430664ad1896f483b"
+      },
+      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "227272d3011e3cfc3ef2f600b487d5f60d47ab55944c0dd5ecdb0dadb659e7df",
+        "normalized_sha256": "a355e2f22f4b7f7e2e1f7172d2de5e03d27086906eb1a175a9c2327ff8b53cbe"
+      },
+      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "c2437458dffad5397608e9d8e713a452b1169154740e80472dec6e59b1c89f80",
+        "normalized_sha256": "c2437458dffad5397608e9d8e713a452b1169154740e80472dec6e59b1c89f80"
+      },
+      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Help/ru.html": {
+        "sha256": "962e86dc6950a75efc4d96e59de42df3ffd849ed01be16be5e4d298be79ed96b",
+        "normalized_sha256": "962e86dc6950a75efc4d96e59de42df3ffd849ed01be16be5e4d298be79ed96b"
+      },
+      "Catalogs/КИИ_ПравилаИгнорированияОшибок/КИИ_ПравилаИгнорированияОшибок.mdo": {
+        "sha256": "9cb68c87e2a57798fd2d909734ff76d719d95c11a5a7f01916d09c5e6d816c55",
+        "normalized_sha256": "50e342e54896ff02ddcb7b62daf5deb5c8c22427372fb6bea7cddf60be8bab76"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаСписка/Form.form": {
+        "sha256": "944a0f0bdcc06d5418110d63fb0633479923ffcb3c64ab676fd2dcb30bd1d622",
+        "normalized_sha256": "05e85cc222f8f4205daa76fbc252615be9bc05fa976ee0a4735536be3fb6ba08"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "0054a62d1e8dc85e09fb01a86021ba31949c3b497ce367e9b8dd1a48ad4a92c6",
+        "normalized_sha256": "0054a62d1e8dc85e09fb01a86021ba31949c3b497ce367e9b8dd1a48ad4a92c6"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "be1dadc9d1bdb83833670953680846f056b3340e17fe8902ed330eaa5442794d",
+        "normalized_sha256": "31e25a0a083e2c0bb6b27f46fa83576493cc86eb49254b5fb08bfdcbe61b6e15"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "45d263f1678514b886522bb06bc3b341331a98a1e2f60d93d79c2456720c3b0d",
+        "normalized_sha256": "45d263f1678514b886522bb06bc3b341331a98a1e2f60d93d79c2456720c3b0d"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/Help/ru.html": {
+        "sha256": "09e61db91444507166f8477f91a6652a11bbd67b996d5f4ebfb2140136f87ed4",
+        "normalized_sha256": "09e61db91444507166f8477f91a6652a11bbd67b996d5f4ebfb2140136f87ed4"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/ObjectModule.bsl": {
+        "sha256": "6f0a2add475fe9d2675291a913fae6ea9affc9efcedd798679b1b96b7993a0f4",
+        "normalized_sha256": "980596437111edbe35fcd2ce129d5a113b4b520dee6dcecb86a75632ccf7e704"
+      },
+      "Catalogs/КИИ_ФрагментыЗнаний/КИИ_ФрагментыЗнаний.mdo": {
+        "sha256": "73324f6400841075f52df9b601e6ca077ce4173f5b0974a5881d01da78dac791",
+        "normalized_sha256": "8dbe44214faf7db62183466224822d711b376144e5367d576fbb6c5ea98c6c59"
+      },
+      "Catalogs/КИИ_ЭкспертыИИ/Forms/ФормаЭлемента/Form.form": {
+        "sha256": "d123cbb54fa3fa4029e4b79312f78dbb2dc0cd33d42769f59fb050651a55866e",
+        "normalized_sha256": "69cc337e8ef0bc81b869f73e85594d82c6e7328f37b5986e5b3df4706f3c2489"
+      },
+      "Catalogs/КИИ_ЭкспертыИИ/Forms/ФормаЭлемента/Module.bsl": {
+        "sha256": "d319cebdece85904e4f05b8915080245f9323256efcc0eb48d1c6d663b4c9be0",
+        "normalized_sha256": "d319cebdece85904e4f05b8915080245f9323256efcc0eb48d1c6d663b4c9be0"
+      },
+      "Catalogs/КИИ_ЭкспертыИИ/Help/ru.html": {
+        "sha256": "9650312b00365e9380e12a7ee28d02bed36f7a21e1a3efe219846de59e345dd0",
+        "normalized_sha256": "dee3741d58fd1295d581738c10d91320503505e850eca79c840b4ebda29d8d31"
+      },
+      "Catalogs/КИИ_ЭкспертыИИ/КИИ_ЭкспертыИИ.mdo": {
+        "sha256": "fe4c01d16e0160984cb1361a228d574081b13f6b5e224d1aa2bbaaed3979af52",
+        "normalized_sha256": "27fe93dde5ab326bb118cd5f10966593f0e42ada21cd7603eb2d2469b5a60739"
+      },
+      "Catalogs/Пользователи/Пользователи.mdo": {
+        "sha256": "7be625609a88399de8ce1991b3ab35a91fc30b6a9e3e805b3538f5051c3ef909",
+        "normalized_sha256": "d8e208e7be4a05a42b9598240fb0945e8d64c9f3213421b992b479bcec9dbbc7"
+      },
+      "CommandGroups/КИИ_Администрирование/КИИ_Администрирование.mdo": {
+        "sha256": "70e457c08f0aba6af9d323f1c5a3876ed6db247473285d5eb39beaba1dc3d818",
+        "normalized_sha256": "6c8160940aac7d70057cef1bc5180f78d36485d2f24e7f0e5114c8cddd197caf"
+      },
+      "CommandGroups/КИИ_Знания/КИИ_Знания.mdo": {
+        "sha256": "3c686344379e8c1190f280462e79aba761fa6c9e22b2ac41cb94dcd299006c31",
+        "normalized_sha256": "3fbb44c15a794bb68cbf1252c43ac75a9d98d2f1dd0d92bd010f70ecf43d3e37"
+      },
+      "CommandGroups/КИИ_Мониторинг/КИИ_Мониторинг.mdo": {
+        "sha256": "439200efb6dccea560af94603eb62a4f6287a4fc585fd0cc8faeeff30701bd18",
+        "normalized_sha256": "3d117574c9b285339cc13d816b7b9a8537162e84185f49be6bdaee7bdbda974c"
+      },
+      "CommandGroups/КИИ_РаботаСИИ/КИИ_РаботаСИИ.mdo": {
+        "sha256": "0a81beb03fbd8c09234235b7e1137f574f375e1dddf3b56fa1259414ed0274d3",
+        "normalized_sha256": "ab67bdd2d516c40adf34ea2607abda588aae2a3a3949016408bc9c29ff29c93b"
+      },
+      "CommonModules/КИИ_HTTPКлиент/Module.bsl": {
+        "sha256": "499edaff5f2fa3a4ab7775468c6c6bece4a9794a1f0a44cec3d9e349fb398a87",
+        "normalized_sha256": "499edaff5f2fa3a4ab7775468c6c6bece4a9794a1f0a44cec3d9e349fb398a87"
+      },
+      "CommonModules/КИИ_HTTPКлиент/КИИ_HTTPКлиент.mdo": {
+        "sha256": "39462f43f079896c7a9e9e6681ec6fabc16246b6a6a2c6c74edf9042478b6cb8",
+        "normalized_sha256": "f8af783ac7c80ec9f4d68aae86269927a5a5b024df4af0ba62607102b0874c37"
+      },
+      "CommonModules/КИИ_RAG/Module.bsl": {
+        "sha256": "7cd1c69b4b6a576f9a27820e0d0e4e5883715b2c21aa9afdb7b74bd02bfaa8a7",
+        "normalized_sha256": "7cd1c69b4b6a576f9a27820e0d0e4e5883715b2c21aa9afdb7b74bd02bfaa8a7"
+      },
+      "CommonModules/КИИ_RAG/КИИ_RAG.mdo": {
+        "sha256": "ee8f604ce2be85810b93b0ba1e1e0ea8bdd1b1bae45bddf33fdb894ed7788e06",
+        "normalized_sha256": "08f4c883873e10de70cedbccec42dc8b4e94a075c0c32b4a92b01522575af47d"
+      },
+      "CommonModules/КИИ_RAGQdrant/Module.bsl": {
+        "sha256": "2def75a614cbb90c8d535e98bbea05fd8d4672b4f07ec8fd6d1a49cd035af484",
+        "normalized_sha256": "2def75a614cbb90c8d535e98bbea05fd8d4672b4f07ec8fd6d1a49cd035af484"
+      },
+      "CommonModules/КИИ_RAGQdrant/КИИ_RAGQdrant.mdo": {
+        "sha256": "a6d1a2f4c2e3fae751d5efb4c0b95ebf06470581105fd1e64060d8e6c03f774f",
+        "normalized_sha256": "c7a0766bc1593ecef0c66c89fc68f1ef0dacc27ed315c9460482191ea0dbbc20"
+      },
+      "CommonModules/КИИ_RAGЭмбеддинги/Module.bsl": {
+        "sha256": "1921accdcaf0eede5f2250fc6002b6c062bc6bb84f583e7cecc754c96c27f373",
+        "normalized_sha256": "1921accdcaf0eede5f2250fc6002b6c062bc6bb84f583e7cecc754c96c27f373"
+      },
+      "CommonModules/КИИ_RAGЭмбеддинги/КИИ_RAGЭмбеддинги.mdo": {
+        "sha256": "5470b6d8e1d66cf5267a2e65f0b3423d3d4261975060f9bdc4ef0b8172fcab6e",
+        "normalized_sha256": "a9d50bab9dc635420cb04af2f662c4c90a037721564c44fa94f0c2d9aa35049b"
+      },
+      "CommonModules/КИИ_TelegramУведомления/Module.bsl": {
+        "sha256": "c30b715667fa62530f08e6c199de7a8035ebb6b872f51ad0ed048e7aa762f4d7",
+        "normalized_sha256": "c30b715667fa62530f08e6c199de7a8035ebb6b872f51ad0ed048e7aa762f4d7"
+      },
+      "CommonModules/КИИ_TelegramУведомления/КИИ_TelegramУведомления.mdo": {
+        "sha256": "7e46a5cd60bd974debf493ce9b50a1557a521c6eb3bd2204c0ef60dbdec487b5",
+        "normalized_sha256": "9b6b3ec554520dd3d1f62c45acaf257f1e3a8df3bf3b3e07df6e664fc3fe2e64"
+      },
+      "CommonModules/КИИ_АгентАнализа/Module.bsl": {
+        "sha256": "0fdfd6763d2cd6190756a39cd5ea0a8365df167c79d8d4fb65212084529e3a93",
+        "normalized_sha256": "0fdfd6763d2cd6190756a39cd5ea0a8365df167c79d8d4fb65212084529e3a93"
+      },
+      "CommonModules/КИИ_АгентАнализа/КИИ_АгентАнализа.mdo": {
+        "sha256": "7401fd193dc54b6cefc0fba1dff44b735da2af20b8a12a7028bcc4e21535fca6",
+        "normalized_sha256": "9508ad43cc8c5edd19610c27ba1a034ea866dc069c6b3e178e65cdcbc04f6ed5"
+      },
+      "CommonModules/КИИ_АнализКонфигурации/Module.bsl": {
+        "sha256": "210b40ee177a8f75098f516c3b36e6560b467a4e4b06baf8e26bde9059b69ead",
+        "normalized_sha256": "4f76fc9e678c48c85d4128deb22863ccba4058d6e5fdcf940552d8d47db9f06e"
+      },
+      "CommonModules/КИИ_АнализКонфигурации/КИИ_АнализКонфигурации.mdo": {
+        "sha256": "41b0d5302d93caace594873fa4a88f74d07bae03501b43a251a875572c63a953",
+        "normalized_sha256": "5d252dc6fe8914da90a8bba5dcd0496dd771b9994c49e0b9de7725bedbcdf41c"
+      },
+      "CommonModules/КИИ_АудиторКода/Module.bsl": {
+        "sha256": "0c6ed4f2538cf0d6b407839bf9c43b3d6d5b34534cfd2f6c07c45e5fae0aa677",
+        "normalized_sha256": "0c6ed4f2538cf0d6b407839bf9c43b3d6d5b34534cfd2f6c07c45e5fae0aa677"
+      },
+      "CommonModules/КИИ_АудиторКода/КИИ_АудиторКода.mdo": {
+        "sha256": "4a459a1ed8018bab75b14bc02e913afb2c97994b10c6283e35795f83ab934f66",
+        "normalized_sha256": "7cf41bb0239430681f4e0140acbb84fb0ea09def1a9abc5b53c1378cfe77c1f3"
+      },
+      "CommonModules/КИИ_ВнешнийАнализатор/Module.bsl": {
+        "sha256": "117f1a483e2d057a6b049f1f9e8d301953de1d5bcb6f42fadbf375ec362ed9e6",
+        "normalized_sha256": "117f1a483e2d057a6b049f1f9e8d301953de1d5bcb6f42fadbf375ec362ed9e6"
+      },
+      "CommonModules/КИИ_ВнешнийАнализатор/КИИ_ВнешнийАнализатор.mdo": {
+        "sha256": "0fa638c87adc6a91c68b36fcdd07177d45c0bd20f1efe07c7f8fac03ef271d8f",
+        "normalized_sha256": "b3d7bc45e1a989a5e33b792e54c9ba4b466fa3d83184d5a6e2c9f474e8dd4f38"
+      },
+      "CommonModules/КИИ_ИнтерфейсВызовСервера/Module.bsl": {
+        "sha256": "d6032d6b98ab644fb5b622c34c133512aa5ac7947042877485cdc8e616ec8326",
+        "normalized_sha256": "d6032d6b98ab644fb5b622c34c133512aa5ac7947042877485cdc8e616ec8326"
+      },
+      "CommonModules/КИИ_ИнтерфейсВызовСервера/КИИ_ИнтерфейсВызовСервера.mdo": {
+        "sha256": "1f34b6eb4726ac55386ff6c94f42ac6d81bccd5f0422dc8ec9bb6c98cc1edc7d",
+        "normalized_sha256": "9afd888e4b63a75dd9a752fec76e25ccae6e0a567c9b269ab492f7b7296f5c66"
+      },
+      "CommonModules/КИИ_ИнтерфейсКлиент/Module.bsl": {
+        "sha256": "3a5ce95f57ad897e4e934f211a66efd8d171972874771e9363452bac949ace53",
+        "normalized_sha256": "3a5ce95f57ad897e4e934f211a66efd8d171972874771e9363452bac949ace53"
+      },
+      "CommonModules/КИИ_ИнтерфейсКлиент/КИИ_ИнтерфейсКлиент.mdo": {
+        "sha256": "02c34a8b7e362d959863119113f4417a01fd4ce976156c128de9c5bae965dc30",
+        "normalized_sha256": "d909567428d202e2d98fbd096f6b484dd82a8d4bcc137c7597fef5a91f2cb22a"
+      },
+      "CommonModules/КИИ_КоннекторAnthropic/Module.bsl": {
+        "sha256": "f0b0fdaab41b229c2ebcdf81213d9778189b40013e66b56455107893e58b5221",
+        "normalized_sha256": "f0b0fdaab41b229c2ebcdf81213d9778189b40013e66b56455107893e58b5221"
+      },
+      "CommonModules/КИИ_КоннекторAnthropic/КИИ_КоннекторAnthropic.mdo": {
+        "sha256": "5c47c9340fed36d95545fd9023b2cf9b3e63e30f047acc9380d11bb8e3c2ac1e",
+        "normalized_sha256": "0c27ce21466ca09c5ca48dd175dabe4a32d1eb9fae5032e3492e75e3eaffeb2c"
+      },
+      "CommonModules/КИИ_КоннекторGigaChat/Module.bsl": {
+        "sha256": "1f6d0a5036934c3ad3b7534f6bd266bd9f4602ea1d2ea3278b2e5c7958fd4b41",
+        "normalized_sha256": "2481b4b89c2b04dbf074916d0c0b20e63cd1617c359d3364794d56c3b63c5cbb"
+      },
+      "CommonModules/КИИ_КоннекторGigaChat/КИИ_КоннекторGigaChat.mdo": {
+        "sha256": "a3e10908ef804747c8628f448f627ee84361dcf382089417f3e739377821ced0",
+        "normalized_sha256": "975624ad73857303dd6cc4e751e058c1ebb4726280ffbe1d5c8e20c72867538c"
+      },
+      "CommonModules/КИИ_КоннекторGoogle/Module.bsl": {
+        "sha256": "293f0f14ba65b9adcd49d0df42e4eda55ea112dbaccebb355e6a23b26f3466dc",
+        "normalized_sha256": "293f0f14ba65b9adcd49d0df42e4eda55ea112dbaccebb355e6a23b26f3466dc"
+      },
+      "CommonModules/КИИ_КоннекторGoogle/КИИ_КоннекторGoogle.mdo": {
+        "sha256": "26881558c35c8f540bc4154b92a8246ca33ce7e28cf34067f37ebea981be902b",
+        "normalized_sha256": "cf0ea786b3bdd097c38933d845bfd248125de6ff44efc5bb19f57e828ff0c6e2"
+      },
+      "CommonModules/КИИ_КоннекторOpenAI/Module.bsl": {
+        "sha256": "16a0030aeefd45dcc2afd2f2e337f3c7a9d97f3c248836d29202ebae2b41b5f3",
+        "normalized_sha256": "16a0030aeefd45dcc2afd2f2e337f3c7a9d97f3c248836d29202ebae2b41b5f3"
+      },
+      "CommonModules/КИИ_КоннекторOpenAI/КИИ_КоннекторOpenAI.mdo": {
+        "sha256": "c5d804125af9d34521c6d048ee7104beef0d90db9ba2321558051af212720f95",
+        "normalized_sha256": "8dce47ff8c565824714452e8b997587c9f437c5eab14b9e9bac000497a440a3e"
+      },
+      "CommonModules/КИИ_КоннекторYandex/Module.bsl": {
+        "sha256": "43bb951f2740a29c3d3bfb38ce4f8c544ff03841f0f128d0ad1e61a4ee82cc87",
+        "normalized_sha256": "43bb951f2740a29c3d3bfb38ce4f8c544ff03841f0f128d0ad1e61a4ee82cc87"
+      },
+      "CommonModules/КИИ_КоннекторYandex/КИИ_КоннекторYandex.mdo": {
+        "sha256": "c32b01de44d196315630af3259ca7720b0474e52d4902bf64ea71303df9d6de7",
+        "normalized_sha256": "1f8230b8cb7acfb57e35c80e3c8d6d1d1abe9d81f1e79fbab5f74ccca0ecbcec"
+      },
+      "CommonModules/КИИ_КоннекторИИ/Module.bsl": {
+        "sha256": "0a107ac86f93fa2121d0016203f1a25ca9ac6397f26f7f35843a7fdcce9777f0",
+        "normalized_sha256": "0a107ac86f93fa2121d0016203f1a25ca9ac6397f26f7f35843a7fdcce9777f0"
+      },
+      "CommonModules/КИИ_КоннекторИИ/КИИ_КоннекторИИ.mdo": {
+        "sha256": "42931059030fe462350ef659062f846e012cdc3ecc2ea6a1cba044cae9baaa22",
+        "normalized_sha256": "511f9fe527010ba0b7841df2a9557384d1f176e62da5b64f6aa61a4ca831139f"
+      },
+      "CommonModules/КИИ_КоннекторИИОбщий/Module.bsl": {
+        "sha256": "7bc89efe444e1cf79b3abbc70dd7bd4848603f8e5d4bab938358fc7457b2a8e3",
+        "normalized_sha256": "7bc89efe444e1cf79b3abbc70dd7bd4848603f8e5d4bab938358fc7457b2a8e3"
+      },
+      "CommonModules/КИИ_КоннекторИИОбщий/КИИ_КоннекторИИОбщий.mdo": {
+        "sha256": "f079bf0f34e2981f36f229d14dec4af5e44ee3a53f5faa6a9f3155b0a61ea5c4",
+        "normalized_sha256": "0f61d826c678307af32bbb6ac4df260c0fa54e9a4292fdb23ba5f35060e96695"
+      },
+      "CommonModules/КИИ_КонтекстДиалога/Module.bsl": {
+        "sha256": "3fb821eb9ec4cfe2f53063255ff266fa8df16f99e410df698967e0e81d9dcb61",
+        "normalized_sha256": "3fb821eb9ec4cfe2f53063255ff266fa8df16f99e410df698967e0e81d9dcb61"
+      },
+      "CommonModules/КИИ_КонтекстДиалога/КИИ_КонтекстДиалога.mdo": {
+        "sha256": "6f017dc4ebe536deb7665321ab3bfe053bd5d10983fc3956d657811477c59312",
+        "normalized_sha256": "b084cf7f4717875001fce7b3949d2cd78770bce5ba29fd710870c6c649965f40"
+      },
+      "CommonModules/КИИ_КонтрольПерсональныхДанных/Module.bsl": {
+        "sha256": "104f47ed49d33e6fc6cdb17ad00520d26b30d9eddc1f49c7a11be8253dfcbb55",
+        "normalized_sha256": "104f47ed49d33e6fc6cdb17ad00520d26b30d9eddc1f49c7a11be8253dfcbb55"
+      },
+      "CommonModules/КИИ_КонтрольПерсональныхДанных/КИИ_КонтрольПерсональныхДанных.mdo": {
+        "sha256": "4017d97deed35eb14179d9248d63954476146f145ef132454852cb3853a209cc",
+        "normalized_sha256": "f4f4776ba7c3586594046b27f16ae8b325f5e3b34b1b37e0cadc7acc8c226284"
+      },
+      "CommonModules/КИИ_МаркдаунПарсерКлиентСервер/Module.bsl": {
+        "sha256": "881233cad445a09942fb94de7d95c1b92789ada539cdb4a531c0292668698906",
+        "normalized_sha256": "881233cad445a09942fb94de7d95c1b92789ada539cdb4a531c0292668698906"
+      },
+      "CommonModules/КИИ_МаркдаунПарсерКлиентСервер/КИИ_МаркдаунПарсерКлиентСервер.mdo": {
+        "sha256": "7ddc486741b362a6f34608d10443f8fb43da0362f9cbeb6941b0b4c41515a0a7",
+        "normalized_sha256": "b846b47bb96c46b12b32152f6f98c7ea9de8b54e416f84cb04a5d3bae5da2cd6"
+      },
+      "CommonModules/КИИ_МониторингОшибок/Module.bsl": {
+        "sha256": "a55ca250ad12f38c19a8c987fb20ef21bdf63c70458fe4f2c21168a2f19e5765",
+        "normalized_sha256": "a55ca250ad12f38c19a8c987fb20ef21bdf63c70458fe4f2c21168a2f19e5765"
+      },
+      "CommonModules/КИИ_МониторингОшибок/КИИ_МониторингОшибок.mdo": {
+        "sha256": "bfac89a8afdc977455ef05e732e674ad95fa7ee45ed7830e87f2d2623f9219e4",
+        "normalized_sha256": "0f359f9bcf1abc94ffe71cc642ac22cfd13d96edf1e69eec027f1e883b1c5b89"
+      },
+      "CommonModules/КИИ_МониторингОшибокTelegram/Module.bsl": {
+        "sha256": "5947af4395251ac24a15fc3a59691443045690c17af84383a4a7052eb75081f5",
+        "normalized_sha256": "5947af4395251ac24a15fc3a59691443045690c17af84383a4a7052eb75081f5"
+      },
+      "CommonModules/КИИ_МониторингОшибокTelegram/КИИ_МониторингОшибокTelegram.mdo": {
+        "sha256": "724e8836c21ea7e1afa5599ef6d1b76f39edf75d6f90874f6258c288f2edaaec",
+        "normalized_sha256": "1d3261872a6c15e4feec4ed22cba7a3467df4598af8d55682ab8d176fd062c98"
+      },
+      "CommonModules/КИИ_МониторингОшибокАнализ/Module.bsl": {
+        "sha256": "0218933b08ccb79848e0f09a69ca72adc267f691cf3626fa26094e619bcc6f02",
+        "normalized_sha256": "0218933b08ccb79848e0f09a69ca72adc267f691cf3626fa26094e619bcc6f02"
+      },
+      "CommonModules/КИИ_МониторингОшибокАнализ/КИИ_МониторингОшибокАнализ.mdo": {
+        "sha256": "90747c1ead02fb927d0ad52acc57f93b5f757ef339891910a9d8187a538f73f9",
+        "normalized_sha256": "dc42905b2c06aeff182b85d3d353739777083f4323c0b85d846ba57926d9ab36"
+      },
+      "CommonModules/КИИ_МониторингОшибокДашборд/Module.bsl": {
+        "sha256": "d0d7e942689cd64e14d513f5cedc9a59433c5c47c020ac4acbab4cb26eebb841",
+        "normalized_sha256": "d0d7e942689cd64e14d513f5cedc9a59433c5c47c020ac4acbab4cb26eebb841"
+      },
+      "CommonModules/КИИ_МониторингОшибокДашборд/КИИ_МониторингОшибокДашборд.mdo": {
+        "sha256": "540104bd5da65f4cd854fd9465372dd0da6d5cd33252a0e9e2c3e927c1ef42bb",
+        "normalized_sha256": "faa86f88a0caf8d1719c6713d067b101576e1c0dd39cb45aac6c4b11cbdb62cb"
+      },
+      "CommonModules/КИИ_МониторингОшибокДашбордКлиентСервер/Module.bsl": {
+        "sha256": "afb09f09e6c834c966d48d32e2f437b34a8a4e1dd4b591aa6169e83afc1c285f",
+        "normalized_sha256": "afb09f09e6c834c966d48d32e2f437b34a8a4e1dd4b591aa6169e83afc1c285f"
+      },
+      "CommonModules/КИИ_МониторингОшибокДашбордКлиентСервер/КИИ_МониторингОшибокДашбордКлиентСервер.mdo": {
+        "sha256": "66d2af2757b4cc2231f44cc29569a1f7a89f0354ba3661581e812bd2da5266e7",
+        "normalized_sha256": "66e02070e0849d0adbf45d3c9f451fbddd440686e56edc7733e49d05dd269321"
+      },
+      "CommonModules/КИИ_МониторингОшибокЖР/Module.bsl": {
+        "sha256": "2c4150ac6b0d4335413e62e2e9d2512d3054ba1c4b2a8d6e0ad9c54cabfc84b6",
+        "normalized_sha256": "2c4150ac6b0d4335413e62e2e9d2512d3054ba1c4b2a8d6e0ad9c54cabfc84b6"
+      },
+      "CommonModules/КИИ_МониторингОшибокЖР/КИИ_МониторингОшибокЖР.mdo": {
+        "sha256": "3f4f5e51389fc266976c09d6be7841238c2cb7bff57d10113506a14e93241c9b",
+        "normalized_sha256": "6807f4635214e405a133e11623380d18289667a3ce73bb43fbdf8397b4d356d8"
+      },
+      "CommonModules/КИИ_МониторингОшибокКлиент/Module.bsl": {
+        "sha256": "360f20f82756f65b19746bb7542ddc1dcaf6714cfd3fbe1ba5f29eba8aeff902",
+        "normalized_sha256": "360f20f82756f65b19746bb7542ddc1dcaf6714cfd3fbe1ba5f29eba8aeff902"
+      },
+      "CommonModules/КИИ_МониторингОшибокКлиент/КИИ_МониторингОшибокКлиент.mdo": {
+        "sha256": "c1becf8b02a4b0e63621059d7ce9594b67bae9d9fee0c9445cd890b6b1e28705",
+        "normalized_sha256": "e58844badc0acc5d0b7195ccf53be47bca95ac7347e8548cc82b69b91ed22533"
+      },
+      "CommonModules/КИИ_МониторингОшибокРегистры/Module.bsl": {
+        "sha256": "155ffd77e952dd97439a060acd3b9fe93105c3c92a167c9c4493932208394ea3",
+        "normalized_sha256": "155ffd77e952dd97439a060acd3b9fe93105c3c92a167c9c4493932208394ea3"
+      },
+      "CommonModules/КИИ_МониторингОшибокРегистры/КИИ_МониторингОшибокРегистры.mdo": {
+        "sha256": "0d4c55bb90e2103863f6d0fd0617d6794dc894a453e1192a520862b3a9fdfdc3",
+        "normalized_sha256": "7ff42f4322c58a3ee892945f6b01fcdd7cba3169bb219279b14ca180c44eeafa"
+      },
+      "CommonModules/КИИ_ОчередьQdrant/Module.bsl": {
+        "sha256": "2b8e97124e96fd2cd18134fed8dd1abc9a6232d0b0464771d6ed21de92d1ece3",
+        "normalized_sha256": "2b8e97124e96fd2cd18134fed8dd1abc9a6232d0b0464771d6ed21de92d1ece3"
+      },
+      "CommonModules/КИИ_ОчередьQdrant/КИИ_ОчередьQdrant.mdo": {
+        "sha256": "918dfdc49bee29039d9d3ebec195bc0c91311cdddfe94e32d8a7b0b47c06a8c5",
+        "normalized_sha256": "20b70ef3f17a1540486d2967361d956aa7963822cb3e9bf850ab06b3faf3aeda"
+      },
+      "CommonModules/КИИ_ПодключенияКБазам/Module.bsl": {
+        "sha256": "b472dd6e7c05ac687ac3c1f54a4f33d3f1448fd9bf6baf3aefeb420e6db3a474",
+        "normalized_sha256": "b472dd6e7c05ac687ac3c1f54a4f33d3f1448fd9bf6baf3aefeb420e6db3a474"
+      },
+      "CommonModules/КИИ_ПодключенияКБазам/КИИ_ПодключенияКБазам.mdo": {
+        "sha256": "7e200b6fdc6f24b0c9bbe5846f158deab21fe4b65fd025ed0e278f5f8c7b74c4",
+        "normalized_sha256": "9fbef33c0533efcbc1726d8eb40aa916c5e3af585e78de161472b4f001e96e49"
+      },
+      "CommonModules/КИИ_ПравилаПерсональныхДанных/Module.bsl": {
+        "sha256": "06a6e03279e0baafc169bd89d46d5b0de68270379a723803998da26bd6a27ada",
+        "normalized_sha256": "06a6e03279e0baafc169bd89d46d5b0de68270379a723803998da26bd6a27ada"
+      },
+      "CommonModules/КИИ_ПравилаПерсональныхДанных/КИИ_ПравилаПерсональныхДанных.mdo": {
+        "sha256": "b5493cab4a652d7b0de3d43d7ba3b1392d6bf96a88aa2214e79bd480f190b4ed",
+        "normalized_sha256": "b7f39e5339f5547b8d38d36045a077e8cd72fa3df690f206f97ce6d060d94ecf"
+      },
+      "CommonModules/КИИ_ПроверкаПоискаКлиент/Module.bsl": {
+        "sha256": "6c4c420a09451d973ea51fa5ed601c3e92b898004cffa63264236404a062d9b2",
+        "normalized_sha256": "6c4c420a09451d973ea51fa5ed601c3e92b898004cffa63264236404a062d9b2"
+      },
+      "CommonModules/КИИ_ПроверкаПоискаКлиент/КИИ_ПроверкаПоискаКлиент.mdo": {
+        "sha256": "7a011835e6a4786fda6639d4aeec6829454bb766c600cf9d1e79e1f77b8a8363",
+        "normalized_sha256": "3534c5ab500da80ab83d1c96d7b342d34c632533f782d8201d3f04b9c7e0a5a0"
+      },
+      "CommonModules/КИИ_СверкаПоказателей/Module.bsl": {
+        "sha256": "b1e62af109bbbe2a793eab98282472d76ca198be010b354fd500cd5432ebe2ef",
+        "normalized_sha256": "b1e62af109bbbe2a793eab98282472d76ca198be010b354fd500cd5432ebe2ef"
+      },
+      "CommonModules/КИИ_СверкаПоказателей/КИИ_СверкаПоказателей.mdo": {
+        "sha256": "61398f30b42d577028a3e8b8bd5e098949caccd73c15f309db30b84b63c05fdf",
+        "normalized_sha256": "2f5e7b328160230f07c9601aa973159cdb397de6954e49e0e51b6fa574350e70"
+      },
+      "CommonModules/КИИ_СерверMCPAuth/Module.bsl": {
+        "sha256": "93c8d37310d926e30994b8280312ea83bf2fbf200a62e3d37f7aefb79a809eda",
+        "normalized_sha256": "93c8d37310d926e30994b8280312ea83bf2fbf200a62e3d37f7aefb79a809eda"
+      },
+      "CommonModules/КИИ_СерверMCPAuth/КИИ_СерверMCPAuth.mdo": {
+        "sha256": "8531664b1fb86be9f761aa1e6e20f7612f03f555f9b0f4a5d381ea1d86d0997b",
+        "normalized_sha256": "7234536a270b3fc4fadbe5e2dd865ed8bb57fa33e8cb334ac2e78ebd4b6ca567"
+      },
+      "CommonModules/КИИ_СерверMCPАудит/Module.bsl": {
+        "sha256": "55c0e3f62f77e626589c1cedcf9c9283fc0e1f7a07ab88621aed7cf0aa2661cd",
+        "normalized_sha256": "55c0e3f62f77e626589c1cedcf9c9283fc0e1f7a07ab88621aed7cf0aa2661cd"
+      },
+      "CommonModules/КИИ_СерверMCPАудит/КИИ_СерверMCPАудит.mdo": {
+        "sha256": "aa9ac90774adec8c5588e720761ccd5e8ae1099738864538a3165f1345a91443",
+        "normalized_sha256": "0ece1bd428dc3e6e2fbe837256e5eed72a055a357c52bd658ade924809c6088d"
+      },
+      "CommonModules/КИИ_СерверMCPБезопасностьЗапросов/Module.bsl": {
+        "sha256": "09982d62c2812d04ce5dc7b224ccb1001c2dfefb9c456af3e0e287ff61c0c683",
+        "normalized_sha256": "09982d62c2812d04ce5dc7b224ccb1001c2dfefb9c456af3e0e287ff61c0c683"
+      },
+      "CommonModules/КИИ_СерверMCPБезопасностьЗапросов/КИИ_СерверMCPБезопасностьЗапросов.mdo": {
+        "sha256": "bfea772a5334d4187c1a16cd1d5b0a549d99ae32e8dbc2cc2d4efa92224971e3",
+        "normalized_sha256": "07c7e225494f6e626877cc78ff24a634ee4b540be9199758b342efc51c806164"
+      },
+      "CommonModules/КИИ_СерверMCPДиспетчер/Module.bsl": {
+        "sha256": "a7a1bc88d055c69504836a535cbb82b25074e473275242588163e70e264669b3",
+        "normalized_sha256": "a7a1bc88d055c69504836a535cbb82b25074e473275242588163e70e264669b3"
+      },
+      "CommonModules/КИИ_СерверMCPДиспетчер/КИИ_СерверMCPДиспетчер.mdo": {
+        "sha256": "a0108cf2a85edeac2b99e7e98833a4f6b89d9eef26806015d0b462ce08c60faf",
+        "normalized_sha256": "c05adf7c14f369ad73e0950c989db552dfd4f86d04090c72c912390a0c1a409a"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментPing/Module.bsl": {
+        "sha256": "d155d82cce5fc34d1428fb0244cf78d6e57457898de50a1a5573def6688c7cb9",
+        "normalized_sha256": "9ff8ab16be63b2d23fd9dbc383d2bce9bd075515530ad5ea4cfed17472fb1eb3"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментPing/КИИ_СерверMCPИнструментPing.mdo": {
+        "sha256": "b13f4933db371fa3473dfc063122c9ee30f6bdc2ca894673202bd3daaa28c7e4",
+        "normalized_sha256": "3191cfcb407a265aad546fc19d9add7cf8e9b85babbcce5a3808a6444391fbc8"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментВыполнитьЗапрос/Module.bsl": {
+        "sha256": "35bd04ed8e8e03aa0723e5989d7f234c702f5a1fbcdfbdac2ba8c003437a55d9",
+        "normalized_sha256": "35bd04ed8e8e03aa0723e5989d7f234c702f5a1fbcdfbdac2ba8c003437a55d9"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментВыполнитьЗапрос/КИИ_СерверMCPИнструментВыполнитьЗапрос.mdo": {
+        "sha256": "4d637938b21a946571fad846d50088ee02ded8c709f3f5f35b6c2f157e63a988",
+        "normalized_sha256": "8536b73c5fb30a5cd2290056edd8a58a948eb1c490f45d7b0c3aad97ce7e93fa"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментДеревоМетаданных/Module.bsl": {
+        "sha256": "e0cf14ee799a366bcbceb4415f63c253fe8b96c14074a41a74511c85732ebfc5",
+        "normalized_sha256": "e0cf14ee799a366bcbceb4415f63c253fe8b96c14074a41a74511c85732ebfc5"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментДеревоМетаданных/КИИ_СерверMCPИнструментДеревоМетаданных.mdo": {
+        "sha256": "e99fc84d479e903aad59888637b1d35ab7d480233daa01fb8b25232762580f64",
+        "normalized_sha256": "36be74f1467e72666656b2b3294f3057980db3a3dfbd8e47391576d1d159be02"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментДиаграмма/Module.bsl": {
+        "sha256": "d4dca0822c7947c13c42b7e7d1650b06566e70546116ca8de5b9a3834c8d614c",
+        "normalized_sha256": "d4dca0822c7947c13c42b7e7d1650b06566e70546116ca8de5b9a3834c8d614c"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментДиаграмма/КИИ_СерверMCPИнструментДиаграмма.mdo": {
+        "sha256": "419036fc76529de6bd2b792aef9911b15462fbde760067a387a4587346fa9e5c",
+        "normalized_sha256": "43feb4fe4e32a097d50a763331ffd87e47350552b076308071f825b60aff2373"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментИнфоКонфигурации/Module.bsl": {
+        "sha256": "e953345f57fb64302e0cc6bdca19e60cd683cc735725ebd323d10e10d900fb3a",
+        "normalized_sha256": "e953345f57fb64302e0cc6bdca19e60cd683cc735725ebd323d10e10d900fb3a"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментИнфоКонфигурации/КИИ_СерверMCPИнструментИнфоКонфигурации.mdo": {
+        "sha256": "b202937e96b8ec454767b9a2aed3b4ca61508262c258a15c43ce22542dc7e56c",
+        "normalized_sha256": "3434a8906ce26f0811ab8bcede2a6b3f2451eba246b73f6fb656aa45a68c9453"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментСтруктураОбъекта/Module.bsl": {
+        "sha256": "a90dd92afe3fe07edca60ed4f3dcb39105251f9681bd28f27678333c3e62d99a",
+        "normalized_sha256": "bbd590ff72a14f10dd4d4707cbff2d55973b924ad33b5dfcfd85a001f4d17f2f"
+      },
+      "CommonModules/КИИ_СерверMCPИнструментСтруктураОбъекта/КИИ_СерверMCPИнструментСтруктураОбъекта.mdo": {
+        "sha256": "a934183ff9555ac6b4e37160f77a6f758ce2797d89373a2793362aed2cccd319",
+        "normalized_sha256": "5e345330fbb68c4c4c725fa0e0ce720af898d7335febaa2f7f622eef65744876"
+      },
+      "CommonModules/КИИ_СерверMCPОграничения/Module.bsl": {
+        "sha256": "8a8a69a619ec11fa222d6f3edf03d49108003f1ad646e680b75de6e2c1180ae8",
+        "normalized_sha256": "8a8a69a619ec11fa222d6f3edf03d49108003f1ad646e680b75de6e2c1180ae8"
+      },
+      "CommonModules/КИИ_СерверMCPОграничения/КИИ_СерверMCPОграничения.mdo": {
+        "sha256": "14b497a3f7a473aa557f57bd012a080e4112f9d6de949e805d7e08c1cc05480b",
+        "normalized_sha256": "de93ad2875e623658fc40af1f0b001ebb30cad2719719b875fa406ad67dae4a2"
+      },
+      "CommonModules/КИИ_СерверMCPРеестр/Module.bsl": {
+        "sha256": "e3e4c5cc5f83d4ad41b3aa838304063a6acad352a2ce231eb6c64df0dfd0ee5a",
+        "normalized_sha256": "54f87fe3fe9613c9cc4ac59068506b55c3761f7f21d29ec7d8a87cdac7cd4b3a"
+      },
+      "CommonModules/КИИ_СерверMCPРеестр/КИИ_СерверMCPРеестр.mdo": {
+        "sha256": "39695a738a91c7291149726e28768f3e86c44111659856a21dea0847c88eb64d",
+        "normalized_sha256": "e1e68f85c962249ee07a7703e9d40f54ef9230ccc823259e53c152634fecf617"
+      },
+      "CommonModules/КИИ_СерверMCPСокрытиеСекретов/Module.bsl": {
+        "sha256": "78577c4e70f74f92f93be39826b71550c3d69efd3fd1cb67df0509f1d2f09a1b",
+        "normalized_sha256": "0c72ab38c42e298771f7c7e1adcf74171caa7f6b6bd0dd3621e14685db643a3b"
+      },
+      "CommonModules/КИИ_СерверMCPСокрытиеСекретов/КИИ_СерверMCPСокрытиеСекретов.mdo": {
+        "sha256": "49f5bf5a859800e6427fa0ae59e440ba387fb171207c33003b64607969ef3c84",
+        "normalized_sha256": "97fcd66da2192cb3cded184326629daafded571749364e02b6921ddced9fae26"
+      },
+      "CommonModules/КИИ_УдаленныеБазыMCP/Module.bsl": {
+        "sha256": "5d54f2456eaa993be4d437c6c96ea031afdb6476ed22f6953af5fc49c149fc4c",
+        "normalized_sha256": "5d54f2456eaa993be4d437c6c96ea031afdb6476ed22f6953af5fc49c149fc4c"
+      },
+      "CommonModules/КИИ_УдаленныеБазыMCP/КИИ_УдаленныеБазыMCP.mdo": {
+        "sha256": "0bfb57bd62d43eac032646c2a3c7540dd01d0ab7648d518982c24cd57886ec2c",
+        "normalized_sha256": "c26cd6b9071181b30d7600344a44cd10a1329c685aae6d5c0984a4255e7cd0c3"
+      },
+      "CommonModules/КИИ_ХранениеДиалогов/Module.bsl": {
+        "sha256": "b5f73553efcc9b6cc5877acaefe8b439a32b4d62f5db310e847ba24d5dc9f268",
+        "normalized_sha256": "b5f73553efcc9b6cc5877acaefe8b439a32b4d62f5db310e847ba24d5dc9f268"
+      },
+      "CommonModules/КИИ_ХранениеДиалогов/КИИ_ХранениеДиалогов.mdo": {
+        "sha256": "66962ade0be9d06e8c7b076f61389be485ae0cc2976e05c202e32c4b1b7da928",
+        "normalized_sha256": "4e8cdcc9b6cfc68750dd681ccc7b2fb05f2b2a2aa3d9f0a7789615a058db07cd"
+      },
+      "CommonModules/РегламентныеЗаданияПереопределяемый/Module.bsl": {
+        "sha256": "fa7c92b05988352d31a62f36168ca4fa637bd7851c79f0a954031a482e9a6a99",
+        "normalized_sha256": "fa7c92b05988352d31a62f36168ca4fa637bd7851c79f0a954031a482e9a6a99"
+      },
+      "CommonModules/РегламентныеЗаданияПереопределяемый/РегламентныеЗаданияПереопределяемый.mdo": {
+        "sha256": "8de3d499fef983381a20ff88327804af9e4696832606f52fdcf26e22a2b6b797",
+        "normalized_sha256": "9461dba16cf156f21033ba28a546433c04dd9a6af8e84efd90c704c74b3a3b8c"
+      },
+      "CommonPictures/КИИ_КартинкаПодсистемы/Picture.png": {
+        "sha256": "72551a8bdda05a87a38ecba4a2a4288a815f691eab033b01c239b13282eb0302",
+        "normalized_sha256": "72551a8bdda05a87a38ecba4a2a4288a815f691eab033b01c239b13282eb0302"
+      },
+      "CommonPictures/КИИ_КартинкаПодсистемы/КИИ_КартинкаПодсистемы.mdo": {
+        "sha256": "b68be1294ad54ce450fbcc810b01259136694b5d6a5a7954d1579bbdca0b6799",
+        "normalized_sha256": "4298cc296d2b9c85b7a0a0f40e294a1895dfc6b3fef595d505ff59f21b5d2393"
+      },
+      "CommonTemplates/КИИ_ПромптГлубокогоАнализа/Template.txt": {
+        "sha256": "a5cdf3647be46451a3f9b565974d8fa594bfea964b652e3a82a5607a5f7d8275",
+        "normalized_sha256": "a5cdf3647be46451a3f9b565974d8fa594bfea964b652e3a82a5607a5f7d8275"
+      },
+      "CommonTemplates/КИИ_ПромптГлубокогоАнализа/КИИ_ПромптГлубокогоАнализа.mdo": {
+        "sha256": "0b41678fdb57946326d0235af42b54a7d839b76a2036b671c40a40c7e6f33bcc",
+        "normalized_sha256": "c9e7690c61e6dda2f77134dec415522b0ab9331f31454d089e8c6750f1a03cba"
+      },
+      "CommonTemplates/КИИ_ПромптМониторингаПользовательский/Template.txt": {
+        "sha256": "4eff855c22ff88aa823d1ec6b18e069a6a1907d18efe97545e83df4d8875902a",
+        "normalized_sha256": "4eff855c22ff88aa823d1ec6b18e069a6a1907d18efe97545e83df4d8875902a"
+      },
+      "CommonTemplates/КИИ_ПромптМониторингаПользовательский/КИИ_ПромптМониторингаПользовательский.mdo": {
+        "sha256": "dc71e07fff21365660867d76ef4bfc98dbcadd287fd16c34072bc12c067a705c",
+        "normalized_sha256": "f1e8f865ba9ed8ce5f396420c2ffeb45bb0975729a2b1a15bd163d4f63cf468f"
+      },
+      "CommonTemplates/КИИ_ПромптМониторингаСистемный/Template.txt": {
+        "sha256": "605374ac3cf9036be8163d8a08206e07860ddf0c25a24b734595610fb7df8b5b",
+        "normalized_sha256": "605374ac3cf9036be8163d8a08206e07860ddf0c25a24b734595610fb7df8b5b"
+      },
+      "CommonTemplates/КИИ_ПромптМониторингаСистемный/КИИ_ПромптМониторингаСистемный.mdo": {
+        "sha256": "715488357f26439cb829fa4eed3e79ea4492fa4ea95c70fd6517812aa6632d6c",
+        "normalized_sha256": "fa5f60b76c002dfc8a3af86614641a080f542707ab83fd1e8b97945358a5b4fc"
+      },
+      "CommonTemplates/КИИ_СловариПодстановокПД/Template.txt": {
+        "sha256": "31513b51face1205ba792864ec28fb3cfd53e3e6ebcc28c79bbdc7d76f45aeed",
+        "normalized_sha256": "31513b51face1205ba792864ec28fb3cfd53e3e6ebcc28c79bbdc7d76f45aeed"
+      },
+      "CommonTemplates/КИИ_СловариПодстановокПД/КИИ_СловариПодстановокПД.mdo": {
+        "sha256": "e4e01dbe118e4d1f27c35d4f392256aacaefe2fec63f8ba7a4755e50042a7e1d",
+        "normalized_sha256": "58db9cd126dcc5a5d55cbe328c270ce41a6e36716c63925320957889e519b9bd"
+      },
       "Configuration/Configuration.mdo": {
-        "sha256": "2825d9433adf7d1ce1c080b8e49a9e9a08f53ea01f5d63d6e868611ba265fb7f",
-        "normalized_sha256": "324d002f599b26ef6c12750427559725f27203e31b9998ea3a3e3c73bcba7a57"
+        "sha256": "ad7782ba4f2630eb7fac43d9b5eb252849bbbd11ede9c368e7ee2f1233d9ac65",
+        "normalized_sha256": "a1d1cd804553006943b3817512fb569d6218f27a75b2738690969a802e0f6ecc"
       },
       "Configuration/SessionModule.bsl": {
         "sha256": "7892fcc980ee2e8b9fb1a7e964e00d542c7b26b6ae8533cd3f3514b5c515b5e2",
         "normalized_sha256": "7892fcc980ee2e8b9fb1a7e964e00d542c7b26b6ae8533cd3f3514b5c515b5e2"
-      },
-      "Subsystems/КИИ_Коннектор/CommandInterface.cmi": {
-        "sha256": "0622e1a4895106e18bfe8d02badad497a0099f51b80c7795c5971b9195f6a666",
-        "normalized_sha256": "3dfb6f8b25c349dd4f353a4fa18759bb0c1ccc03682016fbc70cdb7cae94eb75"
-      },
-      "Subsystems/КИИ_Коннектор/КИИ_Коннектор.mdo": {
-        "sha256": "3bc6a0d33b5c85ff2c23a1d723c64122728d709293bf294c98baa653121467b5",
-        "normalized_sha256": "12e599742464836ca99212a59e007393ccaf01049585ead0a2f1678016aca22c"
-      },
-      "Subsystems/КИИ_КоннекторСлужебная/КИИ_КоннекторСлужебная.mdo": {
-        "sha256": "020361497945b36e6d2f60eb49a7d1a95267d51c4dadf1f23d6803b518c4bd98",
-        "normalized_sha256": "04d407cd45fa8975b9036ef386295e92554862f372af55334d9a26bf35892070"
-      },
-      "Subsystems/КИИ_СерверMCP/КИИ_СерверMCP.mdo": {
-        "sha256": "e6b26a5833d9e88e84da38bcd5d9572ef719904da8bbbdfa6b5877220d2518c8",
-        "normalized_sha256": "64ac3e034f07f3e6da396408c74adc419dd019e347f610651449d4bb82842d74"
-      },
-      "Subsystems/КИИ_СерверMCPИнструменты/КИИ_СерверMCPИнструменты.mdo": {
-        "sha256": "05aede150e3dedd8fd28315383205ec8d156b1f900f6dd8eef6295ac57050b4e",
-        "normalized_sha256": "eaedccc84a5052e978e2b0d183b000b775aa164af1d50cc62081d5dc58584309"
-      },
-      "Subsystems/КИИ_Коннектор/Help/ru.html": {
-        "sha256": "4408a2e158a6d48478ddb396f3d3269248aaf24096288a5d64d436ea33a034b5",
-        "normalized_sha256": "3efaa6cad5e7bf433398ddcb42bea9f3bb6f7fe17fe41ed6f7b166e1d7c52aae"
-      },
-      "StyleItems/КИИ_ФонАктивнойБеседы/КИИ_ФонАктивнойБеседы.mdo": {
-        "sha256": "70d5cac2f5661e199d8bfbd16f81a65e8dde8387aee717192d92bc5eafd74380",
-        "normalized_sha256": "304f0eac3705db273726211913864b486b38234c458d5c1a557baa403a042de1"
-      },
-      "SessionParameters/КИИ_ИмяПользователяMCP/КИИ_ИмяПользователяMCP.mdo": {
-        "sha256": "6c49d9474bc48e31762680ba231d1770b8cdcb831c6bf41457a066ca5f91b6d0",
-        "normalized_sha256": "2e4053a10075f738678641d8c8c32c1ac2b10ea4273be402a2846adede26bc92"
-      },
-      "SessionParameters/КИИ_ПользовательЖурналаИИ/КИИ_ПользовательЖурналаИИ.mdo": {
-        "sha256": "b9470ede50f6e3ac4be37037c2b0dcd65b898230bb3150138e63bdccc13f1020",
-        "normalized_sha256": "34bd16008fa538a42b61acf3d9483a03081de568a966803f272209896d315c43"
-      },
-      "SessionParameters/ТекущийПользователь/ТекущийПользователь.mdo": {
-        "sha256": "755bee2d55f672a4a060683ad12cb28e8225c48964100ce13a5c085909532049",
-        "normalized_sha256": "a1e372c13c65d636e5eeccba08cd645f33a25dce622446632bb1183fa49bf756"
-      },
-      "ScheduledJobs/КИИ_АудиторКодаАвтоанализ/КИИ_АудиторКодаАвтоанализ.mdo": {
-        "sha256": "d3c2984c7dc6c3d9c0fb49b3382f00be8a361371eda37a0667d37ab6bf64ce79",
-        "normalized_sha256": "c4ff8e4c02a1270d6ef7f3035b482c8bfc58fffe3d38ced180c6e2d38a625c17"
-      },
-      "ScheduledJobs/КИИ_МониторингОшибокАнализИИ/КИИ_МониторингОшибокАнализИИ.mdo": {
-        "sha256": "0679ff0ced99e12d84a9599843d6ed36da43609156b77f9eeb79d01323a11406",
-        "normalized_sha256": "d617512d303acfc377766e44b48b21bc926b22578bde5b5791e8475a0703f03d"
-      },
-      "ScheduledJobs/КИИ_МониторингОшибокОчистка/КИИ_МониторингОшибокОчистка.mdo": {
-        "sha256": "5f2783e05cd355970fcf97c0518bd3b39d602a40e5e8ef5d4dc9a069fe119664",
-        "normalized_sha256": "84409a28deefab39c36c9e7d4b9b66be07aeea1cccb39e1006aff9efa739212c"
-      },
-      "ScheduledJobs/КИИ_МониторингОшибокСборОшибок/КИИ_МониторингОшибокСборОшибок.mdo": {
-        "sha256": "2fcea2f964adb1d35e3aa036cd22b0ff7eb5be5fd7cec128c47155317e59f574",
-        "normalized_sha256": "1c67c533eb0cbcd4e06af574733d902411721d4f2e33a943eb5692687fa5e17e"
-      },
-      "ScheduledJobs/КИИ_ОбновитьЭмбеддинги/КИИ_ОбновитьЭмбеддинги.mdo": {
-        "sha256": "1fd5eb043c1c0e0f03a521b132fcc06482051f031cc482b189d89d3aefa6f9be",
-        "normalized_sha256": "df27255faee325e3495ea5de704c11434632ddeaff3cd352d8499645b77cd6b0"
-      },
-      "ScheduledJobs/КИИ_ОбработатьОчередьQdrant/КИИ_ОбработатьОчередьQdrant.mdo": {
-        "sha256": "eb23f2475d64ce1ecd580c152d650e45051207fad1ae7e070bdf1ca1be503dad",
-        "normalized_sha256": "7643796c3305817581e023da3b1716f5c0b265faf81069aa48e255f0d58ba7ba"
-      },
-      "ScheduledJobs/КИИ_ОчисткаЖурналаКонтроляПерсональныхДанных/КИИ_ОчисткаЖурналаКонтроляПерсональныхДанных.mdo": {
-        "sha256": "687dae6da3279967304c0889f1849a85a74d3ad80c6a94bb5640747e3a921bfd",
-        "normalized_sha256": "574f36a3f0e61d00f2b9f520aaf63d6c6263a39fd71374fabd499f91ef950226"
-      },
-      "ScheduledJobs/КИИ_ОчисткаКеша/КИИ_ОчисткаКеша.mdo": {
-        "sha256": "54794c6a810b8899fa55b66ee8b997069341401839277c3a2d74e0f17f920429",
-        "normalized_sha256": "f2c70de691946d76d146e20c238855c62485f8221687312bc19ac1d850eeb292"
-      },
-      "ScheduledJobs/КИИ_СверкаQdrant/КИИ_СверкаQdrant.mdo": {
-        "sha256": "ec3ea62905cc0f2f96f000b689e6ca5483d4ba480ed390a8ad4ef9c6ce43b740",
-        "normalized_sha256": "3ed6188017eadfb04f7f012a11c4f6dff7022210037586d90b3cab98b32e0777"
-      },
-      "ScheduledJobs/КИИ_СерверMCPАудитОчистка/КИИ_СерверMCPАудитОчистка.mdo": {
-        "sha256": "7fe77a63a2bf30ad03d402615335cad2c5262c650605ca1b863cfde648b0173c",
-        "normalized_sha256": "aedba61d77ae1713fdb70d7a72552f2fca18b10edf6be8ddd979d2adf27b993b"
-      },
-      "ScheduledJobs/КИИ_СерверMCPОграниченияОчистка/Schedule.schedule": {
-        "sha256": "e11f683eb375df4a6f4a01dc262fb9afd941de7048117db15741148f0e7b31b7",
-        "normalized_sha256": "e11f683eb375df4a6f4a01dc262fb9afd941de7048117db15741148f0e7b31b7"
-      },
-      "ScheduledJobs/КИИ_СерверMCPОграниченияОчистка/КИИ_СерверMCPОграниченияОчистка.mdo": {
-        "sha256": "5f2240577cad349c1dfa52b9ea59312a39f36a87559fe3bfceefa13ad095d9fd",
-        "normalized_sha256": "4a6f96328b44ea2f5aaabf75b716a5fb021f80dd2a597a5d5317781ad9abca76"
-      },
-      "Roles/КИИ_БазовыеПрава/Rights.rights": {
-        "sha256": "69ec002d1172ee8d354724315ac8986231fdf340a1971c92caa9684679a4bace",
-        "normalized_sha256": "eab47c5e53a5df50bb1b08f3ffade44e3728d04a16c40d0da7c19754f347f45d"
-      },
-      "Roles/КИИ_БазовыеПрава/КИИ_БазовыеПрава.mdo": {
-        "sha256": "57e9623b4d2d8b6c79720c995f93ed3040090c9b36862782e7f6fcf03336a4e9",
-        "normalized_sha256": "79575e3fe7736eac629b70132283dcd50673f695c7860a9bc81837bbc96045ee"
-      },
-      "Roles/КИИ_ДашбордОшибокПросмотр/Rights.rights": {
-        "sha256": "56ca5eb48529e04342e87d1d75de493eee24fd7cf908c05c9ffff797156eb794",
-        "normalized_sha256": "cece46962745095bdf489b31f549e13ccc994782c2eacb390e1cf8380d74655c"
-      },
-      "Roles/КИИ_ДашбордОшибокПросмотр/КИИ_ДашбордОшибокПросмотр.mdo": {
-        "sha256": "bba64d2e84d37a905b8d3c6e4c5d18e2ff0a4743f941fe15cf2cfa0ddc36ea25",
-        "normalized_sha256": "4001b495080f15fadda46fa1a3d79205f9903aff90c34b50b6cf0684ad33f4d1"
-      },
-      "Roles/КИИ_ОбщийЖурналЗапросовИИПросмотр/Rights.rights": {
-        "sha256": "5ef40f1f42e00ffd7ef8c4807a7657404534a8db36b04177fd9568c42941cb2e",
-        "normalized_sha256": "d3a3e8825d05376f6051bce5499b3d456750d975c01a4485ea382ca7b63c06ae"
-      },
-      "Roles/КИИ_ОбщийЖурналЗапросовИИПросмотр/КИИ_ОбщийЖурналЗапросовИИПросмотр.mdo": {
-        "sha256": "110159271f3e176cff96b69e7f87f498a627de57e24570193e60be56341948a8",
-        "normalized_sha256": "59d60a062b412426d4df52439dcb2afb437b9a5043155bc935d08ae4049a14ca"
-      },
-      "Roles/КИИ_ПодключениеMCP/Rights.rights": {
-        "sha256": "f70d7160064457c02b5b786a15fb3e82cc4bf0bac80f9dc8f06b5bd2b835ed59",
-        "normalized_sha256": "50585280a89f2ffe31610a8a0cae525b091ae20fe4ee49753efda29ec38448a3"
-      },
-      "Roles/КИИ_ПодключениеMCP/КИИ_ПодключениеMCP.mdo": {
-        "sha256": "051b2fdb810a224a309a43f4af77cbc89672227eeb4fa0ee2445705031484fe5",
-        "normalized_sha256": "388fe962bfe7edb3e99881e3fc4a407095f6161b96b84d314b0be2e6caa5782e"
-      },
-      "Roles/КИИ_ПолныеПрава/Rights.rights": {
-        "sha256": "7e373601c7c336d52e3f9b9fab69bbd18fa1b157692082016b8fe3f6cc1de0e0",
-        "normalized_sha256": "77bfaccb245716deb4c631c18c9f3b60bf933325dfcd03958c38288fe82b97bb"
-      },
-      "Roles/КИИ_ПолныеПрава/КИИ_ПолныеПрава.mdo": {
-        "sha256": "2b2e539ff6ed309bad225b12a557290dc112d0a60f626949c287716b31a6e86c",
-        "normalized_sha256": "8d363950ee5bf96bf24b36a174ea0aa34555148b397e4fd018709de1bf4cb67d"
-      },
-      "Roles/КИИ_СерверMCPДиагностика/Rights.rights": {
-        "sha256": "cbdef789efc2bb7b5fd5ed06d2bc867a7d779ce25ea2e8e3564d9fb8733ffab9",
-        "normalized_sha256": "f8410c7675e3a33e86aa99f763ea520537c95021ee71ea31777dbedfff4b2f89"
-      },
-      "Roles/КИИ_СерверMCPДиагностика/КИИ_СерверMCPДиагностика.mdo": {
-        "sha256": "02bd60e0ba98813ae1df27bd488bef91915be988eccab7a5961ee28b5f639c05",
-        "normalized_sha256": "0429d7de08ea6a15f2b5dc550b394c8ab51cf881c960994d87d6a4205008ae42"
-      },
-      "InformationRegisters/КИИ_ВерсииСинхронизацииQdrant/КИИ_ВерсииСинхронизацииQdrant.mdo": {
-        "sha256": "2b8c2d1e01e4bce3339e53db652167ec300c2e3525b93e146ec2fc5b49e3de98",
-        "normalized_sha256": "d6762ceedec5302d3509a84b1b81ba1d8ec4221cb530b2a519352bf68dcc3959"
-      },
-      "InformationRegisters/КИИ_ДиалогиЧата/КИИ_ДиалогиЧата.mdo": {
-        "sha256": "a29b3fdeeae3c3a8436e180b5bf6e65a8ac42843a3935732454a34037f551f77",
-        "normalized_sha256": "0c18116e69a1f2e26d41c88937959f714b3cad08d525e3560a9db33ba66249be"
-      },
-      "InformationRegisters/КИИ_ЖурналКонтроляПерсональныхДанных/КИИ_ЖурналКонтроляПерсональныхДанных.mdo": {
-        "sha256": "8071f7282b95e29d43709258f2c61e403612756bb11151791953a8ecccae6432",
-        "normalized_sha256": "d6a73e825f29385228692104903fd2b5c50a16be259560ac44dcebe4449d5df9"
-      },
-      "InformationRegisters/КИИ_ЗапросыЧата/КИИ_ЗапросыЧата.mdo": {
-        "sha256": "e7ca1e26b88872c395509b9d0830cf78fe654f19a9c51ccda4549c2e881557d9",
-        "normalized_sha256": "3c9d8eaf3d677ee16ed456bf446340390f6cb79bcee026396d095a1975e17c16"
-      },
-      "InformationRegisters/КИИ_ИсполнителиОчередиQdrant/КИИ_ИсполнителиОчередиQdrant.mdo": {
-        "sha256": "3ab241bb81537393f53dd69cbbc16717816da40ebb83a2372bc8809fe9e12dc6",
-        "normalized_sha256": "a5e232f7d2c1321494e7e0929c649b43949063dc3b70289f1087c89726a80e98"
-      },
-      "InformationRegisters/КИИ_КешОтветовИИ/КИИ_КешОтветовИИ.mdo": {
-        "sha256": "eecde39db5bfb53b191aa80e4dd68f4804e788d51dc3014916c2b04f897e16f7",
-        "normalized_sha256": "f99cec67fc44583f9fa77109294192ac31c3c80ea562c59185abd23936919d59"
-      },
-      "InformationRegisters/КИИ_ЛичныеПодключенияКБазам/КИИ_ЛичныеПодключенияКБазам.mdo": {
-        "sha256": "a4f66c3acc4c502311560d64951bf1eb5042114b390b4cd00fc9a625704e8c0b",
-        "normalized_sha256": "768693e72aa1e9f680ebf09c1cbc47628d81351703b783888c254cc45d009f69"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/КИИ_ЛогЗапросовИИ.mdo": {
-        "sha256": "c37fa2efd05abe49f4ddc59b52adccf6bf7563425b04818359a288f48a8e6ada",
-        "normalized_sha256": "18d602d7d35c7d807f35755f0afb0a3f58bd9379fa17d0d0c5938f4077591b4e"
-      },
-      "InformationRegisters/КИИ_МатериалыЧата/КИИ_МатериалыЧата.mdo": {
-        "sha256": "e96f0bf313becd58e692d073004d43f3d4fedcb8b8eb227aaa79f13cdd097e22",
-        "normalized_sha256": "a05431cc284ee7001fca6102dedaf6110803fa6fd60a86caa3bd4a43feff1e6f"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/ManagerModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/RecordSetModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/КИИ_МониторингОшибокЖурнал.mdo": {
-        "sha256": "85c33762a1a1d2a7671575ac92182573259b4c7850f8f3885718fa03361806c1",
-        "normalized_sha256": "c43881cc2753f4d38914df643513b9beda328913302d9bc2f12d55b181381c4e"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСостояниеСбора/КИИ_МониторингОшибокСостояниеСбора.mdo": {
-        "sha256": "7318eac360525cfd4582ede73dcbba06efbb8f350268cfd5570063bddeb87872",
-        "normalized_sha256": "d13fff21883950aa23144812cedb018d626da097819db98580fed8c9f1c2a636"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/ManagerModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/RecordSetModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/КИИ_МониторингОшибокСтатистика.mdo": {
-        "sha256": "43f875e2ead725111b316fe398826d15e6e9b615bd00f9abb5fad44c5ceeb0bd",
-        "normalized_sha256": "fad996276a6dd5e49962613f797b8199f63a2405575f7e412c8630faa2534578"
-      },
-      "InformationRegisters/КИИ_ОчередьСинхронизацииQdrant/КИИ_ОчередьСинхронизацииQdrant.mdo": {
-        "sha256": "f400327f8247e12491bca3bc065a4dd085a9dc010df1143b97167e41435bda74",
-        "normalized_sha256": "72443eb5b7bdf159f617ffcbfda1eeef06d9b1edaedbc7c87fa54d983d8d563a"
-      },
-      "InformationRegisters/КИИ_ПоколениеИндексаQdrant/КИИ_ПоколениеИндексаQdrant.mdo": {
-        "sha256": "df45b4373ef59baa1dc816855d4a936c35fa23c4613c372d0b00f2f67b6c1905",
-        "normalized_sha256": "47a2d4a98b7f7acea9df067b5eb8d3ebbc07a35a99bacc166780bcb065308894"
-      },
-      "InformationRegisters/КИИ_СерверMCPАудитВызовов/КИИ_СерверMCPАудитВызовов.mdo": {
-        "sha256": "461aea2ef0a4c9a7ac686c619a76d6f03afcf4bddc1d3b08ecfacd57eb23ac30",
-        "normalized_sha256": "90ad90ff9439d50e9a6d600b3d879fb5507c27a266e09a600f922cf9f79141aa"
-      },
-      "InformationRegisters/КИИ_СерверMCPОграниченияВызовов/КИИ_СерверMCPОграниченияВызовов.mdo": {
-        "sha256": "c7ba27c62b08457d4184d00e91104396d0a363c4b4b9ffbc0f738f1952df78f7",
-        "normalized_sha256": "40c931c71b9a623fc08fc4fef46c9b75cd70e15ee30abaa5d57a69e86dc41624"
-      },
-      "InformationRegisters/КИИ_СообщенияЧата/КИИ_СообщенияЧата.mdo": {
-        "sha256": "6c7f74db6dedf2158f02b3ad4287eb2890d6dff14b8b975f966661b02184d496",
-        "normalized_sha256": "f053d22d8e007db0bcf0b1a730e1a84cfa525e3a20a3c77fa564d0d82454db05"
-      },
-      "InformationRegisters/КИИ_ЭмбеддингиВерсии/КИИ_ЭмбеддингиВерсии.mdo": {
-        "sha256": "62147d9a83e088a879c6db5855884ef4f8004a9b47c550ddcaa20c944fb8a4c0",
-        "normalized_sha256": "a7ae026fefb7a3d87bb2f01559eea50567a2cac2e90b3a9d5c7e21d400835761"
-      },
-      "InformationRegisters/СоставыГруппПользователей/СоставыГруппПользователей.mdo": {
-        "sha256": "d3b1dca7ff395747bdcef642e9ea1485efe841d33527d8e60f722f15264b7e72",
-        "normalized_sha256": "d5b98e70cead4b93519653d5bc652407fa83336484acd8a90cf5b9539a7d35d9"
-      },
-      "InformationRegisters/КИИ_ЭмбеддингиВерсии/Help/ru.html": {
-        "sha256": "8634dbace1f1b7ec385afd0bca75d2d1eab8c9a6fe7b776812fcbc173211353e",
-        "normalized_sha256": "8634dbace1f1b7ec385afd0bca75d2d1eab8c9a6fe7b776812fcbc173211353e"
-      },
-      "InformationRegisters/КИИ_СообщенияЧата/Help/ru.html": {
-        "sha256": "a76aec46c0099d0afa9fda28fb8388932de842f3f164410fee4cb33957dbcb1e",
-        "normalized_sha256": "a76aec46c0099d0afa9fda28fb8388932de842f3f164410fee4cb33957dbcb1e"
-      },
-      "InformationRegisters/КИИ_СерверMCPОграниченияВызовов/Help/ru.html": {
-        "sha256": "e274e1674b8aa418866616cebf85030121e1cac51afef6220193f83d3c19fe44",
-        "normalized_sha256": "e274e1674b8aa418866616cebf85030121e1cac51afef6220193f83d3c19fe44"
-      },
-      "InformationRegisters/КИИ_СерверMCPАудитВызовов/Help/ru.html": {
-        "sha256": "cbc0b5f61c79998af38215bd8f820c16ffd4a6cacffb3c07051335814a2278cf",
-        "normalized_sha256": "cbc0b5f61c79998af38215bd8f820c16ffd4a6cacffb3c07051335814a2278cf"
-      },
-      "InformationRegisters/КИИ_ПоколениеИндексаQdrant/Help/ru.html": {
-        "sha256": "ec83921365cc5cdf158d2ad159df01992c05e778b75f63890515c686edf466cc",
-        "normalized_sha256": "ec83921365cc5cdf158d2ad159df01992c05e778b75f63890515c686edf466cc"
-      },
-      "InformationRegisters/КИИ_ОчередьСинхронизацииQdrant/Help/ru.html": {
-        "sha256": "493c796a700aecd9cc5cec67e872bdba8ff724ba2a0a4a15f214a4bf62e216a8",
-        "normalized_sha256": "493c796a700aecd9cc5cec67e872bdba8ff724ba2a0a4a15f214a4bf62e216a8"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Help/ru.html": {
-        "sha256": "5a7a171504894f61f8e6b747e0e7994d41965adc77ef801bd2de9cb87a6f67f8",
-        "normalized_sha256": "5a7a171504894f61f8e6b747e0e7994d41965adc77ef801bd2de9cb87a6f67f8"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Forms/ФормаСписка/Form.form": {
-        "sha256": "543d39cee661de62af2b4d36ea81e7e403b761a75100e7663b544458be4dea2d",
-        "normalized_sha256": "96715cd0f5a69c8662935eeaf2a6ade8dd81e72953c28e916be5b015e5cba89c"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "7c002842898b3537e41e1a0c3e912c22e107aa88ac245889f0fd70ad9fe82bac",
-        "normalized_sha256": "7c002842898b3537e41e1a0c3e912c22e107aa88ac245889f0fd70ad9fe82bac"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокСостояниеСбора/Help/ru.html": {
-        "sha256": "5969756163f1af17b077d490487aa3c5d945838757761949696845883247493c",
-        "normalized_sha256": "5969756163f1af17b077d490487aa3c5d945838757761949696845883247493c"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Help/ru.html": {
-        "sha256": "da5cc35d197ab861f67902c44cce9ca0202d57239f7b9491d587162568a3c206",
-        "normalized_sha256": "da5cc35d197ab861f67902c44cce9ca0202d57239f7b9491d587162568a3c206"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Forms/ФормаСписка/Form.form": {
-        "sha256": "008c6f4ddbac9a3f2f32e4d5856fa9fb3587e8c892f03fca5fef71e34a93eff9",
-        "normalized_sha256": "888238bf810ed8be6d91272f0d8a5d6e1bbbd4f63f0e6be11152e5f09d846cc8"
-      },
-      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "99ef4258685bd09329124a990cacce207c8bc95e2d970f9ed18abd604f2ce148",
-        "normalized_sha256": "99ef4258685bd09329124a990cacce207c8bc95e2d970f9ed18abd604f2ce148"
-      },
-      "InformationRegisters/КИИ_МатериалыЧата/Help/ru.html": {
-        "sha256": "d6d169705d65a0beb629b0984f7a9b997125cebe5775690c075156eae53ed0db",
-        "normalized_sha256": "d6d169705d65a0beb629b0984f7a9b997125cebe5775690c075156eae53ed0db"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/Help/ru.html": {
-        "sha256": "4ee2c9e6855f4d291d761cc7a11e44d8aa1f50f22ef0b149cb5eacf784132d58",
-        "normalized_sha256": "21c3788ad3aab027bec264c3ebae5d3565d621e11c235c08d4d255aead69ac14"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаЗаписи/Form.form": {
-        "sha256": "ed6e11a717928759cae3742caf9939774f2c3351b15649d355821e14327603d1",
-        "normalized_sha256": "91aba4df4ff962bd02a30bfe0c9d29808e3a3380588e0f1161643b5e90540fe4"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаЗаписи/Module.bsl": {
-        "sha256": "ab0aa0cdd2a1a3bd3eb994aebf95676ea225309eb1de77370fc2993ab709b79f",
-        "normalized_sha256": "ab0aa0cdd2a1a3bd3eb994aebf95676ea225309eb1de77370fc2993ab709b79f"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаСписка/Form.form": {
-        "sha256": "cd008b0af56339bf7022d613cd18dd629cdba3d19ca62c60fefa066dfdaea404",
-        "normalized_sha256": "cedd01b6320ff3ff9d1853f44f1c1bf77c09b925bb99167176d5ca88a0df3876"
-      },
-      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "09f2b5b2fd40a06615513c6c03f53d99ad0c2521dd3620ef1d9d9f4ff5b92576",
-        "normalized_sha256": "09f2b5b2fd40a06615513c6c03f53d99ad0c2521dd3620ef1d9d9f4ff5b92576"
-      },
-      "InformationRegisters/КИИ_ЛичныеПодключенияКБазам/Help/ru.html": {
-        "sha256": "4d01651c38d86ea35f1b6cf972be50b2ee908c50b5dd97d5b120fc7d2b1b65af",
-        "normalized_sha256": "4d01651c38d86ea35f1b6cf972be50b2ee908c50b5dd97d5b120fc7d2b1b65af"
-      },
-      "InformationRegisters/КИИ_КешОтветовИИ/Help/ru.html": {
-        "sha256": "6bea581a013464a5b5d5c0821f5366df26dc27c59a82714b846261ce39f31932",
-        "normalized_sha256": "6bea581a013464a5b5d5c0821f5366df26dc27c59a82714b846261ce39f31932"
-      },
-      "InformationRegisters/КИИ_ИсполнителиОчередиQdrant/Help/ru.html": {
-        "sha256": "158d4a79e718aa14d454434a29abc52c2640dc812669d2be584e09b90113b2a4",
-        "normalized_sha256": "158d4a79e718aa14d454434a29abc52c2640dc812669d2be584e09b90113b2a4"
-      },
-      "InformationRegisters/КИИ_ЗапросыЧата/Help/ru.html": {
-        "sha256": "03cf08a2a01552c916918a56720ed33bfd50251e15f7bf936fed6b8619032e50",
-        "normalized_sha256": "03cf08a2a01552c916918a56720ed33bfd50251e15f7bf936fed6b8619032e50"
-      },
-      "InformationRegisters/КИИ_ЖурналКонтроляПерсональныхДанных/Help/ru.html": {
-        "sha256": "49f88557ba6116d3b21a73129599c4372e6d9d0110c13c5777ca6b6682bddb7d",
-        "normalized_sha256": "49f88557ba6116d3b21a73129599c4372e6d9d0110c13c5777ca6b6682bddb7d"
-      },
-      "InformationRegisters/КИИ_ДиалогиЧата/Help/ru.html": {
-        "sha256": "1c2fa77e9a1f0365a8e1d8d4617c711adddc1d512b15f601327202d1ae94c462",
-        "normalized_sha256": "1c2fa77e9a1f0365a8e1d8d4617c711adddc1d512b15f601327202d1ae94c462"
-      },
-      "InformationRegisters/КИИ_ВерсииСинхронизацииQdrant/Help/ru.html": {
-        "sha256": "00cce4e7a07342eee5a62eb60ecea041b27629db974c2d70b2491e1b708419ec",
-        "normalized_sha256": "00cce4e7a07342eee5a62eb60ecea041b27629db974c2d70b2491e1b708419ec"
-      },
-      "HTTPServices/КИИ_ДашбордОшибокВеб/Module.bsl": {
-        "sha256": "5f07e87d51ceb8e93e815dd672c561bdf66aadc3524af0a210e4f594c1559d8c",
-        "normalized_sha256": "5f07e87d51ceb8e93e815dd672c561bdf66aadc3524af0a210e4f594c1559d8c"
-      },
-      "HTTPServices/КИИ_ДашбордОшибокВеб/КИИ_ДашбордОшибокВеб.mdo": {
-        "sha256": "286635d99a4748bc9864648a0fea12bd4e6d14c7bb543da75da7473dabc523ca",
-        "normalized_sha256": "20315a58e7941ab5ea0ce0261b2e9430ee95d0544cb784fa29d2028d6a1f14c3"
-      },
-      "HTTPServices/КИИ_СерверMCPAPI/Module.bsl": {
-        "sha256": "06c02cb527759fd33162b5058872ba5cb79d78ea85e5d242cb95406d92845358",
-        "normalized_sha256": "06c02cb527759fd33162b5058872ba5cb79d78ea85e5d242cb95406d92845358"
-      },
-      "HTTPServices/КИИ_СерверMCPAPI/КИИ_СерверMCPAPI.mdo": {
-        "sha256": "79910a1a3a4e4de693dccb240e016c00e558ad368013feb35d261bab5e63db13",
-        "normalized_sha256": "e9bd4d8c29016e28d851be5f70cbdca7ddc3c549951762e4862b3f8fe62850f3"
-      },
-      "Enums/КИИ_БэкендыВекторногоПоиска/КИИ_БэкендыВекторногоПоиска.mdo": {
-        "sha256": "71e475e62b7dc4502e4975a2229d86a1e641dcb8698ae47f9bd985ed43899e81",
-        "normalized_sha256": "b39340ab131e09e72fef3b7e5fd23da4ad972965d45a53a0f6bdc0f648cfce04"
-      },
-      "Enums/КИИ_ПолитикиЭмбеддинга/КИИ_ПолитикиЭмбеддинга.mdo": {
-        "sha256": "6235ff3507a8cad1092696ec9814a3963b9bdde810c8c9c36baa39a4c2c84db9",
-        "normalized_sha256": "e6932121add654af34a6ecd62a62c8fbfb2ac6772f0c2fc09199891570ac4414"
-      },
-      "Enums/КИИ_РежимыКонтроляПерсональныхДанных/КИИ_РежимыКонтроляПерсональныхДанных.mdo": {
-        "sha256": "b47a2931947236f0396fc9a07cba0639b9f26e8991952652294a6253182f452c",
-        "normalized_sha256": "695d3a96fea87af437a20a960ba3da3341839d395985f9417a278d339360408f"
-      },
-      "Enums/КИИ_СтилиПодстановок/КИИ_СтилиПодстановок.mdo": {
-        "sha256": "a30469e757ad3ffbff60fe4ab979bd24f87acab1564b7ea30957d303f23bffb0",
-        "normalized_sha256": "8652a870c4fcd34a6f2e87e9631e4719ba3ccefeb84519da9619f52425513151"
-      },
-      "Enums/КИИ_ТипыАвторизации/КИИ_ТипыАвторизации.mdo": {
-        "sha256": "189810503c3a1b9a28b1e9973226f95fa11f51afb3f20d48d57687d2ee02d640",
-        "normalized_sha256": "4b97304f9f1a54961d04e22686bc3e6c20f385ca14ff0a5517c49c1ad9379c35"
-      },
-      "Enums/КИИ_ТипыМоделей/КИИ_ТипыМоделей.mdo": {
-        "sha256": "c7a883d9db822610dafbf547bede6f5fe2cb097f4cb2641cca4b8af9b6eab679",
-        "normalized_sha256": "11c9eae21767621bda1f56f593cce62e89d963665ebdb09d244856895448b487"
-      },
-      "Enums/КИИ_ТипыФорматовAPI/КИИ_ТипыФорматовAPI.mdo": {
-        "sha256": "30c176e9cb2e66305e4f9422309fadf9c9b4962f251c1ae6005ac6aa351e2cb8",
-        "normalized_sha256": "3214dd0d68f2267e0035db8f8654e16552e250b7f258b31dfd419450f7351408"
-      },
-      "Enums/КИИ_УровниКритичности/КИИ_УровниКритичности.mdo": {
-        "sha256": "561a19d94a41eb9323f3736158463ddf4d877772ffab406eb4986c58467a4336",
-        "normalized_sha256": "c78839ccae568cae80a51a58ae4992a2ad0b6c80810397984794656e7c94a843"
-      },
-      "DataProcessors/КИИ_АнализаторКонфигурации/КИИ_АнализаторКонфигурации.mdo": {
-        "sha256": "b42738af2f837dfd6c84c6f89e8ac9439e0c10451923ba1f960b14d2e1c0adcf",
-        "normalized_sha256": "63459217ba6e02e6c06361f018ada5c3dbfb5929e3e5dccc728d25cc2104afa6"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/ManagerModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/ObjectModule.bsl": {
-        "sha256": "4d83f5ffc0b12218919682015dcb1480e32abc9f249515f04d39297a3d3ad7c8",
-        "normalized_sha256": "4d83f5ffc0b12218919682015dcb1480e32abc9f249515f04d39297a3d3ad7c8"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/КИИ_ГенераторДиаграмм.mdo": {
-        "sha256": "8b1fe37a8d7ab6680ebaf543e713aaa88fb3aeb5162513c6dd493f71711bfd3f",
-        "normalized_sha256": "f11a345f20b231d956bceff7fa0ce66d5f48b42ac9df3f7b52988ad366e99766"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/ObjectModule.bsl": {
-        "sha256": "43d232a49a6bff53eed93952d9ba47b4f7132c1f956ada5e038276710e80690c",
-        "normalized_sha256": "43d232a49a6bff53eed93952d9ba47b4f7132c1f956ada5e038276710e80690c"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/КИИ_ДашбордОшибок.mdo": {
-        "sha256": "0b555a1f0823139e5ad3e08ff152314dc2f137259747bac471ede92c39033bba",
-        "normalized_sha256": "a59f1f66a6149449d26703581fe473a1b9b8ac233c0900b5656193d985c33bcc"
-      },
-      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/КИИ_НастройкиКонтроляПерсональныхДанных.mdo": {
-        "sha256": "e5684008d40e02f05de77cc379e803d570446ff211df133f19c5ed8f39309f46",
-        "normalized_sha256": "5eb786a4053febfc5ab8d8e9c980655168dc1ec8762961b23281143ec3764ddb"
-      },
-      "DataProcessors/КИИ_НастройкиМониторингаОшибок/КИИ_НастройкиМониторингаОшибок.mdo": {
-        "sha256": "0b07d56e50dee71d3589971cc2243a4a086c094f3d79c4bbd7388d3effd66a67",
-        "normalized_sha256": "9503a5c5d5316ad11ef2502dd2efd32174dbf36f947a421a0ab3e3986878bb4f"
-      },
-      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/КИИ_ПроверкаПоискаЗнаний.mdo": {
-        "sha256": "9094249ffac225f0e5146f0453f53fbe741dfec2db9b6cb340b8f446f7a4cfb6",
-        "normalized_sha256": "a476a5a3e14d9b091c48137b24d4425480ce33164b37cd4e564c9ee626baae0c"
-      },
-      "DataProcessors/КИИ_СерверMCPНастройки/КИИ_СерверMCPНастройки.mdo": {
-        "sha256": "39d6bbcd6e7aaa5d6148d4e34ecfb2ae971efaa5866445bff45e5d321a1f110d",
-        "normalized_sha256": "4788b3a1d4d7834eb8f8c37a511ee957e2650b7b6d8b1423f73cb5d7320407c0"
-      },
-      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/ObjectModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/КИИ_ТестAPIГенераторДиаграмм.mdo": {
-        "sha256": "9001a7a6a1fd5d5558769b8632400080515ec8b86630da9690bb9c67498aab75",
-        "normalized_sha256": "8f571d08f833b4e2a74762a5068380bb9cdc4d61fd7537ad0388b4ffe752e0de"
-      },
-      "DataProcessors/КИИ_ТестИИ/ManagerModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "DataProcessors/КИИ_ТестИИ/ObjectModule.bsl": {
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "DataProcessors/КИИ_ТестИИ/КИИ_ТестИИ.mdo": {
-        "sha256": "78fa2bf3eb725837f74cc03e323b1e504514bcb7e2314e4ab2a59f427955a253",
-        "normalized_sha256": "53f8f62276efead054ce98d80874dab0df5abb675638725133eef853cbf63a5f"
-      },
-      "DataProcessors/КИИ_ТестМаркдаунПарсера/КИИ_ТестМаркдаунПарсера.mdo": {
-        "sha256": "ace8204db2bcdd34af1c474c44f6c28feffd558727d8af9653b3a6fd79be64bc",
-        "normalized_sha256": "8a1fa84a4e5f7b45ea7a741f87c443905632deed37d737fbca0fdf826b66a39c"
-      },
-      "DataProcessors/КИИ_ТестМаркдаунПарсера/Help/ru.html": {
-        "sha256": "b9af6399c1838502d0dbb3a538ea684727fa481dbfd3d66361d73f835181cd6b",
-        "normalized_sha256": "9577dde5f33964d34ecd2277368eea07e1cc7cb739fbf40ac0236ae5e84ddffb"
-      },
-      "DataProcessors/КИИ_ТестМаркдаунПарсера/Templates/ШаблонHTML/Template.txt": {
-        "sha256": "27c251da8945d3fc1505e71c2e5b6f79bb3c18960163b36cac639dccab89b194",
-        "normalized_sha256": "71c8ba9742ab8f11bb60fd9c409cd15debfa000981060e84adf12bf6ff7a9a90"
-      },
-      "DataProcessors/КИИ_ТестМаркдаунПарсера/Forms/Форма/Form.form": {
-        "sha256": "44c9fa3c30291504af952469ed07e58695d0fac783caf3a84eb14f4a00a92dcc",
-        "normalized_sha256": "2aef088d948d51626089f629270c87ee12f30bb2fc1a32ed81c1cd3a6aea728a"
-      },
-      "DataProcessors/КИИ_ТестМаркдаунПарсера/Forms/Форма/Module.bsl": {
-        "sha256": "3f108c38e18b61e96c9251cb89a34ce5752ec584ee95ff8b327722a635d514cf",
-        "normalized_sha256": "70b012fac53ced1fa3f0f95c145ed268868f7c571016734649c079a6c0bb57d6"
-      },
-      "DataProcessors/КИИ_ТестИИ/Help/ru.html": {
-        "sha256": "61bdc9379f1caee3af51500125316345016ba0cf1e22e5815c0d6c7eaf08b745",
-        "normalized_sha256": "1fe213f9ed161d2105e76695cb25dee465dc08fb67dfdb7e352886756a4426fd"
-      },
-      "DataProcessors/КИИ_ТестИИ/Templates/ШаблонДиалога/Template.txt": {
-        "sha256": "e22a9a8a95c278770088af23d4bbc201aa4de3fa18bbd1211e86f0997dba96b6",
-        "normalized_sha256": "b777cec63ac8f9b437b2fe9a0a9aaf348db6aba764edff07a36c23c2e7f25b22"
-      },
-      "DataProcessors/КИИ_ТестИИ/Forms/Диалоги/Form.form": {
-        "sha256": "cd6865afae6b8c2ebfca3409e8505ebf0918f64ad888628fad3dd1b603201b97",
-        "normalized_sha256": "a39837558fe8240352692bc25e9604947c253120872fa385da3db357045a417d"
-      },
-      "DataProcessors/КИИ_ТестИИ/Forms/Диалоги/Module.bsl": {
-        "sha256": "b226d5f029f15556345f06b1ad9d9a94542a0da78cd48abdac6a64314d7ec941",
-        "normalized_sha256": "b226d5f029f15556345f06b1ad9d9a94542a0da78cd48abdac6a64314d7ec941"
-      },
-      "DataProcessors/КИИ_ТестИИ/Forms/Форма/Form.form": {
-        "sha256": "3ccaff987850e6382c4b8590e3a35238f3a4153f954de58b232bda0e0b0a9391",
-        "normalized_sha256": "134a2def915f672a711f3520b4882dedf6feb31ac840b35e903ea90512179d0f"
-      },
-      "DataProcessors/КИИ_ТестИИ/Forms/Форма/Module.bsl": {
-        "sha256": "b008ad382d4cf7cdba67114f0494c01737b8c3095113db68b95e155186a40535",
-        "normalized_sha256": "b008ad382d4cf7cdba67114f0494c01737b8c3095113db68b95e155186a40535"
-      },
-      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Help/ru.html": {
-        "sha256": "915c39ffe0af99fae116732dd9a2bb9459aed403c165eeeb6e9f5c649c98eb10",
-        "normalized_sha256": "915c39ffe0af99fae116732dd9a2bb9459aed403c165eeeb6e9f5c649c98eb10"
-      },
-      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Forms/Форма/Form.form": {
-        "sha256": "a49e2f7519bef5780252b4b46ffa268361d58dbe93fa3d21a7e949f77ce132e7",
-        "normalized_sha256": "be360c38cd4caab071fbf4e03b20344c909d295f93be27ca1ca3ddb30c1e8a16"
-      },
-      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Forms/Форма/Module.bsl": {
-        "sha256": "724ceff1313e925f322151478c2e216d913907943fa621c9461d6c7a0fc563a5",
-        "normalized_sha256": "2a823b0c579588f8d0aa4b6bfe3df2f834ab04c7540978df1fb858f3a9f9f632"
-      },
-      "DataProcessors/КИИ_СерверMCPНастройки/Help/ru.html": {
-        "sha256": "8ad9472e1156e754b4c1ef6bd3a5ba251a96126c44e877a3f508291d5fe4217d",
-        "normalized_sha256": "8ad9472e1156e754b4c1ef6bd3a5ba251a96126c44e877a3f508291d5fe4217d"
-      },
-      "DataProcessors/КИИ_СерверMCPНастройки/Forms/Форма/Form.form": {
-        "sha256": "e1ad1c851f24e82ef5c2ff7f6fd4ccb57efe48f18b27f8f74fc0314d9b1655da",
-        "normalized_sha256": "2dd70dccf293a23553b6f1fa61b3df196c62be488cd6b3ef540f5fcadb4b68d1"
-      },
-      "DataProcessors/КИИ_СерверMCPНастройки/Forms/Форма/Module.bsl": {
-        "sha256": "52319117b4d9d373fa79fa7ecd3214f670a22c7939a4e709715f12a4503071f4",
-        "normalized_sha256": "52319117b4d9d373fa79fa7ecd3214f670a22c7939a4e709715f12a4503071f4"
-      },
-      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Help/ru.html": {
-        "sha256": "92f5781b490378e129d0a0b7ada69d14b9ef55a9dc414ca7cb7600992392440e",
-        "normalized_sha256": "92f5781b490378e129d0a0b7ada69d14b9ef55a9dc414ca7cb7600992392440e"
-      },
-      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Forms/Форма/Form.form": {
-        "sha256": "9ad216ed1f9a64315b1833c85c3990ad7e7fad4a37278ae87b5de85ed6331751",
-        "normalized_sha256": "73f5c3a36ae04e173d1d6929198ed9fcf3355ee44e32e9b98bffe218d94ba9ef"
-      },
-      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Forms/Форма/Module.bsl": {
-        "sha256": "a28eb304b4e9c8239d8576b3440915d66db13f4e53f3aaee9dc77ee48f0d5275",
-        "normalized_sha256": "a28eb304b4e9c8239d8576b3440915d66db13f4e53f3aaee9dc77ee48f0d5275"
-      },
-      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Help/ru.html": {
-        "sha256": "5326e95ede7d2f3c0888d23017b7d7c910c4a858a87b7d01c00b98b0b323d89c",
-        "normalized_sha256": "5326e95ede7d2f3c0888d23017b7d7c910c4a858a87b7d01c00b98b0b323d89c"
-      },
-      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Forms/Форма/Form.form": {
-        "sha256": "9242d70a5d70b0e25b0af2e5b9244d47a1c86b7eccfde0efc63a3ff5b41fa3e3",
-        "normalized_sha256": "9c30b851bdbe244ec6fe3b3f2fe84c8a98a4308c78e22fe5a81377b5bb69e3fc"
-      },
-      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Forms/Форма/Module.bsl": {
-        "sha256": "aa5034e6946f0089d90df33cb86bb847f6ada6b7bfeebc3a38ed1f7a5fb8af80",
-        "normalized_sha256": "aa5034e6946f0089d90df33cb86bb847f6ada6b7bfeebc3a38ed1f7a5fb8af80"
-      },
-      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Help/ru.html": {
-        "sha256": "4310b8cb86c3db4726e61ff5b396a54147c6795ce7fc822ad2487b9edf52ace7",
-        "normalized_sha256": "4310b8cb86c3db4726e61ff5b396a54147c6795ce7fc822ad2487b9edf52ace7"
-      },
-      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Forms/Форма/Form.form": {
-        "sha256": "f88b7ef2d512cee2c7de3e662bb9700cdf4bd10c7ec02a70de2c892d79a43db2",
-        "normalized_sha256": "d24173001d60dfe30025eaac82b9df2090ffbe02b10ad0e16996816f4ac43c90"
-      },
-      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Forms/Форма/Module.bsl": {
-        "sha256": "16a245c9a0c453341ebe9d4c07a8c0247b0c5bd183c5485c3494d8a810dd2a88",
-        "normalized_sha256": "16a245c9a0c453341ebe9d4c07a8c0247b0c5bd183c5485c3494d8a810dd2a88"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Help/ru.html": {
-        "sha256": "0cfa22b406df490d2845a9559c6b759853a48e3d701fc2a356cf0213ee3e1193",
-        "normalized_sha256": "0cfa22b406df490d2845a9559c6b759853a48e3d701fc2a356cf0213ee3e1193"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Templates/echarts_js/Template.bin": {
-        "sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0",
-        "normalized_sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Templates/СкриптДашборда/Template.txt": {
-        "sha256": "e1215a3b1b422b034d46e2de724092536a61651f487afea5953d67998da875b5",
-        "normalized_sha256": "e1215a3b1b422b034d46e2de724092536a61651f487afea5953d67998da875b5"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Templates/ШаблонСтраницы/Template.txt": {
-        "sha256": "36a2565892fa2e794fbb0835ce4310da5e7d3d1b6243738e6c99ca9b728e6ba7",
-        "normalized_sha256": "36a2565892fa2e794fbb0835ce4310da5e7d3d1b6243738e6c99ca9b728e6ba7"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Forms/Форма/Form.form": {
-        "sha256": "23d2537e42c69852ee18793aa320fddafd6f915ffaceeb31867cda990a19e367",
-        "normalized_sha256": "2dac44bb9e579d2e4e05e629c9a86fa8a76d13d365415b6c1f028c7183c956cd"
-      },
-      "DataProcessors/КИИ_ДашбордОшибок/Forms/Форма/Module.bsl": {
-        "sha256": "46bdb690909b789310037bbed6883120dfbef2fc1d8e1fb84672489558ec5538",
-        "normalized_sha256": "46bdb690909b789310037bbed6883120dfbef2fc1d8e1fb84672489558ec5538"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Help/ru.html": {
-        "sha256": "0ed2d53808a60e83b43f6c92c895b0fa7d95b71a93f8db0ab416f94f06b1ac56",
-        "normalized_sha256": "0ed2d53808a60e83b43f6c92c895b0fa7d95b71a93f8db0ab416f94f06b1ac56"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/mermaid_js/Template.bin": {
-        "sha256": "ef04f7e13234a4405e105a22e33faf86e49d74687abd44cc59da89d920deda38",
-        "normalized_sha256": "ef04f7e13234a4405e105a22e33faf86e49d74687abd44cc59da89d920deda38"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/ПромптДиаграммы/Template.txt": {
-        "sha256": "99e6da733b57ac64c7cf37b7769fd04d76c5966c135c341b0dee4da50cb4a51d",
-        "normalized_sha256": "99e6da733b57ac64c7cf37b7769fd04d76c5966c135c341b0dee4da50cb4a51d"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/ШаблонMermaid/Template.txt": {
-        "sha256": "1e58c88a3f0a61f9226e0e145aeae462fd93b9034f1c98dc20928308ee3a32a6",
-        "normalized_sha256": "594d0d0694106569bd90c8c619ed55d118bbef81989a4ff1c93fc962124ab50e"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Forms/Форма/Form.form": {
-        "sha256": "05c8bfc66a88eac596705e089de1e38da78c49d7a66f869d9272df68e9567877",
-        "normalized_sha256": "029426b244fc3196048beddf9026aef9d02f71253391863e748cf75af6a3f390"
-      },
-      "DataProcessors/КИИ_ГенераторДиаграмм/Forms/Форма/Module.bsl": {
-        "sha256": "cd29e638fe2a64cd8ff3e77597e13ca1f13cd6b53ee9704b6e07f1555ba4099f",
-        "normalized_sha256": "cd29e638fe2a64cd8ff3e77597e13ca1f13cd6b53ee9704b6e07f1555ba4099f"
-      },
-      "DataProcessors/КИИ_АнализаторКонфигурации/Help/ru.html": {
-        "sha256": "af7d79b8b668d4787106c312e944b942c8ed675ab33b1f725aca3781ca2f5e91",
-        "normalized_sha256": "af7d79b8b668d4787106c312e944b942c8ed675ab33b1f725aca3781ca2f5e91"
-      },
-      "DataProcessors/КИИ_АнализаторКонфигурации/Forms/Форма/Form.form": {
-        "sha256": "cc90c010fe90b5b8db77dc0929306a1774bbb01ca75e12f8f2d7ef2f8905af2a",
-        "normalized_sha256": "c1b1a555545194c598f0de31fbca3ad4693e9f230ecc565f974f8195f9d20154"
-      },
-      "DataProcessors/КИИ_АнализаторКонфигурации/Forms/Форма/Module.bsl": {
-        "sha256": "5cb963fb019acae805d414f8d5be3d9dc1e1b3d1c5b4ff2faad690f1e93e0722",
-        "normalized_sha256": "5cb963fb019acae805d414f8d5be3d9dc1e1b3d1c5b4ff2faad690f1e93e0722"
       },
       "Constants/КИИ_QdrantАдрес/КИИ_QdrantАдрес.mdo": {
         "sha256": "c93f27c4424146543b0c1566fc7bf95d15c55be463ccb936e1341770c60009e1",
@@ -707,654 +751,618 @@
         "sha256": "47036514ab4467189610922bb8fa33770ae299d1ea1c4bde6ab422d46f52c29a",
         "normalized_sha256": "a18e2587bb974145a806092c4e7edd5fbf80548a50468582b7493c376101307f"
       },
-      "CommonTemplates/КИИ_ПромптГлубокогоАнализа/Template.txt": {
-        "sha256": "a5cdf3647be46451a3f9b565974d8fa594bfea964b652e3a82a5607a5f7d8275",
-        "normalized_sha256": "a5cdf3647be46451a3f9b565974d8fa594bfea964b652e3a82a5607a5f7d8275"
-      },
-      "CommonTemplates/КИИ_ПромптГлубокогоАнализа/КИИ_ПромптГлубокогоАнализа.mdo": {
-        "sha256": "0b41678fdb57946326d0235af42b54a7d839b76a2036b671c40a40c7e6f33bcc",
-        "normalized_sha256": "c9e7690c61e6dda2f77134dec415522b0ab9331f31454d089e8c6750f1a03cba"
-      },
-      "CommonTemplates/КИИ_ПромптМониторингаПользовательский/Template.txt": {
-        "sha256": "4eff855c22ff88aa823d1ec6b18e069a6a1907d18efe97545e83df4d8875902a",
-        "normalized_sha256": "4eff855c22ff88aa823d1ec6b18e069a6a1907d18efe97545e83df4d8875902a"
-      },
-      "CommonTemplates/КИИ_ПромптМониторингаПользовательский/КИИ_ПромптМониторингаПользовательский.mdo": {
-        "sha256": "dc71e07fff21365660867d76ef4bfc98dbcadd287fd16c34072bc12c067a705c",
-        "normalized_sha256": "f1e8f865ba9ed8ce5f396420c2ffeb45bb0975729a2b1a15bd163d4f63cf468f"
-      },
-      "CommonTemplates/КИИ_ПромптМониторингаСистемный/Template.txt": {
-        "sha256": "605374ac3cf9036be8163d8a08206e07860ddf0c25a24b734595610fb7df8b5b",
-        "normalized_sha256": "605374ac3cf9036be8163d8a08206e07860ddf0c25a24b734595610fb7df8b5b"
-      },
-      "CommonTemplates/КИИ_ПромптМониторингаСистемный/КИИ_ПромптМониторингаСистемный.mdo": {
-        "sha256": "715488357f26439cb829fa4eed3e79ea4492fa4ea95c70fd6517812aa6632d6c",
-        "normalized_sha256": "fa5f60b76c002dfc8a3af86614641a080f542707ab83fd1e8b97945358a5b4fc"
-      },
-      "CommonTemplates/КИИ_СловариПодстановокПД/Template.txt": {
-        "sha256": "31513b51face1205ba792864ec28fb3cfd53e3e6ebcc28c79bbdc7d76f45aeed",
-        "normalized_sha256": "31513b51face1205ba792864ec28fb3cfd53e3e6ebcc28c79bbdc7d76f45aeed"
-      },
-      "CommonTemplates/КИИ_СловариПодстановокПД/КИИ_СловариПодстановокПД.mdo": {
-        "sha256": "e4e01dbe118e4d1f27c35d4f392256aacaefe2fec63f8ba7a4755e50042a7e1d",
-        "normalized_sha256": "58db9cd126dcc5a5d55cbe328c270ce41a6e36716c63925320957889e519b9bd"
-      },
-      "CommonPictures/КИИ_КартинкаПодсистемы/Picture.png": {
-        "sha256": "72551a8bdda05a87a38ecba4a2a4288a815f691eab033b01c239b13282eb0302",
-        "normalized_sha256": "72551a8bdda05a87a38ecba4a2a4288a815f691eab033b01c239b13282eb0302"
-      },
-      "CommonPictures/КИИ_КартинкаПодсистемы/КИИ_КартинкаПодсистемы.mdo": {
-        "sha256": "b68be1294ad54ce450fbcc810b01259136694b5d6a5a7954d1579bbdca0b6799",
-        "normalized_sha256": "4298cc296d2b9c85b7a0a0f40e294a1895dfc6b3fef595d505ff59f21b5d2393"
-      },
-      "CommonModules/КИИ_HTTPКлиент/Module.bsl": {
-        "sha256": "a31fef7a4eb16374b5d12bb9e55f6f7d3a8e4b28cc7863f0ab32efca3cca7e88",
-        "normalized_sha256": "a31fef7a4eb16374b5d12bb9e55f6f7d3a8e4b28cc7863f0ab32efca3cca7e88"
-      },
-      "CommonModules/КИИ_HTTPКлиент/КИИ_HTTPКлиент.mdo": {
-        "sha256": "39462f43f079896c7a9e9e6681ec6fabc16246b6a6a2c6c74edf9042478b6cb8",
-        "normalized_sha256": "f8af783ac7c80ec9f4d68aae86269927a5a5b024df4af0ba62607102b0874c37"
-      },
-      "CommonModules/КИИ_RAG/Module.bsl": {
-        "sha256": "035285b5631d379d2a6cb235ee9347dfa2478dee0bd603fff2e197576da6ada0",
-        "normalized_sha256": "035285b5631d379d2a6cb235ee9347dfa2478dee0bd603fff2e197576da6ada0"
-      },
-      "CommonModules/КИИ_RAG/КИИ_RAG.mdo": {
-        "sha256": "ee8f604ce2be85810b93b0ba1e1e0ea8bdd1b1bae45bddf33fdb894ed7788e06",
-        "normalized_sha256": "08f4c883873e10de70cedbccec42dc8b4e94a075c0c32b4a92b01522575af47d"
-      },
-      "CommonModules/КИИ_RAGQdrant/Module.bsl": {
-        "sha256": "d18eb467ac41c5dd606b9ee9ac287f872bd97aee759b8d5dc134bfd3b7f203fd",
-        "normalized_sha256": "d18eb467ac41c5dd606b9ee9ac287f872bd97aee759b8d5dc134bfd3b7f203fd"
-      },
-      "CommonModules/КИИ_RAGQdrant/КИИ_RAGQdrant.mdo": {
-        "sha256": "a6d1a2f4c2e3fae751d5efb4c0b95ebf06470581105fd1e64060d8e6c03f774f",
-        "normalized_sha256": "c7a0766bc1593ecef0c66c89fc68f1ef0dacc27ed315c9460482191ea0dbbc20"
-      },
-      "CommonModules/КИИ_RAGЭмбеддинги/Module.bsl": {
-        "sha256": "315725b7dd12be5d45045329d30bcaae274d7917527918556e12cc5b64afe5ef",
-        "normalized_sha256": "315725b7dd12be5d45045329d30bcaae274d7917527918556e12cc5b64afe5ef"
-      },
-      "CommonModules/КИИ_RAGЭмбеддинги/КИИ_RAGЭмбеддинги.mdo": {
-        "sha256": "5470b6d8e1d66cf5267a2e65f0b3423d3d4261975060f9bdc4ef0b8172fcab6e",
-        "normalized_sha256": "a9d50bab9dc635420cb04af2f662c4c90a037721564c44fa94f0c2d9aa35049b"
-      },
-      "CommonModules/КИИ_TelegramУведомления/Module.bsl": {
-        "sha256": "fc841dfb911460dd34541729bee16a45d4c7d8f0291c34977b3f0a1854fedbe4",
-        "normalized_sha256": "fc841dfb911460dd34541729bee16a45d4c7d8f0291c34977b3f0a1854fedbe4"
-      },
-      "CommonModules/КИИ_TelegramУведомления/КИИ_TelegramУведомления.mdo": {
-        "sha256": "7e46a5cd60bd974debf493ce9b50a1557a521c6eb3bd2204c0ef60dbdec487b5",
-        "normalized_sha256": "9b6b3ec554520dd3d1f62c45acaf257f1e3a8df3bf3b3e07df6e664fc3fe2e64"
-      },
-      "CommonModules/КИИ_АгентАнализа/Module.bsl": {
-        "sha256": "8e7807567d83a9b60868f669cfc794d46f7f27fb776c4d60200b1cb2b42566c1",
-        "normalized_sha256": "8e7807567d83a9b60868f669cfc794d46f7f27fb776c4d60200b1cb2b42566c1"
-      },
-      "CommonModules/КИИ_АгентАнализа/КИИ_АгентАнализа.mdo": {
-        "sha256": "7401fd193dc54b6cefc0fba1dff44b735da2af20b8a12a7028bcc4e21535fca6",
-        "normalized_sha256": "9508ad43cc8c5edd19610c27ba1a034ea866dc069c6b3e178e65cdcbc04f6ed5"
-      },
-      "CommonModules/КИИ_АнализКонфигурации/Module.bsl": {
-        "sha256": "8d7937edfeb0da7afca3f8d9f48252b600d5087c3100b54420dfcd70b16011ba",
-        "normalized_sha256": "8f988feab739d9305d59125640c86af377a764cc43ed5faf3898dcce7caae084"
-      },
-      "CommonModules/КИИ_АнализКонфигурации/КИИ_АнализКонфигурации.mdo": {
-        "sha256": "41b0d5302d93caace594873fa4a88f74d07bae03501b43a251a875572c63a953",
-        "normalized_sha256": "5d252dc6fe8914da90a8bba5dcd0496dd771b9994c49e0b9de7725bedbcdf41c"
-      },
-      "CommonModules/КИИ_АудиторКода/Module.bsl": {
-        "sha256": "9e80b977f57d91a8124f6b7809f2c618af4fed8df65380b52d7a052023360ae9",
-        "normalized_sha256": "9e80b977f57d91a8124f6b7809f2c618af4fed8df65380b52d7a052023360ae9"
-      },
-      "CommonModules/КИИ_АудиторКода/КИИ_АудиторКода.mdo": {
-        "sha256": "4a459a1ed8018bab75b14bc02e913afb2c97994b10c6283e35795f83ab934f66",
-        "normalized_sha256": "7cf41bb0239430681f4e0140acbb84fb0ea09def1a9abc5b53c1378cfe77c1f3"
-      },
-      "CommonModules/КИИ_ВнешнийАнализатор/Module.bsl": {
-        "sha256": "a669d3f9eb3f4fcf436610365f96faa70f0c9f5b96e52c9119bbf7d488ced47a",
-        "normalized_sha256": "a669d3f9eb3f4fcf436610365f96faa70f0c9f5b96e52c9119bbf7d488ced47a"
-      },
-      "CommonModules/КИИ_ВнешнийАнализатор/КИИ_ВнешнийАнализатор.mdo": {
-        "sha256": "0fa638c87adc6a91c68b36fcdd07177d45c0bd20f1efe07c7f8fac03ef271d8f",
-        "normalized_sha256": "b3d7bc45e1a989a5e33b792e54c9ba4b466fa3d83184d5a6e2c9f474e8dd4f38"
-      },
-      "CommonModules/КИИ_ИнтерфейсВызовСервера/Module.bsl": {
-        "sha256": "d6032d6b98ab644fb5b622c34c133512aa5ac7947042877485cdc8e616ec8326",
-        "normalized_sha256": "d6032d6b98ab644fb5b622c34c133512aa5ac7947042877485cdc8e616ec8326"
-      },
-      "CommonModules/КИИ_ИнтерфейсВызовСервера/КИИ_ИнтерфейсВызовСервера.mdo": {
-        "sha256": "1f34b6eb4726ac55386ff6c94f42ac6d81bccd5f0422dc8ec9bb6c98cc1edc7d",
-        "normalized_sha256": "9afd888e4b63a75dd9a752fec76e25ccae6e0a567c9b269ab492f7b7296f5c66"
-      },
-      "CommonModules/КИИ_ИнтерфейсКлиент/Module.bsl": {
-        "sha256": "3a5ce95f57ad897e4e934f211a66efd8d171972874771e9363452bac949ace53",
-        "normalized_sha256": "3a5ce95f57ad897e4e934f211a66efd8d171972874771e9363452bac949ace53"
-      },
-      "CommonModules/КИИ_ИнтерфейсКлиент/КИИ_ИнтерфейсКлиент.mdo": {
-        "sha256": "02c34a8b7e362d959863119113f4417a01fd4ce976156c128de9c5bae965dc30",
-        "normalized_sha256": "d909567428d202e2d98fbd096f6b484dd82a8d4bcc137c7597fef5a91f2cb22a"
-      },
-      "CommonModules/КИИ_КоннекторAnthropic/Module.bsl": {
-        "sha256": "198dd646e7f9d9ca3b165b0ead788f1891f1123a5fa18cbaf44feec7472468ad",
-        "normalized_sha256": "198dd646e7f9d9ca3b165b0ead788f1891f1123a5fa18cbaf44feec7472468ad"
-      },
-      "CommonModules/КИИ_КоннекторAnthropic/КИИ_КоннекторAnthropic.mdo": {
-        "sha256": "5c47c9340fed36d95545fd9023b2cf9b3e63e30f047acc9380d11bb8e3c2ac1e",
-        "normalized_sha256": "0c27ce21466ca09c5ca48dd175dabe4a32d1eb9fae5032e3492e75e3eaffeb2c"
-      },
-      "CommonModules/КИИ_КоннекторGigaChat/Module.bsl": {
-        "sha256": "e15eda025488749fa5d906a5d97f3495e9e143059703ec0390cb77b0c753bcc4",
-        "normalized_sha256": "e337e759b64cfed9d0e744d56d96e8035a4dfc2035ab0b01ee10098f86f93234"
-      },
-      "CommonModules/КИИ_КоннекторGigaChat/КИИ_КоннекторGigaChat.mdo": {
-        "sha256": "a3e10908ef804747c8628f448f627ee84361dcf382089417f3e739377821ced0",
-        "normalized_sha256": "975624ad73857303dd6cc4e751e058c1ebb4726280ffbe1d5c8e20c72867538c"
-      },
-      "CommonModules/КИИ_КоннекторGoogle/Module.bsl": {
-        "sha256": "c7431274fca415cb7677d357b4795b3c23492f843e76f7e1265a992667141a06",
-        "normalized_sha256": "c7431274fca415cb7677d357b4795b3c23492f843e76f7e1265a992667141a06"
-      },
-      "CommonModules/КИИ_КоннекторGoogle/КИИ_КоннекторGoogle.mdo": {
-        "sha256": "26881558c35c8f540bc4154b92a8246ca33ce7e28cf34067f37ebea981be902b",
-        "normalized_sha256": "cf0ea786b3bdd097c38933d845bfd248125de6ff44efc5bb19f57e828ff0c6e2"
-      },
-      "CommonModules/КИИ_КоннекторOpenAI/Module.bsl": {
-        "sha256": "16a0030aeefd45dcc2afd2f2e337f3c7a9d97f3c248836d29202ebae2b41b5f3",
-        "normalized_sha256": "16a0030aeefd45dcc2afd2f2e337f3c7a9d97f3c248836d29202ebae2b41b5f3"
-      },
-      "CommonModules/КИИ_КоннекторOpenAI/КИИ_КоннекторOpenAI.mdo": {
-        "sha256": "c5d804125af9d34521c6d048ee7104beef0d90db9ba2321558051af212720f95",
-        "normalized_sha256": "8dce47ff8c565824714452e8b997587c9f437c5eab14b9e9bac000497a440a3e"
-      },
-      "CommonModules/КИИ_КоннекторYandex/Module.bsl": {
-        "sha256": "46f092da78026eba7d25b865854ee32a1f74bd5bae9749ec2446d098101bad60",
-        "normalized_sha256": "46f092da78026eba7d25b865854ee32a1f74bd5bae9749ec2446d098101bad60"
-      },
-      "CommonModules/КИИ_КоннекторYandex/КИИ_КоннекторYandex.mdo": {
-        "sha256": "c32b01de44d196315630af3259ca7720b0474e52d4902bf64ea71303df9d6de7",
-        "normalized_sha256": "1f8230b8cb7acfb57e35c80e3c8d6d1d1abe9d81f1e79fbab5f74ccca0ecbcec"
-      },
-      "CommonModules/КИИ_КоннекторИИ/Module.bsl": {
-        "sha256": "73ebb702eeb5c6514cb6ff496413f67335fa2bbcb278a88ab57fa1de9f6ea90e",
-        "normalized_sha256": "73ebb702eeb5c6514cb6ff496413f67335fa2bbcb278a88ab57fa1de9f6ea90e"
-      },
-      "CommonModules/КИИ_КоннекторИИ/КИИ_КоннекторИИ.mdo": {
-        "sha256": "42931059030fe462350ef659062f846e012cdc3ecc2ea6a1cba044cae9baaa22",
-        "normalized_sha256": "511f9fe527010ba0b7841df2a9557384d1f176e62da5b64f6aa61a4ca831139f"
-      },
-      "CommonModules/КИИ_КоннекторИИОбщий/Module.bsl": {
-        "sha256": "d6164308f190714ecff7f4e6a46fb4ccd4dedb4daaf8bea93cdab1eb09bd5d03",
-        "normalized_sha256": "d6164308f190714ecff7f4e6a46fb4ccd4dedb4daaf8bea93cdab1eb09bd5d03"
-      },
-      "CommonModules/КИИ_КоннекторИИОбщий/КИИ_КоннекторИИОбщий.mdo": {
-        "sha256": "f079bf0f34e2981f36f229d14dec4af5e44ee3a53f5faa6a9f3155b0a61ea5c4",
-        "normalized_sha256": "0f61d826c678307af32bbb6ac4df260c0fa54e9a4292fdb23ba5f35060e96695"
-      },
-      "CommonModules/КИИ_КонтекстДиалога/Module.bsl": {
-        "sha256": "4ffb34d2432814faec1dc0b4734d11eb1a4c47dcf7fa88d53dbcde1d6f6b86e4",
-        "normalized_sha256": "4ffb34d2432814faec1dc0b4734d11eb1a4c47dcf7fa88d53dbcde1d6f6b86e4"
-      },
-      "CommonModules/КИИ_КонтекстДиалога/КИИ_КонтекстДиалога.mdo": {
-        "sha256": "6f017dc4ebe536deb7665321ab3bfe053bd5d10983fc3956d657811477c59312",
-        "normalized_sha256": "b084cf7f4717875001fce7b3949d2cd78770bce5ba29fd710870c6c649965f40"
-      },
-      "CommonModules/КИИ_КонтрольПерсональныхДанных/Module.bsl": {
-        "sha256": "d262b8442c580c2eb8dd8032af46741229b0bef47c79678085260f787e1767ba",
-        "normalized_sha256": "d262b8442c580c2eb8dd8032af46741229b0bef47c79678085260f787e1767ba"
-      },
-      "CommonModules/КИИ_КонтрольПерсональныхДанных/КИИ_КонтрольПерсональныхДанных.mdo": {
-        "sha256": "4017d97deed35eb14179d9248d63954476146f145ef132454852cb3853a209cc",
-        "normalized_sha256": "f4f4776ba7c3586594046b27f16ae8b325f5e3b34b1b37e0cadc7acc8c226284"
-      },
-      "CommonModules/КИИ_МаркдаунПарсерКлиентСервер/Module.bsl": {
-        "sha256": "1ffab95ca2a4eba3c4ddaf730f2e05b6e52f26f80c0223de26a22bbc55ee43ec",
-        "normalized_sha256": "1ffab95ca2a4eba3c4ddaf730f2e05b6e52f26f80c0223de26a22bbc55ee43ec"
-      },
-      "CommonModules/КИИ_МаркдаунПарсерКлиентСервер/КИИ_МаркдаунПарсерКлиентСервер.mdo": {
-        "sha256": "7ddc486741b362a6f34608d10443f8fb43da0362f9cbeb6941b0b4c41515a0a7",
-        "normalized_sha256": "b846b47bb96c46b12b32152f6f98c7ea9de8b54e416f84cb04a5d3bae5da2cd6"
-      },
-      "CommonModules/КИИ_МониторингОшибок/Module.bsl": {
-        "sha256": "bdd0e9d192af802209bddcbd63446f59f69c7d2747e1f30a0c8db5e32dfd1673",
-        "normalized_sha256": "bdd0e9d192af802209bddcbd63446f59f69c7d2747e1f30a0c8db5e32dfd1673"
-      },
-      "CommonModules/КИИ_МониторингОшибок/КИИ_МониторингОшибок.mdo": {
-        "sha256": "bfac89a8afdc977455ef05e732e674ad95fa7ee45ed7830e87f2d2623f9219e4",
-        "normalized_sha256": "0f359f9bcf1abc94ffe71cc642ac22cfd13d96edf1e69eec027f1e883b1c5b89"
-      },
-      "CommonModules/КИИ_МониторингОшибокTelegram/Module.bsl": {
-        "sha256": "5947af4395251ac24a15fc3a59691443045690c17af84383a4a7052eb75081f5",
-        "normalized_sha256": "5947af4395251ac24a15fc3a59691443045690c17af84383a4a7052eb75081f5"
-      },
-      "CommonModules/КИИ_МониторингОшибокTelegram/КИИ_МониторингОшибокTelegram.mdo": {
-        "sha256": "724e8836c21ea7e1afa5599ef6d1b76f39edf75d6f90874f6258c288f2edaaec",
-        "normalized_sha256": "1d3261872a6c15e4feec4ed22cba7a3467df4598af8d55682ab8d176fd062c98"
-      },
-      "CommonModules/КИИ_МониторингОшибокАнализ/Module.bsl": {
-        "sha256": "0218933b08ccb79848e0f09a69ca72adc267f691cf3626fa26094e619bcc6f02",
-        "normalized_sha256": "0218933b08ccb79848e0f09a69ca72adc267f691cf3626fa26094e619bcc6f02"
-      },
-      "CommonModules/КИИ_МониторингОшибокАнализ/КИИ_МониторингОшибокАнализ.mdo": {
-        "sha256": "90747c1ead02fb927d0ad52acc57f93b5f757ef339891910a9d8187a538f73f9",
-        "normalized_sha256": "dc42905b2c06aeff182b85d3d353739777083f4323c0b85d846ba57926d9ab36"
-      },
-      "CommonModules/КИИ_МониторингОшибокДашборд/Module.bsl": {
-        "sha256": "d0d7e942689cd64e14d513f5cedc9a59433c5c47c020ac4acbab4cb26eebb841",
-        "normalized_sha256": "d0d7e942689cd64e14d513f5cedc9a59433c5c47c020ac4acbab4cb26eebb841"
-      },
-      "CommonModules/КИИ_МониторингОшибокДашборд/КИИ_МониторингОшибокДашборд.mdo": {
-        "sha256": "540104bd5da65f4cd854fd9465372dd0da6d5cd33252a0e9e2c3e927c1ef42bb",
-        "normalized_sha256": "faa86f88a0caf8d1719c6713d067b101576e1c0dd39cb45aac6c4b11cbdb62cb"
-      },
-      "CommonModules/КИИ_МониторингОшибокДашбордКлиентСервер/Module.bsl": {
-        "sha256": "afb09f09e6c834c966d48d32e2f437b34a8a4e1dd4b591aa6169e83afc1c285f",
-        "normalized_sha256": "afb09f09e6c834c966d48d32e2f437b34a8a4e1dd4b591aa6169e83afc1c285f"
-      },
-      "CommonModules/КИИ_МониторингОшибокДашбордКлиентСервер/КИИ_МониторингОшибокДашбордКлиентСервер.mdo": {
-        "sha256": "66d2af2757b4cc2231f44cc29569a1f7a89f0354ba3661581e812bd2da5266e7",
-        "normalized_sha256": "66e02070e0849d0adbf45d3c9f451fbddd440686e56edc7733e49d05dd269321"
-      },
-      "CommonModules/КИИ_МониторингОшибокЖР/Module.bsl": {
-        "sha256": "2c4150ac6b0d4335413e62e2e9d2512d3054ba1c4b2a8d6e0ad9c54cabfc84b6",
-        "normalized_sha256": "2c4150ac6b0d4335413e62e2e9d2512d3054ba1c4b2a8d6e0ad9c54cabfc84b6"
-      },
-      "CommonModules/КИИ_МониторингОшибокЖР/КИИ_МониторингОшибокЖР.mdo": {
-        "sha256": "3f4f5e51389fc266976c09d6be7841238c2cb7bff57d10113506a14e93241c9b",
-        "normalized_sha256": "6807f4635214e405a133e11623380d18289667a3ce73bb43fbdf8397b4d356d8"
-      },
-      "CommonModules/КИИ_МониторингОшибокКлиент/Module.bsl": {
-        "sha256": "360f20f82756f65b19746bb7542ddc1dcaf6714cfd3fbe1ba5f29eba8aeff902",
-        "normalized_sha256": "360f20f82756f65b19746bb7542ddc1dcaf6714cfd3fbe1ba5f29eba8aeff902"
-      },
-      "CommonModules/КИИ_МониторингОшибокКлиент/КИИ_МониторингОшибокКлиент.mdo": {
-        "sha256": "c1becf8b02a4b0e63621059d7ce9594b67bae9d9fee0c9445cd890b6b1e28705",
-        "normalized_sha256": "e58844badc0acc5d0b7195ccf53be47bca95ac7347e8548cc82b69b91ed22533"
-      },
-      "CommonModules/КИИ_МониторингОшибокРегистры/Module.bsl": {
-        "sha256": "155ffd77e952dd97439a060acd3b9fe93105c3c92a167c9c4493932208394ea3",
-        "normalized_sha256": "155ffd77e952dd97439a060acd3b9fe93105c3c92a167c9c4493932208394ea3"
-      },
-      "CommonModules/КИИ_МониторингОшибокРегистры/КИИ_МониторингОшибокРегистры.mdo": {
-        "sha256": "0d4c55bb90e2103863f6d0fd0617d6794dc894a453e1192a520862b3a9fdfdc3",
-        "normalized_sha256": "7ff42f4322c58a3ee892945f6b01fcdd7cba3169bb219279b14ca180c44eeafa"
-      },
-      "CommonModules/КИИ_ОчередьQdrant/Module.bsl": {
-        "sha256": "d6065ff1306da3dfedd256f833380f0b731bf2b423979ed842002127ed9f74d7",
-        "normalized_sha256": "d6065ff1306da3dfedd256f833380f0b731bf2b423979ed842002127ed9f74d7"
-      },
-      "CommonModules/КИИ_ОчередьQdrant/КИИ_ОчередьQdrant.mdo": {
-        "sha256": "918dfdc49bee29039d9d3ebec195bc0c91311cdddfe94e32d8a7b0b47c06a8c5",
-        "normalized_sha256": "20b70ef3f17a1540486d2967361d956aa7963822cb3e9bf850ab06b3faf3aeda"
-      },
-      "CommonModules/КИИ_ПодключенияКБазам/Module.bsl": {
-        "sha256": "28ff489e81f65b05a3e950f8f71589e1c3dbdfd276d1d6856226849382f9b964",
-        "normalized_sha256": "28ff489e81f65b05a3e950f8f71589e1c3dbdfd276d1d6856226849382f9b964"
-      },
-      "CommonModules/КИИ_ПодключенияКБазам/КИИ_ПодключенияКБазам.mdo": {
-        "sha256": "7e200b6fdc6f24b0c9bbe5846f158deab21fe4b65fd025ed0e278f5f8c7b74c4",
-        "normalized_sha256": "9fbef33c0533efcbc1726d8eb40aa916c5e3af585e78de161472b4f001e96e49"
-      },
-      "CommonModules/КИИ_ПравилаПерсональныхДанных/Module.bsl": {
-        "sha256": "9f9c1da8547ff56f917852a7a57b2a86afb1f767937e99fe1c0feb0999436467",
-        "normalized_sha256": "9f9c1da8547ff56f917852a7a57b2a86afb1f767937e99fe1c0feb0999436467"
-      },
-      "CommonModules/КИИ_ПравилаПерсональныхДанных/КИИ_ПравилаПерсональныхДанных.mdo": {
-        "sha256": "b5493cab4a652d7b0de3d43d7ba3b1392d6bf96a88aa2214e79bd480f190b4ed",
-        "normalized_sha256": "b7f39e5339f5547b8d38d36045a077e8cd72fa3df690f206f97ce6d060d94ecf"
-      },
-      "CommonModules/КИИ_ПроверкаПоискаКлиент/Module.bsl": {
-        "sha256": "229574215d0d887592b98f4c479c1f25d46cbeb8513788f96127f275b87cfadb",
-        "normalized_sha256": "229574215d0d887592b98f4c479c1f25d46cbeb8513788f96127f275b87cfadb"
-      },
-      "CommonModules/КИИ_ПроверкаПоискаКлиент/КИИ_ПроверкаПоискаКлиент.mdo": {
-        "sha256": "7a011835e6a4786fda6639d4aeec6829454bb766c600cf9d1e79e1f77b8a8363",
-        "normalized_sha256": "3534c5ab500da80ab83d1c96d7b342d34c632533f782d8201d3f04b9c7e0a5a0"
-      },
-      "CommonModules/КИИ_СерверMCPAuth/Module.bsl": {
-        "sha256": "cf170b620fc74cc7402c96e16fc290446b91a977fd8362cf1973a9903e1d3de4",
-        "normalized_sha256": "cf170b620fc74cc7402c96e16fc290446b91a977fd8362cf1973a9903e1d3de4"
-      },
-      "CommonModules/КИИ_СерверMCPAuth/КИИ_СерверMCPAuth.mdo": {
-        "sha256": "8531664b1fb86be9f761aa1e6e20f7612f03f555f9b0f4a5d381ea1d86d0997b",
-        "normalized_sha256": "7234536a270b3fc4fadbe5e2dd865ed8bb57fa33e8cb334ac2e78ebd4b6ca567"
-      },
-      "CommonModules/КИИ_СерверMCPАудит/Module.bsl": {
-        "sha256": "1f625ded318ebb6539a965510992f604752402e908684bf8134bf3ca28ff4890",
-        "normalized_sha256": "1f625ded318ebb6539a965510992f604752402e908684bf8134bf3ca28ff4890"
-      },
-      "CommonModules/КИИ_СерверMCPАудит/КИИ_СерверMCPАудит.mdo": {
-        "sha256": "aa9ac90774adec8c5588e720761ccd5e8ae1099738864538a3165f1345a91443",
-        "normalized_sha256": "0ece1bd428dc3e6e2fbe837256e5eed72a055a357c52bd658ade924809c6088d"
-      },
-      "CommonModules/КИИ_СерверMCPБезопасностьЗапросов/Module.bsl": {
-        "sha256": "e5575fbf3ab99bc7cabbdf5a3bfc5824233791ac04b4a4701a8e0d9b8eddb92f",
-        "normalized_sha256": "d1d550840560f35394ea27dbe3a78a0b1d2eb03cfd8d3c429448cc93a06248b4"
-      },
-      "CommonModules/КИИ_СерверMCPБезопасностьЗапросов/КИИ_СерверMCPБезопасностьЗапросов.mdo": {
-        "sha256": "bfea772a5334d4187c1a16cd1d5b0a549d99ae32e8dbc2cc2d4efa92224971e3",
-        "normalized_sha256": "07c7e225494f6e626877cc78ff24a634ee4b540be9199758b342efc51c806164"
-      },
-      "CommonModules/КИИ_СерверMCPДиспетчер/Module.bsl": {
-        "sha256": "603aa228bad550c0b8280e588de1e30114595ee12ea193948e0e9e99171e3d69",
-        "normalized_sha256": "603aa228bad550c0b8280e588de1e30114595ee12ea193948e0e9e99171e3d69"
-      },
-      "CommonModules/КИИ_СерверMCPДиспетчер/КИИ_СерверMCPДиспетчер.mdo": {
-        "sha256": "a0108cf2a85edeac2b99e7e98833a4f6b89d9eef26806015d0b462ce08c60faf",
-        "normalized_sha256": "c05adf7c14f369ad73e0950c989db552dfd4f86d04090c72c912390a0c1a409a"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментPing/Module.bsl": {
-        "sha256": "96824433ec6a154072249760d5a355801baf8d9c1d6675fa89b95c1c687ae357",
-        "normalized_sha256": "bb2ea83ae0336e956aafed38fac26b2a65908643b601a7f2e3b7ec1b66f8d6fa"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментPing/КИИ_СерверMCPИнструментPing.mdo": {
-        "sha256": "b13f4933db371fa3473dfc063122c9ee30f6bdc2ca894673202bd3daaa28c7e4",
-        "normalized_sha256": "3191cfcb407a265aad546fc19d9add7cf8e9b85babbcce5a3808a6444391fbc8"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментВыполнитьЗапрос/Module.bsl": {
-        "sha256": "d23d661222a8faa626e00c2001637330605d4615f78b4ac6f9f6d83eec230b31",
-        "normalized_sha256": "30ad6c0c478db0697921788e6439d46f37e5316be616068fb005e5a20eb3878c"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментВыполнитьЗапрос/КИИ_СерверMCPИнструментВыполнитьЗапрос.mdo": {
-        "sha256": "4d637938b21a946571fad846d50088ee02ded8c709f3f5f35b6c2f157e63a988",
-        "normalized_sha256": "8536b73c5fb30a5cd2290056edd8a58a948eb1c490f45d7b0c3aad97ce7e93fa"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментДеревоМетаданных/Module.bsl": {
-        "sha256": "7b77aec11be0ae5943627f5b34be07d08e731c8434c1543531b056d614a1d371",
-        "normalized_sha256": "7b77aec11be0ae5943627f5b34be07d08e731c8434c1543531b056d614a1d371"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментДеревоМетаданных/КИИ_СерверMCPИнструментДеревоМетаданных.mdo": {
-        "sha256": "e99fc84d479e903aad59888637b1d35ab7d480233daa01fb8b25232762580f64",
-        "normalized_sha256": "36be74f1467e72666656b2b3294f3057980db3a3dfbd8e47391576d1d159be02"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментДиаграмма/Module.bsl": {
-        "sha256": "9519784de06a1ee5de32f60c433a6aec321184327bf322267e722c7c66b06c72",
-        "normalized_sha256": "9519784de06a1ee5de32f60c433a6aec321184327bf322267e722c7c66b06c72"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментДиаграмма/КИИ_СерверMCPИнструментДиаграмма.mdo": {
-        "sha256": "419036fc76529de6bd2b792aef9911b15462fbde760067a387a4587346fa9e5c",
-        "normalized_sha256": "43feb4fe4e32a097d50a763331ffd87e47350552b076308071f825b60aff2373"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментИнфоКонфигурации/Module.bsl": {
-        "sha256": "08b7245171b80c021aa69be9fb94051ee04f1240bfce067c831d211549a213b2",
-        "normalized_sha256": "08b7245171b80c021aa69be9fb94051ee04f1240bfce067c831d211549a213b2"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментИнфоКонфигурации/КИИ_СерверMCPИнструментИнфоКонфигурации.mdo": {
-        "sha256": "b202937e96b8ec454767b9a2aed3b4ca61508262c258a15c43ce22542dc7e56c",
-        "normalized_sha256": "3434a8906ce26f0811ab8bcede2a6b3f2451eba246b73f6fb656aa45a68c9453"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментСтруктураОбъекта/Module.bsl": {
-        "sha256": "a1faff361fa07dcfed673e16b66e3263ba73b9a7cae3ec7eebe1f05b730db5cf",
-        "normalized_sha256": "c6167406c8bb5dce5ee9ba440a9cdd588b5d13192aa2b5fc5d6e58f5e1a082a9"
-      },
-      "CommonModules/КИИ_СерверMCPИнструментСтруктураОбъекта/КИИ_СерверMCPИнструментСтруктураОбъекта.mdo": {
-        "sha256": "a934183ff9555ac6b4e37160f77a6f758ce2797d89373a2793362aed2cccd319",
-        "normalized_sha256": "5e345330fbb68c4c4c725fa0e0ce720af898d7335febaa2f7f622eef65744876"
-      },
-      "CommonModules/КИИ_СерверMCPОграничения/Module.bsl": {
-        "sha256": "f966500d39d2b71fb6119810e0c70ba04716a16be4767ad46006f26bea86ab65",
-        "normalized_sha256": "f966500d39d2b71fb6119810e0c70ba04716a16be4767ad46006f26bea86ab65"
-      },
-      "CommonModules/КИИ_СерверMCPОграничения/КИИ_СерверMCPОграничения.mdo": {
-        "sha256": "14b497a3f7a473aa557f57bd012a080e4112f9d6de949e805d7e08c1cc05480b",
-        "normalized_sha256": "de93ad2875e623658fc40af1f0b001ebb30cad2719719b875fa406ad67dae4a2"
-      },
-      "CommonModules/КИИ_СерверMCPРеестр/Module.bsl": {
-        "sha256": "8ed2c04728cfcb9e26b63b784eac91838b888f4047b926f3d9ca5bc75dc42ed4",
-        "normalized_sha256": "8c7a651d8079a3941c7a3d620e4b719bab5a7f16c5d377ae8a339716d7467f87"
-      },
-      "CommonModules/КИИ_СерверMCPРеестр/КИИ_СерверMCPРеестр.mdo": {
-        "sha256": "39695a738a91c7291149726e28768f3e86c44111659856a21dea0847c88eb64d",
-        "normalized_sha256": "e1e68f85c962249ee07a7703e9d40f54ef9230ccc823259e53c152634fecf617"
-      },
-      "CommonModules/КИИ_СерверMCPСокрытиеСекретов/Module.bsl": {
-        "sha256": "78577c4e70f74f92f93be39826b71550c3d69efd3fd1cb67df0509f1d2f09a1b",
-        "normalized_sha256": "0c72ab38c42e298771f7c7e1adcf74171caa7f6b6bd0dd3621e14685db643a3b"
-      },
-      "CommonModules/КИИ_СерверMCPСокрытиеСекретов/КИИ_СерверMCPСокрытиеСекретов.mdo": {
-        "sha256": "49f5bf5a859800e6427fa0ae59e440ba387fb171207c33003b64607969ef3c84",
-        "normalized_sha256": "97fcd66da2192cb3cded184326629daafded571749364e02b6921ddced9fae26"
-      },
-      "CommonModules/КИИ_УдаленныеБазыMCP/Module.bsl": {
-        "sha256": "9adff5b179a6ece25eb6437cd8fbf2b07f43c82e305115e4189d438f4daafeac",
-        "normalized_sha256": "9adff5b179a6ece25eb6437cd8fbf2b07f43c82e305115e4189d438f4daafeac"
-      },
-      "CommonModules/КИИ_УдаленныеБазыMCP/КИИ_УдаленныеБазыMCP.mdo": {
-        "sha256": "0bfb57bd62d43eac032646c2a3c7540dd01d0ab7648d518982c24cd57886ec2c",
-        "normalized_sha256": "c26cd6b9071181b30d7600344a44cd10a1329c685aae6d5c0984a4255e7cd0c3"
-      },
-      "CommonModules/КИИ_ХранениеДиалогов/Module.bsl": {
-        "sha256": "03daa17a03bb939a6ccbd26b6b05f7f9d05d57a6d8cb00db5df88d93a03163a0",
-        "normalized_sha256": "03daa17a03bb939a6ccbd26b6b05f7f9d05d57a6d8cb00db5df88d93a03163a0"
-      },
-      "CommonModules/КИИ_ХранениеДиалогов/КИИ_ХранениеДиалогов.mdo": {
-        "sha256": "66962ade0be9d06e8c7b076f61389be485ae0cc2976e05c202e32c4b1b7da928",
-        "normalized_sha256": "4e8cdcc9b6cfc68750dd681ccc7b2fb05f2b2a2aa3d9f0a7789615a058db07cd"
-      },
-      "CommonModules/РегламентныеЗаданияПереопределяемый/Module.bsl": {
-        "sha256": "fa7c92b05988352d31a62f36168ca4fa637bd7851c79f0a954031a482e9a6a99",
-        "normalized_sha256": "fa7c92b05988352d31a62f36168ca4fa637bd7851c79f0a954031a482e9a6a99"
-      },
-      "CommonModules/РегламентныеЗаданияПереопределяемый/РегламентныеЗаданияПереопределяемый.mdo": {
-        "sha256": "8de3d499fef983381a20ff88327804af9e4696832606f52fdcf26e22a2b6b797",
-        "normalized_sha256": "9461dba16cf156f21033ba28a546433c04dd9a6af8e84efd90c704c74b3a3b8c"
-      },
-      "CommandGroups/КИИ_Администрирование/КИИ_Администрирование.mdo": {
-        "sha256": "70e457c08f0aba6af9d323f1c5a3876ed6db247473285d5eb39beaba1dc3d818",
-        "normalized_sha256": "6c8160940aac7d70057cef1bc5180f78d36485d2f24e7f0e5114c8cddd197caf"
-      },
-      "CommandGroups/КИИ_Знания/КИИ_Знания.mdo": {
-        "sha256": "3c686344379e8c1190f280462e79aba761fa6c9e22b2ac41cb94dcd299006c31",
-        "normalized_sha256": "3fbb44c15a794bb68cbf1252c43ac75a9d98d2f1dd0d92bd010f70ecf43d3e37"
-      },
-      "CommandGroups/КИИ_Мониторинг/КИИ_Мониторинг.mdo": {
-        "sha256": "439200efb6dccea560af94603eb62a4f6287a4fc585fd0cc8faeeff30701bd18",
-        "normalized_sha256": "3d117574c9b285339cc13d816b7b9a8537162e84185f49be6bdaee7bdbda974c"
-      },
-      "CommandGroups/КИИ_РаботаСИИ/КИИ_РаботаСИИ.mdo": {
-        "sha256": "0a81beb03fbd8c09234235b7e1137f574f375e1dddf3b56fa1259414ed0274d3",
-        "normalized_sha256": "ab67bdd2d516c40adf34ea2607abda588aae2a3a3949016408bc9c29ff29c93b"
-      },
-      "Catalogs/ГруппыПользователей/ГруппыПользователей.mdo": {
-        "sha256": "04705c27b8d7a229f8408b03887b0d26436dadd7af81e470f71619a8315e21aa",
-        "normalized_sha256": "87345a9651f9c79d770bd21003a9791c2632e97fcd5383b3e3794a9fd7eed6e9"
-      },
-      "Catalogs/КИИ_БазаЗнаний/ObjectModule.bsl": {
-        "sha256": "957f6c1e73af3babf2e6d0a0942459038cbd4884ae4f076fff0299c7f6b40e67",
-        "normalized_sha256": "7940ce0f4a92d50004fd747891acbcaca9e304cc73778ecbc877d28dbab82999"
-      },
-      "Catalogs/КИИ_БазаЗнаний/КИИ_БазаЗнаний.mdo": {
-        "sha256": "e666c75566a514dfe024b8890d00677f3251244635bc3cd70ecf997981317569",
-        "normalized_sha256": "112e280801921b82c03a614d7b0b7035d1203d6b250986c6cf467002dfb290fe"
-      },
-      "Catalogs/КИИ_КатегорииЗнаний/КИИ_КатегорииЗнаний.mdo": {
-        "sha256": "88a2c278bc94ac29cd9d26dc7119cb0fc019809aa7d527eb6bd71966962a81c9",
-        "normalized_sha256": "1ad9e24dbe0ed5f224e63d7310cd1d4f3754f0286e5d55b54096f0ac01957e06"
-      },
-      "Catalogs/КИИ_МоделиИИ/ManagerModule.bsl": {
-        "sha256": "9e7d3f7b595d0c03d0885ce264bc2003c486532511bf3175ce1f5575024f62cd",
-        "normalized_sha256": "9e7d3f7b595d0c03d0885ce264bc2003c486532511bf3175ce1f5575024f62cd"
-      },
-      "Catalogs/КИИ_МоделиИИ/ObjectModule.bsl": {
-        "sha256": "325eb193c19d58cef7cd4bd0e1607aec524142c828f91afd76aec67cc63138c6",
-        "normalized_sha256": "325eb193c19d58cef7cd4bd0e1607aec524142c828f91afd76aec67cc63138c6"
-      },
-      "Catalogs/КИИ_МоделиИИ/КИИ_МоделиИИ.mdo": {
-        "sha256": "8778c9f0214cc12ff3fadecf1c5037b25a122dc60e237792bd1ae3ded694615c",
-        "normalized_sha256": "0dd6849561e0ac86f82a724ec4179f256bb492eb6d97d5b181480c22ed596713"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/ObjectModule.bsl": {
-        "sha256": "db1ef3be07c8d451130d5646ec16ecb2cee359253972aacd9fc724f70eaaee0b",
-        "normalized_sha256": "db1ef3be07c8d451130d5646ec16ecb2cee359253972aacd9fc724f70eaaee0b"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/КИИ_ПодключенияКБазам.mdo": {
-        "sha256": "60c36975acfb1f4482e35c7dd7d863220a90dd0bb384a05a22d1f15af4e67a16",
-        "normalized_sha256": "2ec1dba2c5718985846fb87f70a1ba4277383231a9a4559f58be57558669d526"
-      },
-      "Catalogs/КИИ_ПравилаИгнорированияОшибок/КИИ_ПравилаИгнорированияОшибок.mdo": {
-        "sha256": "9cb68c87e2a57798fd2d909734ff76d719d95c11a5a7f01916d09c5e6d816c55",
-        "normalized_sha256": "50e342e54896ff02ddcb7b62daf5deb5c8c22427372fb6bea7cddf60be8bab76"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/ObjectModule.bsl": {
-        "sha256": "6f0a2add475fe9d2675291a913fae6ea9affc9efcedd798679b1b96b7993a0f4",
-        "normalized_sha256": "980596437111edbe35fcd2ce129d5a113b4b520dee6dcecb86a75632ccf7e704"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/КИИ_ФрагментыЗнаний.mdo": {
-        "sha256": "73324f6400841075f52df9b601e6ca077ce4173f5b0974a5881d01da78dac791",
-        "normalized_sha256": "8dbe44214faf7db62183466224822d711b376144e5367d576fbb6c5ea98c6c59"
-      },
-      "Catalogs/КИИ_ЭкспертыИИ/КИИ_ЭкспертыИИ.mdo": {
-        "sha256": "fe4c01d16e0160984cb1361a228d574081b13f6b5e224d1aa2bbaaed3979af52",
-        "normalized_sha256": "27fe93dde5ab326bb118cd5f10966593f0e42ada21cd7603eb2d2469b5a60739"
-      },
-      "Catalogs/Пользователи/Пользователи.mdo": {
-        "sha256": "7be625609a88399de8ce1991b3ab35a91fc30b6a9e3e805b3538f5051c3ef909",
-        "normalized_sha256": "d8e208e7be4a05a42b9598240fb0945e8d64c9f3213421b992b479bcec9dbbc7"
-      },
-      "Catalogs/КИИ_ЭкспертыИИ/Help/ru.html": {
-        "sha256": "9650312b00365e9380e12a7ee28d02bed36f7a21e1a3efe219846de59e345dd0",
-        "normalized_sha256": "dee3741d58fd1295d581738c10d91320503505e850eca79c840b4ebda29d8d31"
-      },
-      "Catalogs/КИИ_ЭкспертыИИ/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "d123cbb54fa3fa4029e4b79312f78dbb2dc0cd33d42769f59fb050651a55866e",
-        "normalized_sha256": "69cc337e8ef0bc81b869f73e85594d82c6e7328f37b5986e5b3df4706f3c2489"
-      },
-      "Catalogs/КИИ_ЭкспертыИИ/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "0864e78d23037f89f9ba0bcf28f7fdd09c4112b404c87abb916472cb039e0d8a",
-        "normalized_sha256": "0864e78d23037f89f9ba0bcf28f7fdd09c4112b404c87abb916472cb039e0d8a"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/Help/ru.html": {
-        "sha256": "09e61db91444507166f8477f91a6652a11bbd67b996d5f4ebfb2140136f87ed4",
-        "normalized_sha256": "09e61db91444507166f8477f91a6652a11bbd67b996d5f4ebfb2140136f87ed4"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаСписка/Form.form": {
-        "sha256": "944a0f0bdcc06d5418110d63fb0633479923ffcb3c64ab676fd2dcb30bd1d622",
-        "normalized_sha256": "05e85cc222f8f4205daa76fbc252615be9bc05fa976ee0a4735536be3fb6ba08"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "6b3d76176204142cef4127d3dfda29ae362a1ec2f8427884e17c0cab599777a2",
-        "normalized_sha256": "6b3d76176204142cef4127d3dfda29ae362a1ec2f8427884e17c0cab599777a2"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "be1dadc9d1bdb83833670953680846f056b3340e17fe8902ed330eaa5442794d",
-        "normalized_sha256": "31e25a0a083e2c0bb6b27f46fa83576493cc86eb49254b5fb08bfdcbe61b6e15"
-      },
-      "Catalogs/КИИ_ФрагментыЗнаний/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "3e03b6db9aeaf9b75822f82b1326450e156456e67cf7ea8554826fcb22f660e6",
-        "normalized_sha256": "3e03b6db9aeaf9b75822f82b1326450e156456e67cf7ea8554826fcb22f660e6"
-      },
-      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Help/ru.html": {
-        "sha256": "962e86dc6950a75efc4d96e59de42df3ffd849ed01be16be5e4d298be79ed96b",
-        "normalized_sha256": "962e86dc6950a75efc4d96e59de42df3ffd849ed01be16be5e4d298be79ed96b"
-      },
-      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаСписка/Form.form": {
-        "sha256": "7b1744f6bf2cfec819c28126569ec28b8881bee16444a56c19b2097dacc2afe8",
-        "normalized_sha256": "a5ba82686b3b0199a53c267b30700cd4dd1f1f37df7c39a430664ad1896f483b"
-      },
-      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "227272d3011e3cfc3ef2f600b487d5f60d47ab55944c0dd5ecdb0dadb659e7df",
-        "normalized_sha256": "a355e2f22f4b7f7e2e1f7172d2de5e03d27086906eb1a175a9c2327ff8b53cbe"
-      },
-      "Catalogs/КИИ_ПравилаИгнорированияОшибок/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "c2437458dffad5397608e9d8e713a452b1169154740e80472dec6e59b1c89f80",
-        "normalized_sha256": "c2437458dffad5397608e9d8e713a452b1169154740e80472dec6e59b1c89f80"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Help/ru.html": {
-        "sha256": "91514800c15582b524495d18d3b78514dbea5603a4770c3feef1b3438c7f4455",
-        "normalized_sha256": "91514800c15582b524495d18d3b78514dbea5603a4770c3feef1b3438c7f4455"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ЛичныйВход/Form.form": {
-        "sha256": "f38f4bb3f5a703e3c57c1c818476c80e09d8b12d4815b06e56011a3733a36da4",
-        "normalized_sha256": "e60789285d1ed60546793bde5996ad4bf63fbbdbc4e89af70799f69faa8c687b"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ЛичныйВход/Module.bsl": {
-        "sha256": "6c13180cbdab8ab06eefbdf2ba7615f69accc9d66806787783b0a999c9f359fb",
-        "normalized_sha256": "6c13180cbdab8ab06eefbdf2ba7615f69accc9d66806787783b0a999c9f359fb"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаСписка/Form.form": {
-        "sha256": "f3127ac76f1b019e1303ce746acbda19fc2742cc7492f5696b5e6d9f626e09a8",
-        "normalized_sha256": "3b5255c5b320e5a308bd144ff1bb090ac4b1416b348f0ccb3fe6e78c7976aa3f"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "3261bb834d9611b987fe53b8d3293a64931131121cddaffe6b99e9d3a1e653c3",
-        "normalized_sha256": "3261bb834d9611b987fe53b8d3293a64931131121cddaffe6b99e9d3a1e653c3"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "ce4b13fa22f7ffdad3bed007649ae84b233945c6468130d3f19dc7e584c3825d",
-        "normalized_sha256": "6670822896fcfb58a02f81964adeea80e10e37a0442471c996d1c6a5f82becfb"
-      },
-      "Catalogs/КИИ_ПодключенияКБазам/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "dba07c358e6e6c08aa9b74d6d30a5f127b7607927075daabd1175f10eff673fc",
-        "normalized_sha256": "dba07c358e6e6c08aa9b74d6d30a5f127b7607927075daabd1175f10eff673fc"
-      },
-      "Catalogs/КИИ_МоделиИИ/Help/ru.html": {
-        "sha256": "498129e79b8f21d58a95ede2df58410d2cfc071bcf9228fca3614a9459210dcf",
-        "normalized_sha256": "905f0a83ad1e95c12adff12323719d4fabe7ae0a2bb50d89262bee7c4b3c526b"
-      },
-      "Catalogs/КИИ_МоделиИИ/Templates/ПредустановленныеМодели/Template.txt": {
-        "sha256": "34d1467eab37d401f42e6bbf1b8d76fce6b640108ae11660194652ab6edf2d6a",
-        "normalized_sha256": "0e9940f85911505cebdff5e0be6ca8ff09381b16fed53308dd752ab363d3ed39"
-      },
-      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Form.form": {
-        "sha256": "755cc83a05be0d615db04b7b11680675978199c49ed30591238e27a1c689ce69",
-        "normalized_sha256": "c124d7b4dea60363e8b4098de46c34ff904e1a7eec7ad83b7c564ee88139430c"
-      },
-      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "957251d2a6c46fdd988eba34fa7755d6cf97319de9323333e16be2091bbcc531",
-        "normalized_sha256": "957251d2a6c46fdd988eba34fa7755d6cf97319de9323333e16be2091bbcc531"
-      },
-      "Catalogs/КИИ_МоделиИИ/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "8b739e32db344b9d3ae8a08c56e469eeac9d3d0ca1d2e1c28c62e139631e9271",
-        "normalized_sha256": "a77166e62147c3a6b8f78ced8b10f67e88b25a78a9f9282a55805c7c6a487937"
-      },
-      "Catalogs/КИИ_МоделиИИ/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "3e7ef2eeae4d7c8e70b29d890e04b02a3055ac60e0d34589837a9e22a4aef9eb",
-        "normalized_sha256": "3e7ef2eeae4d7c8e70b29d890e04b02a3055ac60e0d34589837a9e22a4aef9eb"
-      },
-      "Catalogs/КИИ_МоделиИИ/Forms/ФормаСписка/Attributes/Список/ExtInfo/ListSettings.dcss": {
-        "sha256": "543637ca543d7c131f81c73ad3e2d7c72c8d9c340913a5ec87fd687d59fb3af2",
-        "normalized_sha256": "543637ca543d7c131f81c73ad3e2d7c72c8d9c340913a5ec87fd687d59fb3af2"
-      },
-      "Catalogs/КИИ_КатегорииЗнаний/Help/ru.html": {
-        "sha256": "50c4b08c30cdb78987e8da68627d2527416e2e089b51aa23ecf853baf16b1f15",
-        "normalized_sha256": "50c4b08c30cdb78987e8da68627d2527416e2e089b51aa23ecf853baf16b1f15"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Help/ru.html": {
-        "sha256": "8152bf11290d0d30dca14c6d98d43ab004cbd11c53d35c4d4b0f131d4e5612b0",
-        "normalized_sha256": "8152bf11290d0d30dca14c6d98d43ab004cbd11c53d35c4d4b0f131d4e5612b0"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ПроверкаПоиска/Form.form": {
-        "sha256": "9578dbd15b75eacb6a45b7936ded5c1a21dff9d57019e153f1f36bb9376b8149",
-        "normalized_sha256": "b5bfa5d722d65dbf875d14dbe4461d8d241501122d50fa2efcbe9b23e6d1dcc2"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ПроверкаПоиска/Module.bsl": {
-        "sha256": "253f0079a47cd38320741c5bce033935b2c933c85987e0eab3a51c938b160b51",
-        "normalized_sha256": "253f0079a47cd38320741c5bce033935b2c933c85987e0eab3a51c938b160b51"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаСписка/Form.form": {
-        "sha256": "3fc2b4758022d356095529404a25078f04f31a41775d9c099c8491f66b09b540",
-        "normalized_sha256": "2eb841e3aa7fe8e82836d7ad63764b7ded7bb7b2a1f915bc41dc756f29d68f76"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаСписка/Module.bsl": {
-        "sha256": "ee03cc2f0a3d118a22b8d0d12c14a503345dbbd60d3d96d20107b98498ddf752",
-        "normalized_sha256": "ee03cc2f0a3d118a22b8d0d12c14a503345dbbd60d3d96d20107b98498ddf752"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаЭлемента/Form.form": {
-        "sha256": "a7684d3d6015c7ce5b9b0b620b288c98653a07ecf0ac374a9040a5a9f12c265a",
-        "normalized_sha256": "658517d8931afb045d9c1f02616d19c0bfd4980211b31cc203e73f9c2caca61c"
-      },
-      "Catalogs/КИИ_БазаЗнаний/Forms/ФормаЭлемента/Module.bsl": {
-        "sha256": "5d623eb48a095e72bba623b5c7fb0cd0ee1e1b092d982e54f5b1aae00b81bb4d",
-        "normalized_sha256": "5d623eb48a095e72bba623b5c7fb0cd0ee1e1b092d982e54f5b1aae00b81bb4d"
+      "DataProcessors/КИИ_АнализаторКонфигурации/Forms/Форма/Form.form": {
+        "sha256": "cc90c010fe90b5b8db77dc0929306a1774bbb01ca75e12f8f2d7ef2f8905af2a",
+        "normalized_sha256": "c1b1a555545194c598f0de31fbca3ad4693e9f230ecc565f974f8195f9d20154"
+      },
+      "DataProcessors/КИИ_АнализаторКонфигурации/Forms/Форма/Module.bsl": {
+        "sha256": "0d17ed058384e4075b606330bc589e7760f88925eb92860ba6d2fe05c1ab5300",
+        "normalized_sha256": "0d17ed058384e4075b606330bc589e7760f88925eb92860ba6d2fe05c1ab5300"
+      },
+      "DataProcessors/КИИ_АнализаторКонфигурации/Help/ru.html": {
+        "sha256": "af7d79b8b668d4787106c312e944b942c8ed675ab33b1f725aca3781ca2f5e91",
+        "normalized_sha256": "af7d79b8b668d4787106c312e944b942c8ed675ab33b1f725aca3781ca2f5e91"
+      },
+      "DataProcessors/КИИ_АнализаторКонфигурации/КИИ_АнализаторКонфигурации.mdo": {
+        "sha256": "b42738af2f837dfd6c84c6f89e8ac9439e0c10451923ba1f960b14d2e1c0adcf",
+        "normalized_sha256": "63459217ba6e02e6c06361f018ada5c3dbfb5929e3e5dccc728d25cc2104afa6"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Forms/Форма/Form.form": {
+        "sha256": "05c8bfc66a88eac596705e089de1e38da78c49d7a66f869d9272df68e9567877",
+        "normalized_sha256": "029426b244fc3196048beddf9026aef9d02f71253391863e748cf75af6a3f390"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Forms/Форма/Module.bsl": {
+        "sha256": "5b0e9a9d4023f04e6f5e731e9c861cc8ca5eed2d6ddc392805d9fc36656ef55a",
+        "normalized_sha256": "5b0e9a9d4023f04e6f5e731e9c861cc8ca5eed2d6ddc392805d9fc36656ef55a"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Help/ru.html": {
+        "sha256": "0ed2d53808a60e83b43f6c92c895b0fa7d95b71a93f8db0ab416f94f06b1ac56",
+        "normalized_sha256": "0ed2d53808a60e83b43f6c92c895b0fa7d95b71a93f8db0ab416f94f06b1ac56"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/ManagerModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/ObjectModule.bsl": {
+        "sha256": "f03fa3176f63b279ef8b9167c02e4488aa61e42b33e5b131c97338f2e82a88b3",
+        "normalized_sha256": "f03fa3176f63b279ef8b9167c02e4488aa61e42b33e5b131c97338f2e82a88b3"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/mermaid_js/Template.bin": {
+        "sha256": "ef04f7e13234a4405e105a22e33faf86e49d74687abd44cc59da89d920deda38",
+        "normalized_sha256": "ef04f7e13234a4405e105a22e33faf86e49d74687abd44cc59da89d920deda38"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/ПромптДиаграммы/Template.txt": {
+        "sha256": "99e6da733b57ac64c7cf37b7769fd04d76c5966c135c341b0dee4da50cb4a51d",
+        "normalized_sha256": "99e6da733b57ac64c7cf37b7769fd04d76c5966c135c341b0dee4da50cb4a51d"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/Templates/ШаблонMermaid/Template.txt": {
+        "sha256": "1e58c88a3f0a61f9226e0e145aeae462fd93b9034f1c98dc20928308ee3a32a6",
+        "normalized_sha256": "594d0d0694106569bd90c8c619ed55d118bbef81989a4ff1c93fc962124ab50e"
+      },
+      "DataProcessors/КИИ_ГенераторДиаграмм/КИИ_ГенераторДиаграмм.mdo": {
+        "sha256": "8b1fe37a8d7ab6680ebaf543e713aaa88fb3aeb5162513c6dd493f71711bfd3f",
+        "normalized_sha256": "f11a345f20b231d956bceff7fa0ce66d5f48b42ac9df3f7b52988ad366e99766"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Forms/Форма/Form.form": {
+        "sha256": "23d2537e42c69852ee18793aa320fddafd6f915ffaceeb31867cda990a19e367",
+        "normalized_sha256": "2dac44bb9e579d2e4e05e629c9a86fa8a76d13d365415b6c1f028c7183c956cd"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Forms/Форма/Module.bsl": {
+        "sha256": "46bdb690909b789310037bbed6883120dfbef2fc1d8e1fb84672489558ec5538",
+        "normalized_sha256": "46bdb690909b789310037bbed6883120dfbef2fc1d8e1fb84672489558ec5538"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Help/ru.html": {
+        "sha256": "0cfa22b406df490d2845a9559c6b759853a48e3d701fc2a356cf0213ee3e1193",
+        "normalized_sha256": "0cfa22b406df490d2845a9559c6b759853a48e3d701fc2a356cf0213ee3e1193"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/ObjectModule.bsl": {
+        "sha256": "43d232a49a6bff53eed93952d9ba47b4f7132c1f956ada5e038276710e80690c",
+        "normalized_sha256": "43d232a49a6bff53eed93952d9ba47b4f7132c1f956ada5e038276710e80690c"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Templates/echarts_js/Template.bin": {
+        "sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0",
+        "normalized_sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Templates/СкриптДашборда/Template.txt": {
+        "sha256": "e1215a3b1b422b034d46e2de724092536a61651f487afea5953d67998da875b5",
+        "normalized_sha256": "e1215a3b1b422b034d46e2de724092536a61651f487afea5953d67998da875b5"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/Templates/ШаблонСтраницы/Template.txt": {
+        "sha256": "36a2565892fa2e794fbb0835ce4310da5e7d3d1b6243738e6c99ca9b728e6ba7",
+        "normalized_sha256": "36a2565892fa2e794fbb0835ce4310da5e7d3d1b6243738e6c99ca9b728e6ba7"
+      },
+      "DataProcessors/КИИ_ДашбордОшибок/КИИ_ДашбордОшибок.mdo": {
+        "sha256": "0b555a1f0823139e5ad3e08ff152314dc2f137259747bac471ede92c39033bba",
+        "normalized_sha256": "a59f1f66a6149449d26703581fe473a1b9b8ac233c0900b5656193d985c33bcc"
+      },
+      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Forms/Форма/Form.form": {
+        "sha256": "f88b7ef2d512cee2c7de3e662bb9700cdf4bd10c7ec02a70de2c892d79a43db2",
+        "normalized_sha256": "d24173001d60dfe30025eaac82b9df2090ffbe02b10ad0e16996816f4ac43c90"
+      },
+      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Forms/Форма/Module.bsl": {
+        "sha256": "ec2771166aa8210e75e765a0f2ec6ca1d307f63717e2bfc69d6937f0f5fff92a",
+        "normalized_sha256": "ec2771166aa8210e75e765a0f2ec6ca1d307f63717e2bfc69d6937f0f5fff92a"
+      },
+      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/Help/ru.html": {
+        "sha256": "4310b8cb86c3db4726e61ff5b396a54147c6795ce7fc822ad2487b9edf52ace7",
+        "normalized_sha256": "4310b8cb86c3db4726e61ff5b396a54147c6795ce7fc822ad2487b9edf52ace7"
+      },
+      "DataProcessors/КИИ_НастройкиКонтроляПерсональныхДанных/КИИ_НастройкиКонтроляПерсональныхДанных.mdo": {
+        "sha256": "e5684008d40e02f05de77cc379e803d570446ff211df133f19c5ed8f39309f46",
+        "normalized_sha256": "5eb786a4053febfc5ab8d8e9c980655168dc1ec8762961b23281143ec3764ddb"
+      },
+      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Forms/Форма/Form.form": {
+        "sha256": "4b569850a480ce3cf090870811e35ca787537fdefa6397659297fa8c636df4cb",
+        "normalized_sha256": "f775f57b690e4cd761d69759505d2bbfd574548fbe2742bcfff1e24ec9aae27c"
+      },
+      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Forms/Форма/Module.bsl": {
+        "sha256": "f1588fb0c900ed8d89196df4312a765ebece6bc17fd0565cd27e17db56aa2de1",
+        "normalized_sha256": "f1588fb0c900ed8d89196df4312a765ebece6bc17fd0565cd27e17db56aa2de1"
+      },
+      "DataProcessors/КИИ_НастройкиМониторингаОшибок/Help/ru.html": {
+        "sha256": "5326e95ede7d2f3c0888d23017b7d7c910c4a858a87b7d01c00b98b0b323d89c",
+        "normalized_sha256": "5326e95ede7d2f3c0888d23017b7d7c910c4a858a87b7d01c00b98b0b323d89c"
+      },
+      "DataProcessors/КИИ_НастройкиМониторингаОшибок/КИИ_НастройкиМониторингаОшибок.mdo": {
+        "sha256": "0b07d56e50dee71d3589971cc2243a4a086c094f3d79c4bbd7388d3effd66a67",
+        "normalized_sha256": "9503a5c5d5316ad11ef2502dd2efd32174dbf36f947a421a0ab3e3986878bb4f"
+      },
+      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Forms/Форма/Form.form": {
+        "sha256": "9ad216ed1f9a64315b1833c85c3990ad7e7fad4a37278ae87b5de85ed6331751",
+        "normalized_sha256": "73f5c3a36ae04e173d1d6929198ed9fcf3355ee44e32e9b98bffe218d94ba9ef"
+      },
+      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Forms/Форма/Module.bsl": {
+        "sha256": "a28eb304b4e9c8239d8576b3440915d66db13f4e53f3aaee9dc77ee48f0d5275",
+        "normalized_sha256": "a28eb304b4e9c8239d8576b3440915d66db13f4e53f3aaee9dc77ee48f0d5275"
+      },
+      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/Help/ru.html": {
+        "sha256": "92f5781b490378e129d0a0b7ada69d14b9ef55a9dc414ca7cb7600992392440e",
+        "normalized_sha256": "92f5781b490378e129d0a0b7ada69d14b9ef55a9dc414ca7cb7600992392440e"
+      },
+      "DataProcessors/КИИ_ПроверкаПоискаЗнаний/КИИ_ПроверкаПоискаЗнаний.mdo": {
+        "sha256": "9094249ffac225f0e5146f0453f53fbe741dfec2db9b6cb340b8f446f7a4cfb6",
+        "normalized_sha256": "a476a5a3e14d9b091c48137b24d4425480ce33164b37cd4e564c9ee626baae0c"
+      },
+      "DataProcessors/КИИ_СерверMCPНастройки/Forms/Форма/Form.form": {
+        "sha256": "e1ad1c851f24e82ef5c2ff7f6fd4ccb57efe48f18b27f8f74fc0314d9b1655da",
+        "normalized_sha256": "2dd70dccf293a23553b6f1fa61b3df196c62be488cd6b3ef540f5fcadb4b68d1"
+      },
+      "DataProcessors/КИИ_СерверMCPНастройки/Forms/Форма/Module.bsl": {
+        "sha256": "e29c9f396c0963b0c16ac558b6324fbfa5e7ee9a1b907059c73e9d40b2d720fc",
+        "normalized_sha256": "e29c9f396c0963b0c16ac558b6324fbfa5e7ee9a1b907059c73e9d40b2d720fc"
+      },
+      "DataProcessors/КИИ_СерверMCPНастройки/Help/ru.html": {
+        "sha256": "8ad9472e1156e754b4c1ef6bd3a5ba251a96126c44e877a3f508291d5fe4217d",
+        "normalized_sha256": "8ad9472e1156e754b4c1ef6bd3a5ba251a96126c44e877a3f508291d5fe4217d"
+      },
+      "DataProcessors/КИИ_СерверMCPНастройки/КИИ_СерверMCPНастройки.mdo": {
+        "sha256": "39d6bbcd6e7aaa5d6148d4e34ecfb2ae971efaa5866445bff45e5d321a1f110d",
+        "normalized_sha256": "4788b3a1d4d7834eb8f8c37a511ee957e2650b7b6d8b1423f73cb5d7320407c0"
+      },
+      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Forms/Форма/Form.form": {
+        "sha256": "a49e2f7519bef5780252b4b46ffa268361d58dbe93fa3d21a7e949f77ce132e7",
+        "normalized_sha256": "be360c38cd4caab071fbf4e03b20344c909d295f93be27ca1ca3ddb30c1e8a16"
+      },
+      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Forms/Форма/Module.bsl": {
+        "sha256": "ebbc59d234d432548befabd634b27451e701f12c3e1125ec4fc5c031aaee283c",
+        "normalized_sha256": "c7db32d02d8f26204cf63f65f03b44437d0e4f51a57074f6bf5c85f20f948832"
+      },
+      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/Help/ru.html": {
+        "sha256": "915c39ffe0af99fae116732dd9a2bb9459aed403c165eeeb6e9f5c649c98eb10",
+        "normalized_sha256": "915c39ffe0af99fae116732dd9a2bb9459aed403c165eeeb6e9f5c649c98eb10"
+      },
+      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/ObjectModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "DataProcessors/КИИ_ТестAPIГенераторДиаграмм/КИИ_ТестAPIГенераторДиаграмм.mdo": {
+        "sha256": "9001a7a6a1fd5d5558769b8632400080515ec8b86630da9690bb9c67498aab75",
+        "normalized_sha256": "8f571d08f833b4e2a74762a5068380bb9cdc4d61fd7537ad0388b4ffe752e0de"
+      },
+      "DataProcessors/КИИ_ТестИИ/Forms/Диалоги/Form.form": {
+        "sha256": "cd6865afae6b8c2ebfca3409e8505ebf0918f64ad888628fad3dd1b603201b97",
+        "normalized_sha256": "a39837558fe8240352692bc25e9604947c253120872fa385da3db357045a417d"
+      },
+      "DataProcessors/КИИ_ТестИИ/Forms/Диалоги/Module.bsl": {
+        "sha256": "b226d5f029f15556345f06b1ad9d9a94542a0da78cd48abdac6a64314d7ec941",
+        "normalized_sha256": "b226d5f029f15556345f06b1ad9d9a94542a0da78cd48abdac6a64314d7ec941"
+      },
+      "DataProcessors/КИИ_ТестИИ/Forms/Форма/Form.form": {
+        "sha256": "1482afa4186a811606199ee2911b20056452cc3601b905c52606a050d826b4b0",
+        "normalized_sha256": "cdd514bbf835f169927ef72d5bb54324a9815bd075f13f72b45028634fb1bbc0"
+      },
+      "DataProcessors/КИИ_ТестИИ/Forms/Форма/Module.bsl": {
+        "sha256": "fc0a4e5f930baee412c7482cc85dd14a1dc1250a874bff5f41182c0a48528b02",
+        "normalized_sha256": "fc0a4e5f930baee412c7482cc85dd14a1dc1250a874bff5f41182c0a48528b02"
+      },
+      "DataProcessors/КИИ_ТестИИ/Help/ru.html": {
+        "sha256": "61bdc9379f1caee3af51500125316345016ba0cf1e22e5815c0d6c7eaf08b745",
+        "normalized_sha256": "1fe213f9ed161d2105e76695cb25dee465dc08fb67dfdb7e352886756a4426fd"
+      },
+      "DataProcessors/КИИ_ТестИИ/ManagerModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "DataProcessors/КИИ_ТестИИ/ObjectModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "DataProcessors/КИИ_ТестИИ/Templates/БиблиотекаЭкспертов/Template.txt": {
+        "sha256": "224707daf8436400a597508271f2393ed18455dbc7a3a963f75cbc298c48fdd1",
+        "normalized_sha256": "224707daf8436400a597508271f2393ed18455dbc7a3a963f75cbc298c48fdd1"
+      },
+      "DataProcessors/КИИ_ТестИИ/Templates/ШаблонДиалога/Template.txt": {
+        "sha256": "d811c1778984d1ba53bdcd106619114199ff1a04d720f06d0f73dc9578f075df",
+        "normalized_sha256": "d811c1778984d1ba53bdcd106619114199ff1a04d720f06d0f73dc9578f075df"
+      },
+      "DataProcessors/КИИ_ТестИИ/КИИ_ТестИИ.mdo": {
+        "sha256": "2e8268c3c98371c42f05e4050bf52ce7571eb616f6c4edca0205dbd92f4adb94",
+        "normalized_sha256": "dc3575fdc5576af0302fbbf366ab54ad009fcc6bcd70e9bbc5702d137c0d7f9d"
+      },
+      "DataProcessors/КИИ_ТестМаркдаунПарсера/Forms/Форма/Form.form": {
+        "sha256": "44c9fa3c30291504af952469ed07e58695d0fac783caf3a84eb14f4a00a92dcc",
+        "normalized_sha256": "2aef088d948d51626089f629270c87ee12f30bb2fc1a32ed81c1cd3a6aea728a"
+      },
+      "DataProcessors/КИИ_ТестМаркдаунПарсера/Forms/Форма/Module.bsl": {
+        "sha256": "5e5b1e196d62b28b8d7a010fe022708fea6225a7a44d16ab71b40897edbc6fe6",
+        "normalized_sha256": "016ad0cebcb04eb2f92b2f40c0ee3cb8dbd5132aea4b12164f7ace22a03d8453"
+      },
+      "DataProcessors/КИИ_ТестМаркдаунПарсера/Help/ru.html": {
+        "sha256": "b9af6399c1838502d0dbb3a538ea684727fa481dbfd3d66361d73f835181cd6b",
+        "normalized_sha256": "9577dde5f33964d34ecd2277368eea07e1cc7cb739fbf40ac0236ae5e84ddffb"
+      },
+      "DataProcessors/КИИ_ТестМаркдаунПарсера/Templates/ШаблонHTML/Template.txt": {
+        "sha256": "27c251da8945d3fc1505e71c2e5b6f79bb3c18960163b36cac639dccab89b194",
+        "normalized_sha256": "71c8ba9742ab8f11bb60fd9c409cd15debfa000981060e84adf12bf6ff7a9a90"
+      },
+      "DataProcessors/КИИ_ТестМаркдаунПарсера/КИИ_ТестМаркдаунПарсера.mdo": {
+        "sha256": "ace8204db2bcdd34af1c474c44f6c28feffd558727d8af9653b3a6fd79be64bc",
+        "normalized_sha256": "8a1fa84a4e5f7b45ea7a741f87c443905632deed37d737fbca0fdf826b66a39c"
+      },
+      "Enums/КИИ_БэкендыВекторногоПоиска/КИИ_БэкендыВекторногоПоиска.mdo": {
+        "sha256": "71e475e62b7dc4502e4975a2229d86a1e641dcb8698ae47f9bd985ed43899e81",
+        "normalized_sha256": "b39340ab131e09e72fef3b7e5fd23da4ad972965d45a53a0f6bdc0f648cfce04"
+      },
+      "Enums/КИИ_ПолитикиЭмбеддинга/КИИ_ПолитикиЭмбеддинга.mdo": {
+        "sha256": "6235ff3507a8cad1092696ec9814a3963b9bdde810c8c9c36baa39a4c2c84db9",
+        "normalized_sha256": "e6932121add654af34a6ecd62a62c8fbfb2ac6772f0c2fc09199891570ac4414"
+      },
+      "Enums/КИИ_РежимыКонтроляПерсональныхДанных/КИИ_РежимыКонтроляПерсональныхДанных.mdo": {
+        "sha256": "b47a2931947236f0396fc9a07cba0639b9f26e8991952652294a6253182f452c",
+        "normalized_sha256": "695d3a96fea87af437a20a960ba3da3341839d395985f9417a278d339360408f"
+      },
+      "Enums/КИИ_СтилиПодстановок/КИИ_СтилиПодстановок.mdo": {
+        "sha256": "a30469e757ad3ffbff60fe4ab979bd24f87acab1564b7ea30957d303f23bffb0",
+        "normalized_sha256": "8652a870c4fcd34a6f2e87e9631e4719ba3ccefeb84519da9619f52425513151"
+      },
+      "Enums/КИИ_ТипыАвторизации/КИИ_ТипыАвторизации.mdo": {
+        "sha256": "189810503c3a1b9a28b1e9973226f95fa11f51afb3f20d48d57687d2ee02d640",
+        "normalized_sha256": "4b97304f9f1a54961d04e22686bc3e6c20f385ca14ff0a5517c49c1ad9379c35"
+      },
+      "Enums/КИИ_ТипыМоделей/КИИ_ТипыМоделей.mdo": {
+        "sha256": "c7a883d9db822610dafbf547bede6f5fe2cb097f4cb2641cca4b8af9b6eab679",
+        "normalized_sha256": "11c9eae21767621bda1f56f593cce62e89d963665ebdb09d244856895448b487"
+      },
+      "Enums/КИИ_ТипыФорматовAPI/КИИ_ТипыФорматовAPI.mdo": {
+        "sha256": "30c176e9cb2e66305e4f9422309fadf9c9b4962f251c1ae6005ac6aa351e2cb8",
+        "normalized_sha256": "3214dd0d68f2267e0035db8f8654e16552e250b7f258b31dfd419450f7351408"
+      },
+      "Enums/КИИ_УровниКритичности/КИИ_УровниКритичности.mdo": {
+        "sha256": "561a19d94a41eb9323f3736158463ddf4d877772ffab406eb4986c58467a4336",
+        "normalized_sha256": "c78839ccae568cae80a51a58ae4992a2ad0b6c80810397984794656e7c94a843"
+      },
+      "HTTPServices/КИИ_ДашбордОшибокВеб/Module.bsl": {
+        "sha256": "2269a16cb6a915932944d0990c1db85ae89fba76e855ed0a1d5dd9a18d10e1e2",
+        "normalized_sha256": "2269a16cb6a915932944d0990c1db85ae89fba76e855ed0a1d5dd9a18d10e1e2"
+      },
+      "HTTPServices/КИИ_ДашбордОшибокВеб/КИИ_ДашбордОшибокВеб.mdo": {
+        "sha256": "286635d99a4748bc9864648a0fea12bd4e6d14c7bb543da75da7473dabc523ca",
+        "normalized_sha256": "20315a58e7941ab5ea0ce0261b2e9430ee95d0544cb784fa29d2028d6a1f14c3"
+      },
+      "HTTPServices/КИИ_СерверMCPAPI/Module.bsl": {
+        "sha256": "5d940ec3ecd1b65db3da7683c64d9c54fd2891b07b08ffd72ce70ca4cf44fd7a",
+        "normalized_sha256": "5d940ec3ecd1b65db3da7683c64d9c54fd2891b07b08ffd72ce70ca4cf44fd7a"
+      },
+      "HTTPServices/КИИ_СерверMCPAPI/КИИ_СерверMCPAPI.mdo": {
+        "sha256": "79910a1a3a4e4de693dccb240e016c00e558ad368013feb35d261bab5e63db13",
+        "normalized_sha256": "e9bd4d8c29016e28d851be5f70cbdca7ddc3c549951762e4862b3f8fe62850f3"
+      },
+      "InformationRegisters/КИИ_ВерсииСинхронизацииQdrant/Help/ru.html": {
+        "sha256": "00cce4e7a07342eee5a62eb60ecea041b27629db974c2d70b2491e1b708419ec",
+        "normalized_sha256": "00cce4e7a07342eee5a62eb60ecea041b27629db974c2d70b2491e1b708419ec"
+      },
+      "InformationRegisters/КИИ_ВерсииСинхронизацииQdrant/КИИ_ВерсииСинхронизацииQdrant.mdo": {
+        "sha256": "2b8c2d1e01e4bce3339e53db652167ec300c2e3525b93e146ec2fc5b49e3de98",
+        "normalized_sha256": "d6762ceedec5302d3509a84b1b81ba1d8ec4221cb530b2a519352bf68dcc3959"
+      },
+      "InformationRegisters/КИИ_ДиалогиЧата/Help/ru.html": {
+        "sha256": "1c2fa77e9a1f0365a8e1d8d4617c711adddc1d512b15f601327202d1ae94c462",
+        "normalized_sha256": "1c2fa77e9a1f0365a8e1d8d4617c711adddc1d512b15f601327202d1ae94c462"
+      },
+      "InformationRegisters/КИИ_ДиалогиЧата/КИИ_ДиалогиЧата.mdo": {
+        "sha256": "a29b3fdeeae3c3a8436e180b5bf6e65a8ac42843a3935732454a34037f551f77",
+        "normalized_sha256": "0c18116e69a1f2e26d41c88937959f714b3cad08d525e3560a9db33ba66249be"
+      },
+      "InformationRegisters/КИИ_ЖурналКонтроляПерсональныхДанных/Help/ru.html": {
+        "sha256": "49f88557ba6116d3b21a73129599c4372e6d9d0110c13c5777ca6b6682bddb7d",
+        "normalized_sha256": "49f88557ba6116d3b21a73129599c4372e6d9d0110c13c5777ca6b6682bddb7d"
+      },
+      "InformationRegisters/КИИ_ЖурналКонтроляПерсональныхДанных/КИИ_ЖурналКонтроляПерсональныхДанных.mdo": {
+        "sha256": "8071f7282b95e29d43709258f2c61e403612756bb11151791953a8ecccae6432",
+        "normalized_sha256": "d6a73e825f29385228692104903fd2b5c50a16be259560ac44dcebe4449d5df9"
+      },
+      "InformationRegisters/КИИ_ЗапросыЧата/Help/ru.html": {
+        "sha256": "03cf08a2a01552c916918a56720ed33bfd50251e15f7bf936fed6b8619032e50",
+        "normalized_sha256": "03cf08a2a01552c916918a56720ed33bfd50251e15f7bf936fed6b8619032e50"
+      },
+      "InformationRegisters/КИИ_ЗапросыЧата/КИИ_ЗапросыЧата.mdo": {
+        "sha256": "e7ca1e26b88872c395509b9d0830cf78fe654f19a9c51ccda4549c2e881557d9",
+        "normalized_sha256": "3c9d8eaf3d677ee16ed456bf446340390f6cb79bcee026396d095a1975e17c16"
+      },
+      "InformationRegisters/КИИ_ИсполнителиОчередиQdrant/Help/ru.html": {
+        "sha256": "158d4a79e718aa14d454434a29abc52c2640dc812669d2be584e09b90113b2a4",
+        "normalized_sha256": "158d4a79e718aa14d454434a29abc52c2640dc812669d2be584e09b90113b2a4"
+      },
+      "InformationRegisters/КИИ_ИсполнителиОчередиQdrant/КИИ_ИсполнителиОчередиQdrant.mdo": {
+        "sha256": "3ab241bb81537393f53dd69cbbc16717816da40ebb83a2372bc8809fe9e12dc6",
+        "normalized_sha256": "a5e232f7d2c1321494e7e0929c649b43949063dc3b70289f1087c89726a80e98"
+      },
+      "InformationRegisters/КИИ_КешОтветовИИ/Help/ru.html": {
+        "sha256": "6bea581a013464a5b5d5c0821f5366df26dc27c59a82714b846261ce39f31932",
+        "normalized_sha256": "6bea581a013464a5b5d5c0821f5366df26dc27c59a82714b846261ce39f31932"
+      },
+      "InformationRegisters/КИИ_КешОтветовИИ/КИИ_КешОтветовИИ.mdo": {
+        "sha256": "eecde39db5bfb53b191aa80e4dd68f4804e788d51dc3014916c2b04f897e16f7",
+        "normalized_sha256": "f99cec67fc44583f9fa77109294192ac31c3c80ea562c59185abd23936919d59"
+      },
+      "InformationRegisters/КИИ_ЛичныеПодключенияКБазам/Help/ru.html": {
+        "sha256": "4d01651c38d86ea35f1b6cf972be50b2ee908c50b5dd97d5b120fc7d2b1b65af",
+        "normalized_sha256": "4d01651c38d86ea35f1b6cf972be50b2ee908c50b5dd97d5b120fc7d2b1b65af"
+      },
+      "InformationRegisters/КИИ_ЛичныеПодключенияКБазам/КИИ_ЛичныеПодключенияКБазам.mdo": {
+        "sha256": "a4f66c3acc4c502311560d64951bf1eb5042114b390b4cd00fc9a625704e8c0b",
+        "normalized_sha256": "768693e72aa1e9f680ebf09c1cbc47628d81351703b783888c254cc45d009f69"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаЗаписи/Form.form": {
+        "sha256": "ed6e11a717928759cae3742caf9939774f2c3351b15649d355821e14327603d1",
+        "normalized_sha256": "91aba4df4ff962bd02a30bfe0c9d29808e3a3380588e0f1161643b5e90540fe4"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаЗаписи/Module.bsl": {
+        "sha256": "b57eed8e07948b14f96ef9cb4032c8a26f6cbbb4474b415f0757794a0f5b5635",
+        "normalized_sha256": "b57eed8e07948b14f96ef9cb4032c8a26f6cbbb4474b415f0757794a0f5b5635"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаСписка/Form.form": {
+        "sha256": "cd008b0af56339bf7022d613cd18dd629cdba3d19ca62c60fefa066dfdaea404",
+        "normalized_sha256": "cedd01b6320ff3ff9d1853f44f1c1bf77c09b925bb99167176d5ca88a0df3876"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "1a72db45f96076790f797f0b2bd25460bef93c3481acd58eedf53893a6ac50be",
+        "normalized_sha256": "1a72db45f96076790f797f0b2bd25460bef93c3481acd58eedf53893a6ac50be"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/Help/ru.html": {
+        "sha256": "4ee2c9e6855f4d291d761cc7a11e44d8aa1f50f22ef0b149cb5eacf784132d58",
+        "normalized_sha256": "21c3788ad3aab027bec264c3ebae5d3565d621e11c235c08d4d255aead69ac14"
+      },
+      "InformationRegisters/КИИ_ЛогЗапросовИИ/КИИ_ЛогЗапросовИИ.mdo": {
+        "sha256": "c37fa2efd05abe49f4ddc59b52adccf6bf7563425b04818359a288f48a8e6ada",
+        "normalized_sha256": "18d602d7d35c7d807f35755f0afb0a3f58bd9379fa17d0d0c5938f4077591b4e"
+      },
+      "InformationRegisters/КИИ_МатериалыЧата/Help/ru.html": {
+        "sha256": "d6d169705d65a0beb629b0984f7a9b997125cebe5775690c075156eae53ed0db",
+        "normalized_sha256": "d6d169705d65a0beb629b0984f7a9b997125cebe5775690c075156eae53ed0db"
+      },
+      "InformationRegisters/КИИ_МатериалыЧата/КИИ_МатериалыЧата.mdo": {
+        "sha256": "e96f0bf313becd58e692d073004d43f3d4fedcb8b8eb227aaa79f13cdd097e22",
+        "normalized_sha256": "a05431cc284ee7001fca6102dedaf6110803fa6fd60a86caa3bd4a43feff1e6f"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Forms/ФормаСписка/Form.form": {
+        "sha256": "008c6f4ddbac9a3f2f32e4d5856fa9fb3587e8c892f03fca5fef71e34a93eff9",
+        "normalized_sha256": "888238bf810ed8be6d91272f0d8a5d6e1bbbd4f63f0e6be11152e5f09d846cc8"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "99ef4258685bd09329124a990cacce207c8bc95e2d970f9ed18abd604f2ce148",
+        "normalized_sha256": "99ef4258685bd09329124a990cacce207c8bc95e2d970f9ed18abd604f2ce148"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/Help/ru.html": {
+        "sha256": "da5cc35d197ab861f67902c44cce9ca0202d57239f7b9491d587162568a3c206",
+        "normalized_sha256": "da5cc35d197ab861f67902c44cce9ca0202d57239f7b9491d587162568a3c206"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/ManagerModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/RecordSetModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокЖурнал/КИИ_МониторингОшибокЖурнал.mdo": {
+        "sha256": "85c33762a1a1d2a7671575ac92182573259b4c7850f8f3885718fa03361806c1",
+        "normalized_sha256": "c43881cc2753f4d38914df643513b9beda328913302d9bc2f12d55b181381c4e"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСостояниеСбора/Help/ru.html": {
+        "sha256": "5969756163f1af17b077d490487aa3c5d945838757761949696845883247493c",
+        "normalized_sha256": "5969756163f1af17b077d490487aa3c5d945838757761949696845883247493c"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСостояниеСбора/КИИ_МониторингОшибокСостояниеСбора.mdo": {
+        "sha256": "7318eac360525cfd4582ede73dcbba06efbb8f350268cfd5570063bddeb87872",
+        "normalized_sha256": "d13fff21883950aa23144812cedb018d626da097819db98580fed8c9f1c2a636"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Forms/ФормаСписка/Form.form": {
+        "sha256": "543d39cee661de62af2b4d36ea81e7e403b761a75100e7663b544458be4dea2d",
+        "normalized_sha256": "96715cd0f5a69c8662935eeaf2a6ade8dd81e72953c28e916be5b015e5cba89c"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Forms/ФормаСписка/Module.bsl": {
+        "sha256": "b6b2373c2fd5c4a2026f357e8f0a540a969c51007dd2f258e4aff34cec8893de",
+        "normalized_sha256": "b6b2373c2fd5c4a2026f357e8f0a540a969c51007dd2f258e4aff34cec8893de"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/Help/ru.html": {
+        "sha256": "5a7a171504894f61f8e6b747e0e7994d41965adc77ef801bd2de9cb87a6f67f8",
+        "normalized_sha256": "5a7a171504894f61f8e6b747e0e7994d41965adc77ef801bd2de9cb87a6f67f8"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/ManagerModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/RecordSetModule.bsl": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "InformationRegisters/КИИ_МониторингОшибокСтатистика/КИИ_МониторингОшибокСтатистика.mdo": {
+        "sha256": "43f875e2ead725111b316fe398826d15e6e9b615bd00f9abb5fad44c5ceeb0bd",
+        "normalized_sha256": "fad996276a6dd5e49962613f797b8199f63a2405575f7e412c8630faa2534578"
+      },
+      "InformationRegisters/КИИ_ОчередьСинхронизацииQdrant/Help/ru.html": {
+        "sha256": "493c796a700aecd9cc5cec67e872bdba8ff724ba2a0a4a15f214a4bf62e216a8",
+        "normalized_sha256": "493c796a700aecd9cc5cec67e872bdba8ff724ba2a0a4a15f214a4bf62e216a8"
+      },
+      "InformationRegisters/КИИ_ОчередьСинхронизацииQdrant/КИИ_ОчередьСинхронизацииQdrant.mdo": {
+        "sha256": "f400327f8247e12491bca3bc065a4dd085a9dc010df1143b97167e41435bda74",
+        "normalized_sha256": "72443eb5b7bdf159f617ffcbfda1eeef06d9b1edaedbc7c87fa54d983d8d563a"
+      },
+      "InformationRegisters/КИИ_ПоколениеИндексаQdrant/Help/ru.html": {
+        "sha256": "ec83921365cc5cdf158d2ad159df01992c05e778b75f63890515c686edf466cc",
+        "normalized_sha256": "ec83921365cc5cdf158d2ad159df01992c05e778b75f63890515c686edf466cc"
+      },
+      "InformationRegisters/КИИ_ПоколениеИндексаQdrant/КИИ_ПоколениеИндексаQdrant.mdo": {
+        "sha256": "df45b4373ef59baa1dc816855d4a936c35fa23c4613c372d0b00f2f67b6c1905",
+        "normalized_sha256": "47a2d4a98b7f7acea9df067b5eb8d3ebbc07a35a99bacc166780bcb065308894"
+      },
+      "InformationRegisters/КИИ_СерверMCPАудитВызовов/Help/ru.html": {
+        "sha256": "cbc0b5f61c79998af38215bd8f820c16ffd4a6cacffb3c07051335814a2278cf",
+        "normalized_sha256": "cbc0b5f61c79998af38215bd8f820c16ffd4a6cacffb3c07051335814a2278cf"
+      },
+      "InformationRegisters/КИИ_СерверMCPАудитВызовов/КИИ_СерверMCPАудитВызовов.mdo": {
+        "sha256": "461aea2ef0a4c9a7ac686c619a76d6f03afcf4bddc1d3b08ecfacd57eb23ac30",
+        "normalized_sha256": "90ad90ff9439d50e9a6d600b3d879fb5507c27a266e09a600f922cf9f79141aa"
+      },
+      "InformationRegisters/КИИ_СерверMCPОграниченияВызовов/Help/ru.html": {
+        "sha256": "e274e1674b8aa418866616cebf85030121e1cac51afef6220193f83d3c19fe44",
+        "normalized_sha256": "e274e1674b8aa418866616cebf85030121e1cac51afef6220193f83d3c19fe44"
+      },
+      "InformationRegisters/КИИ_СерверMCPОграниченияВызовов/КИИ_СерверMCPОграниченияВызовов.mdo": {
+        "sha256": "c7ba27c62b08457d4184d00e91104396d0a363c4b4b9ffbc0f738f1952df78f7",
+        "normalized_sha256": "40c931c71b9a623fc08fc4fef46c9b75cd70e15ee30abaa5d57a69e86dc41624"
+      },
+      "InformationRegisters/КИИ_СообщенияЧата/Help/ru.html": {
+        "sha256": "a76aec46c0099d0afa9fda28fb8388932de842f3f164410fee4cb33957dbcb1e",
+        "normalized_sha256": "a76aec46c0099d0afa9fda28fb8388932de842f3f164410fee4cb33957dbcb1e"
+      },
+      "InformationRegisters/КИИ_СообщенияЧата/КИИ_СообщенияЧата.mdo": {
+        "sha256": "6c7f74db6dedf2158f02b3ad4287eb2890d6dff14b8b975f966661b02184d496",
+        "normalized_sha256": "f053d22d8e007db0bcf0b1a730e1a84cfa525e3a20a3c77fa564d0d82454db05"
+      },
+      "InformationRegisters/КИИ_ЭмбеддингиВерсии/Help/ru.html": {
+        "sha256": "8634dbace1f1b7ec385afd0bca75d2d1eab8c9a6fe7b776812fcbc173211353e",
+        "normalized_sha256": "8634dbace1f1b7ec385afd0bca75d2d1eab8c9a6fe7b776812fcbc173211353e"
+      },
+      "InformationRegisters/КИИ_ЭмбеддингиВерсии/КИИ_ЭмбеддингиВерсии.mdo": {
+        "sha256": "62147d9a83e088a879c6db5855884ef4f8004a9b47c550ddcaa20c944fb8a4c0",
+        "normalized_sha256": "a7ae026fefb7a3d87bb2f01559eea50567a2cac2e90b3a9d5c7e21d400835761"
+      },
+      "InformationRegisters/СоставыГруппПользователей/СоставыГруппПользователей.mdo": {
+        "sha256": "d3b1dca7ff395747bdcef642e9ea1485efe841d33527d8e60f722f15264b7e72",
+        "normalized_sha256": "d5b98e70cead4b93519653d5bc652407fa83336484acd8a90cf5b9539a7d35d9"
+      },
+      "Roles/КИИ_БазовыеПрава/Rights.rights": {
+        "sha256": "69ec002d1172ee8d354724315ac8986231fdf340a1971c92caa9684679a4bace",
+        "normalized_sha256": "eab47c5e53a5df50bb1b08f3ffade44e3728d04a16c40d0da7c19754f347f45d"
+      },
+      "Roles/КИИ_БазовыеПрава/КИИ_БазовыеПрава.mdo": {
+        "sha256": "57e9623b4d2d8b6c79720c995f93ed3040090c9b36862782e7f6fcf03336a4e9",
+        "normalized_sha256": "79575e3fe7736eac629b70132283dcd50673f695c7860a9bc81837bbc96045ee"
+      },
+      "Roles/КИИ_ДашбордОшибокПросмотр/Rights.rights": {
+        "sha256": "56ca5eb48529e04342e87d1d75de493eee24fd7cf908c05c9ffff797156eb794",
+        "normalized_sha256": "cece46962745095bdf489b31f549e13ccc994782c2eacb390e1cf8380d74655c"
+      },
+      "Roles/КИИ_ДашбордОшибокПросмотр/КИИ_ДашбордОшибокПросмотр.mdo": {
+        "sha256": "bba64d2e84d37a905b8d3c6e4c5d18e2ff0a4743f941fe15cf2cfa0ddc36ea25",
+        "normalized_sha256": "4001b495080f15fadda46fa1a3d79205f9903aff90c34b50b6cf0684ad33f4d1"
+      },
+      "Roles/КИИ_ОбщийЖурналЗапросовИИПросмотр/Rights.rights": {
+        "sha256": "5ef40f1f42e00ffd7ef8c4807a7657404534a8db36b04177fd9568c42941cb2e",
+        "normalized_sha256": "d3a3e8825d05376f6051bce5499b3d456750d975c01a4485ea382ca7b63c06ae"
+      },
+      "Roles/КИИ_ОбщийЖурналЗапросовИИПросмотр/КИИ_ОбщийЖурналЗапросовИИПросмотр.mdo": {
+        "sha256": "110159271f3e176cff96b69e7f87f498a627de57e24570193e60be56341948a8",
+        "normalized_sha256": "59d60a062b412426d4df52439dcb2afb437b9a5043155bc935d08ae4049a14ca"
+      },
+      "Roles/КИИ_ПодключениеMCP/Rights.rights": {
+        "sha256": "f70d7160064457c02b5b786a15fb3e82cc4bf0bac80f9dc8f06b5bd2b835ed59",
+        "normalized_sha256": "50585280a89f2ffe31610a8a0cae525b091ae20fe4ee49753efda29ec38448a3"
+      },
+      "Roles/КИИ_ПодключениеMCP/КИИ_ПодключениеMCP.mdo": {
+        "sha256": "051b2fdb810a224a309a43f4af77cbc89672227eeb4fa0ee2445705031484fe5",
+        "normalized_sha256": "388fe962bfe7edb3e99881e3fc4a407095f6161b96b84d314b0be2e6caa5782e"
+      },
+      "Roles/КИИ_ПолныеПрава/Rights.rights": {
+        "sha256": "7e373601c7c336d52e3f9b9fab69bbd18fa1b157692082016b8fe3f6cc1de0e0",
+        "normalized_sha256": "77bfaccb245716deb4c631c18c9f3b60bf933325dfcd03958c38288fe82b97bb"
+      },
+      "Roles/КИИ_ПолныеПрава/КИИ_ПолныеПрава.mdo": {
+        "sha256": "2b2e539ff6ed309bad225b12a557290dc112d0a60f626949c287716b31a6e86c",
+        "normalized_sha256": "8d363950ee5bf96bf24b36a174ea0aa34555148b397e4fd018709de1bf4cb67d"
+      },
+      "Roles/КИИ_СерверMCPДиагностика/Rights.rights": {
+        "sha256": "cbdef789efc2bb7b5fd5ed06d2bc867a7d779ce25ea2e8e3564d9fb8733ffab9",
+        "normalized_sha256": "f8410c7675e3a33e86aa99f763ea520537c95021ee71ea31777dbedfff4b2f89"
+      },
+      "Roles/КИИ_СерверMCPДиагностика/КИИ_СерверMCPДиагностика.mdo": {
+        "sha256": "02bd60e0ba98813ae1df27bd488bef91915be988eccab7a5961ee28b5f639c05",
+        "normalized_sha256": "0429d7de08ea6a15f2b5dc550b394c8ab51cf881c960994d87d6a4205008ae42"
+      },
+      "ScheduledJobs/КИИ_АудиторКодаАвтоанализ/КИИ_АудиторКодаАвтоанализ.mdo": {
+        "sha256": "d3c2984c7dc6c3d9c0fb49b3382f00be8a361371eda37a0667d37ab6bf64ce79",
+        "normalized_sha256": "c4ff8e4c02a1270d6ef7f3035b482c8bfc58fffe3d38ced180c6e2d38a625c17"
+      },
+      "ScheduledJobs/КИИ_МониторингОшибокАнализИИ/КИИ_МониторингОшибокАнализИИ.mdo": {
+        "sha256": "0679ff0ced99e12d84a9599843d6ed36da43609156b77f9eeb79d01323a11406",
+        "normalized_sha256": "d617512d303acfc377766e44b48b21bc926b22578bde5b5791e8475a0703f03d"
+      },
+      "ScheduledJobs/КИИ_МониторингОшибокОчистка/КИИ_МониторингОшибокОчистка.mdo": {
+        "sha256": "5f2783e05cd355970fcf97c0518bd3b39d602a40e5e8ef5d4dc9a069fe119664",
+        "normalized_sha256": "84409a28deefab39c36c9e7d4b9b66be07aeea1cccb39e1006aff9efa739212c"
+      },
+      "ScheduledJobs/КИИ_МониторингОшибокСборОшибок/КИИ_МониторингОшибокСборОшибок.mdo": {
+        "sha256": "2fcea2f964adb1d35e3aa036cd22b0ff7eb5be5fd7cec128c47155317e59f574",
+        "normalized_sha256": "1c67c533eb0cbcd4e06af574733d902411721d4f2e33a943eb5692687fa5e17e"
+      },
+      "ScheduledJobs/КИИ_ОбновитьЭмбеддинги/КИИ_ОбновитьЭмбеддинги.mdo": {
+        "sha256": "1fd5eb043c1c0e0f03a521b132fcc06482051f031cc482b189d89d3aefa6f9be",
+        "normalized_sha256": "df27255faee325e3495ea5de704c11434632ddeaff3cd352d8499645b77cd6b0"
+      },
+      "ScheduledJobs/КИИ_ОбработатьОчередьQdrant/КИИ_ОбработатьОчередьQdrant.mdo": {
+        "sha256": "eb23f2475d64ce1ecd580c152d650e45051207fad1ae7e070bdf1ca1be503dad",
+        "normalized_sha256": "7643796c3305817581e023da3b1716f5c0b265faf81069aa48e255f0d58ba7ba"
+      },
+      "ScheduledJobs/КИИ_ОчисткаЖурналаКонтроляПерсональныхДанных/КИИ_ОчисткаЖурналаКонтроляПерсональныхДанных.mdo": {
+        "sha256": "687dae6da3279967304c0889f1849a85a74d3ad80c6a94bb5640747e3a921bfd",
+        "normalized_sha256": "574f36a3f0e61d00f2b9f520aaf63d6c6263a39fd71374fabd499f91ef950226"
+      },
+      "ScheduledJobs/КИИ_ОчисткаКеша/КИИ_ОчисткаКеша.mdo": {
+        "sha256": "54794c6a810b8899fa55b66ee8b997069341401839277c3a2d74e0f17f920429",
+        "normalized_sha256": "f2c70de691946d76d146e20c238855c62485f8221687312bc19ac1d850eeb292"
+      },
+      "ScheduledJobs/КИИ_СверкаQdrant/КИИ_СверкаQdrant.mdo": {
+        "sha256": "ec3ea62905cc0f2f96f000b689e6ca5483d4ba480ed390a8ad4ef9c6ce43b740",
+        "normalized_sha256": "3ed6188017eadfb04f7f012a11c4f6dff7022210037586d90b3cab98b32e0777"
+      },
+      "ScheduledJobs/КИИ_СерверMCPАудитОчистка/КИИ_СерверMCPАудитОчистка.mdo": {
+        "sha256": "7fe77a63a2bf30ad03d402615335cad2c5262c650605ca1b863cfde648b0173c",
+        "normalized_sha256": "aedba61d77ae1713fdb70d7a72552f2fca18b10edf6be8ddd979d2adf27b993b"
+      },
+      "ScheduledJobs/КИИ_СерверMCPОграниченияОчистка/Schedule.schedule": {
+        "sha256": "e11f683eb375df4a6f4a01dc262fb9afd941de7048117db15741148f0e7b31b7",
+        "normalized_sha256": "e11f683eb375df4a6f4a01dc262fb9afd941de7048117db15741148f0e7b31b7"
+      },
+      "ScheduledJobs/КИИ_СерверMCPОграниченияОчистка/КИИ_СерверMCPОграниченияОчистка.mdo": {
+        "sha256": "5f2240577cad349c1dfa52b9ea59312a39f36a87559fe3bfceefa13ad095d9fd",
+        "normalized_sha256": "4a6f96328b44ea2f5aaabf75b716a5fb021f80dd2a597a5d5317781ad9abca76"
+      },
+      "SessionParameters/КИИ_ИмяПользователяMCP/КИИ_ИмяПользователяMCP.mdo": {
+        "sha256": "6c49d9474bc48e31762680ba231d1770b8cdcb831c6bf41457a066ca5f91b6d0",
+        "normalized_sha256": "2e4053a10075f738678641d8c8c32c1ac2b10ea4273be402a2846adede26bc92"
+      },
+      "SessionParameters/КИИ_ПользовательЖурналаИИ/КИИ_ПользовательЖурналаИИ.mdo": {
+        "sha256": "b9470ede50f6e3ac4be37037c2b0dcd65b898230bb3150138e63bdccc13f1020",
+        "normalized_sha256": "34bd16008fa538a42b61acf3d9483a03081de568a966803f272209896d315c43"
+      },
+      "SessionParameters/ТекущийПользователь/ТекущийПользователь.mdo": {
+        "sha256": "755bee2d55f672a4a060683ad12cb28e8225c48964100ce13a5c085909532049",
+        "normalized_sha256": "a1e372c13c65d636e5eeccba08cd645f33a25dce622446632bb1183fa49bf756"
+      },
+      "StyleItems/КИИ_ФонАктивнойБеседы/КИИ_ФонАктивнойБеседы.mdo": {
+        "sha256": "70d5cac2f5661e199d8bfbd16f81a65e8dde8387aee717192d92bc5eafd74380",
+        "normalized_sha256": "304f0eac3705db273726211913864b486b38234c458d5c1a557baa403a042de1"
+      },
+      "Subsystems/КИИ_Коннектор/CommandInterface.cmi": {
+        "sha256": "0622e1a4895106e18bfe8d02badad497a0099f51b80c7795c5971b9195f6a666",
+        "normalized_sha256": "3dfb6f8b25c349dd4f353a4fa18759bb0c1ccc03682016fbc70cdb7cae94eb75"
+      },
+      "Subsystems/КИИ_Коннектор/Help/ru.html": {
+        "sha256": "4408a2e158a6d48478ddb396f3d3269248aaf24096288a5d64d436ea33a034b5",
+        "normalized_sha256": "3efaa6cad5e7bf433398ddcb42bea9f3bb6f7fe17fe41ed6f7b166e1d7c52aae"
+      },
+      "Subsystems/КИИ_Коннектор/КИИ_Коннектор.mdo": {
+        "sha256": "3bc6a0d33b5c85ff2c23a1d723c64122728d709293bf294c98baa653121467b5",
+        "normalized_sha256": "12e599742464836ca99212a59e007393ccaf01049585ead0a2f1678016aca22c"
+      },
+      "Subsystems/КИИ_КоннекторСлужебная/КИИ_КоннекторСлужебная.mdo": {
+        "sha256": "020361497945b36e6d2f60eb49a7d1a95267d51c4dadf1f23d6803b518c4bd98",
+        "normalized_sha256": "04d407cd45fa8975b9036ef386295e92554862f372af55334d9a26bf35892070"
+      },
+      "Subsystems/КИИ_СерверMCP/КИИ_СерверMCP.mdo": {
+        "sha256": "e6b26a5833d9e88e84da38bcd5d9572ef719904da8bbbdfa6b5877220d2518c8",
+        "normalized_sha256": "64ac3e034f07f3e6da396408c74adc419dd019e347f610651449d4bb82842d74"
+      },
+      "Subsystems/КИИ_СерверMCPИнструменты/КИИ_СерверMCPИнструменты.mdo": {
+        "sha256": "05aede150e3dedd8fd28315383205ec8d156b1f900f6dd8eef6295ac57050b4e",
+        "normalized_sha256": "eaedccc84a5052e978e2b0d183b000b775aa164af1d50cc62081d5dc58584309"
       }
     }
   },
   "shared_tests": {
     "canonical_files": {
-      "Configuration/Configuration.mdo": {
-        "sha256": "2dd93bdbf004cbbc08241495e863b6fc4f19fc84a5a94e8e27af8299f1892f3c",
-        "normalized_sha256": "a53713535d58eece3ea850aad22b3044afaf9b5a83facfa00286bf0100768547"
-      },
       "CommonModules/Тесты_КИИ_RAG/Module.bsl": {
         "sha256": "e8709d9cca9e4d52d27c0bdb769016cbd875bf5d9e2ee6d19aec40b5a1537118",
         "normalized_sha256": "e8709d9cca9e4d52d27c0bdb769016cbd875bf5d9e2ee6d19aec40b5a1537118"
@@ -1388,8 +1396,8 @@
         "normalized_sha256": "a5d27a144c616c8a8ccda870d6caedb3e4a8bd9c3a568f19f83cf96dd8ae55d8"
       },
       "CommonModules/Тесты_КИИ_АгентАнализа/Module.bsl": {
-        "sha256": "a788618903506b29a58743c18750c2e530bbaceec91f9f5790bd29e6196ab2c5",
-        "normalized_sha256": "a788618903506b29a58743c18750c2e530bbaceec91f9f5790bd29e6196ab2c5"
+        "sha256": "e9cede33eaa84286db89f299649a5cd7ff08c550c2200821b0e7c49cf79dae4e",
+        "normalized_sha256": "e9cede33eaa84286db89f299649a5cd7ff08c550c2200821b0e7c49cf79dae4e"
       },
       "CommonModules/Тесты_КИИ_АгентАнализа/Тесты_КИИ_АгентАнализа.mdo": {
         "sha256": "285bf2874321b5dea9afce85f3ecca44254b1ab11562d8f9593641dbcfb4bdc0",
@@ -1412,8 +1420,8 @@
         "normalized_sha256": "baf088ef36158da73a25c28a1f7d08d6811b324d42fbea1ec6f5b38f916187d5"
       },
       "CommonModules/Тесты_КИИ_КонтекстДиалога/Module.bsl": {
-        "sha256": "4dd076b0700fbf7a4c522b0f69cc112a575186fe65c3e21568fae75807e591f3",
-        "normalized_sha256": "4dd076b0700fbf7a4c522b0f69cc112a575186fe65c3e21568fae75807e591f3"
+        "sha256": "da0abffc3196b9dd9af278ffa31888921d65ab9c629e653b96e95109844a0873",
+        "normalized_sha256": "da0abffc3196b9dd9af278ffa31888921d65ab9c629e653b96e95109844a0873"
       },
       "CommonModules/Тесты_КИИ_КонтекстДиалога/Тесты_КИИ_КонтекстДиалога.mdo": {
         "sha256": "04b29738f3f31a88b8e2c024e4fa6bae39964ed9de6f2758dfb7290ae9246d32",
@@ -1428,8 +1436,8 @@
         "normalized_sha256": "7723e702dc2b8b26e0bbab34981c5a386d983cfeb3b4570eec29009a3de5872f"
       },
       "CommonModules/Тесты_КИИ_КонтрольПерсональныхДанных/Module.bsl": {
-        "sha256": "1a0eef0ea5fb4bf61b59ee05854a8fdfdcd3d8f3701a4583857c99088c26616d",
-        "normalized_sha256": "1a0eef0ea5fb4bf61b59ee05854a8fdfdcd3d8f3701a4583857c99088c26616d"
+        "sha256": "d5109a2a9f623d827b170b95fea7eaf139052eff3db122ac6d9ba22760ca7526",
+        "normalized_sha256": "d5109a2a9f623d827b170b95fea7eaf139052eff3db122ac6d9ba22760ca7526"
       },
       "CommonModules/Тесты_КИИ_КонтрольПерсональныхДанных/Тесты_КИИ_КонтрольПерсональныхДанных.mdo": {
         "sha256": "e836e09c9cbba332d2de3f0968d528f6945be1bc0e63f006069be4fa7308d957",
@@ -1452,8 +1460,8 @@
         "normalized_sha256": "3810a659bb2b817c0cb38ceececccf5bbfb3805259143e8bdbd0a038561ad443"
       },
       "CommonModules/Тесты_КИИ_МониторингОшибок/Module.bsl": {
-        "sha256": "c36c4e414cda9acad2c9c459caadb9ae462ece5aef947e89dbe0f873bd5a9879",
-        "normalized_sha256": "c36c4e414cda9acad2c9c459caadb9ae462ece5aef947e89dbe0f873bd5a9879"
+        "sha256": "f849070455bed15c955b68432b5b5cd16d7e811f43f1f57c163b2899a857e641",
+        "normalized_sha256": "f849070455bed15c955b68432b5b5cd16d7e811f43f1f57c163b2899a857e641"
       },
       "CommonModules/Тесты_КИИ_МониторингОшибок/Тесты_КИИ_МониторингОшибок.mdo": {
         "sha256": "4ef498eca763f573844a03221753fc442b0619d8a66b12123e53c81a2923a942",
@@ -1548,8 +1556,8 @@
         "normalized_sha256": "00c606a63f922a7c085e261bef8e47ddf9b7033fea54694d927cc5ec805f6854"
       },
       "CommonModules/Тесты_КИИ_ПравилаПерсональныхДанных/Module.bsl": {
-        "sha256": "b5da17dbe54e70f35f21b25cba8d6217ac998a625774a1fab380278555ee2b62",
-        "normalized_sha256": "b5da17dbe54e70f35f21b25cba8d6217ac998a625774a1fab380278555ee2b62"
+        "sha256": "aaf516db82717ea12b087bfe2436dd15abfb21c05a9e8547b4fcb4f342e6da0b",
+        "normalized_sha256": "aaf516db82717ea12b087bfe2436dd15abfb21c05a9e8547b4fcb4f342e6da0b"
       },
       "CommonModules/Тесты_КИИ_ПравилаПерсональныхДанных/Тесты_КИИ_ПравилаПерсональныхДанных.mdo": {
         "sha256": "9e2bdb13a94ba651c6d87e0186649e50ed3585013efeaf5079b1b5012cc268ec",
@@ -1572,16 +1580,16 @@
         "normalized_sha256": "f1e5756c058249d9fb4b248942343e015b21853d3341b26b9be1cb710ab71b18"
       },
       "CommonModules/Тесты_КИИ_СерверMCP_Foundation/Module.bsl": {
-        "sha256": "475c0a10a17dbce68ae43b131bc21792771f17b59b2cf25cae3e41633438b7a3",
-        "normalized_sha256": "475c0a10a17dbce68ae43b131bc21792771f17b59b2cf25cae3e41633438b7a3"
+        "sha256": "35aac318d4c6b5193495fcfedb38d64d4bc8d02f77c27b7b6a109abc54e8fdde",
+        "normalized_sha256": "35aac318d4c6b5193495fcfedb38d64d4bc8d02f77c27b7b6a109abc54e8fdde"
       },
       "CommonModules/Тесты_КИИ_СерверMCP_Foundation/Тесты_КИИ_СерверMCP_Foundation.mdo": {
         "sha256": "78f30b95079b7b383ec685ebabaff9e5654e48abf90193faac41dccacdeaef25",
         "normalized_sha256": "0da4a4b8555488724bbd0b38a3a5d51c6d886ef9911e43592cbfdd8e1e721ea9"
       },
       "CommonModules/Тесты_КИИ_СерверMCPОграничения/Module.bsl": {
-        "sha256": "d1015b496f4738a7a533b7c790d77cdc3a3bcb0105b8afb5de3f3f5839195b53",
-        "normalized_sha256": "d1015b496f4738a7a533b7c790d77cdc3a3bcb0105b8afb5de3f3f5839195b53"
+        "sha256": "2669deefb4fac8c0e6add2042f61c8aacccb72e97d15435ef4df63218718341f",
+        "normalized_sha256": "2669deefb4fac8c0e6add2042f61c8aacccb72e97d15435ef4df63218718341f"
       },
       "CommonModules/Тесты_КИИ_СерверMCPОграничения/Тесты_КИИ_СерверMCPОграничения.mdo": {
         "sha256": "d657555a7a966285fb8ae7e61ff199f9b312fbd7062d88b39ffe71f769ba8485",
@@ -1612,24 +1620,24 @@
         "normalized_sha256": "82fd5cfddc3e007469137e80a02c2e9615ac49a12bd9df940d1a9263bb58b304"
       },
       "CommonModules/Тесты_КИИ_ХранениеДиалогов/Module.bsl": {
-        "sha256": "70470129a3dc3be72fae079312feb56b0f6932e4b4ef45a1c6437ae3a84003c3",
-        "normalized_sha256": "70470129a3dc3be72fae079312feb56b0f6932e4b4ef45a1c6437ae3a84003c3"
+        "sha256": "213045eae6e0725501a2fa660e17f00e07a89d0a86adc731ed4c4ef82594a6c9",
+        "normalized_sha256": "213045eae6e0725501a2fa660e17f00e07a89d0a86adc731ed4c4ef82594a6c9"
       },
       "CommonModules/Тесты_КИИ_ХранениеДиалогов/Тесты_КИИ_ХранениеДиалогов.mdo": {
         "sha256": "b798e0523d9b4d5c97025339ca9e1f5daf26c9fda64abcf3a04c942f7c318cbe",
         "normalized_sha256": "20509fd3bcfb5529ab6d698ab54aa83bbdc858c079587731db8b543f3319d82a"
       },
       "CommonModules/Тесты_КИИ_ЧатЭкспертаКлиент/Module.bsl": {
-        "sha256": "748cf9d508a829d7919ae670b1245a962d1b9a8fcddaa0c0bd69a834e0bc0c5c",
-        "normalized_sha256": "748cf9d508a829d7919ae670b1245a962d1b9a8fcddaa0c0bd69a834e0bc0c5c"
+        "sha256": "61341bec256b8d05a4c1ea96e6badf2eb7cee776f14c0dfadea6108ecc01003b",
+        "normalized_sha256": "61341bec256b8d05a4c1ea96e6badf2eb7cee776f14c0dfadea6108ecc01003b"
       },
       "CommonModules/Тесты_КИИ_ЧатЭкспертаКлиент/Тесты_КИИ_ЧатЭкспертаКлиент.mdo": {
         "sha256": "31829b48ccfd7c893b83af35644827a4b5a6472d6ad4334853879bf1183b9180",
         "normalized_sha256": "846522195954a6601680bae0b9a60d1dfb7c88532af9aba9a3950929c93ea08a"
       },
       "CommonModules/Тесты_КИИ_Ядро/Module.bsl": {
-        "sha256": "caa02bae696ceb22f2c5a574e4292e7a529a4f06e218f917166b9c953f090144",
-        "normalized_sha256": "caa02bae696ceb22f2c5a574e4292e7a529a4f06e218f917166b9c953f090144"
+        "sha256": "d1bba39d4a7cef52bcbf4cd39670c7af7e6f739f49df2943015b9e914bb55e77",
+        "normalized_sha256": "d1bba39d4a7cef52bcbf4cd39670c7af7e6f739f49df2943015b9e914bb55e77"
       },
       "CommonModules/Тесты_КИИ_Ядро/Тесты_КИИ_Ядро.mdo": {
         "sha256": "e8b4b2eed2a0fbdd118f7fa254c1f4a406cbb149c00b8ab24ffc10a663bce7e2",
@@ -1642,8 +1650,12 @@
       "CommonModules/Тесты_СмокYAXUnit/Тесты_СмокYAXUnit.mdo": {
         "sha256": "cb15d9f236992dc6f54afcaaf6a364826e35c1d3c422b0c46fa3a8dbdae8f98d",
         "normalized_sha256": "fb994748ffaa3d8c64e7344817c5e94eca35cdb43337392c7154a7311866c90a"
+      },
+      "Configuration/Configuration.mdo": {
+        "sha256": "4b806190b0ea2768f6a805d718028bd25ba6b417da337845918083899be4dd4d",
+        "normalized_sha256": "66818f56e7290cae4cf350b861a56e7f81726dbb45761a8496a20c91e149f2fa"
       }
     }
   },
-  "canonical_version": "1.9.4"
+  "canonical_version": "1.11.0"
 }
